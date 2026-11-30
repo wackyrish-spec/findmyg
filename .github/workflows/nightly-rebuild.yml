@@ -16,3 +16,11 @@ jobs:
         run: |
           if [ -z "$HOOK" ]; then echo "CF_DEPLOY_HOOK secret not set"; exit 0; fi
           curl -fsS -X POST "$HOOK"
+      - name: Ping IndexNow with the sitemap
+        # Waits for the Cloudflare build, then submits every sitemap URL (Bing, Yandex, Seznam, Naver share IndexNow).
+        run: |
+          sleep 420
+          URLS=$(curl -fsS https://knowsmycar.com/sitemap.xml | grep -o '<loc>[^<]*' | sed 's/<loc>//' | jq -R . | jq -s .)
+          jq -n --argjson u "$URLS" '{host:"knowsmycar.com",key:"522be4b2741e487468e27f64daf4844c",keyLocation:"https://knowsmycar.com/522be4b2741e487468e27f64daf4844c.txt",urlList:$u}' > body.json
+          echo "Submitting $(jq '.urlList|length' body.json) URLs"
+          curl -sS -o /dev/null -w "IndexNow HTTP %{http_code}\n" -X POST https://api.indexnow.org/indexnow -H "Content-Type: application/json; charset=utf-8" --data @body.json

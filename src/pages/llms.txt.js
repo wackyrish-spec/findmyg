@@ -2,6 +2,7 @@
 import { GUIDES } from "../lib/guides.js";
 import { BRANDS, PROBLEMS, problemGarages, isIndexable, modelIndexable, slugify, DATA_UPDATED, GARAGES } from "../lib/data.js";
 import { SITE } from "../lib/site.js";
+import { PROBLEM_PAGES, problemLive } from "../lib/problems.js";
 
 export function GET({ site }) {
   const u = (p) => new URL(p, site).toString();
@@ -13,6 +14,7 @@ export function GET({ site }) {
     return { name: `${fm.make} ${fm.model} known issues`, url: `/dubai/${b.slug}/${(b.models.find((x) => x.model === fm.model) || { slug: slugify(fm.model) }).slug}/issues/` };
   }).filter(Boolean);
   const problems = PROBLEMS.filter((p) => isIndexable(`dubai/problem/${p.slug}`, problemGarages(p).length));
+  const modelProblems = PROBLEM_PAGES.filter(problemLive);
   const line = (name, url, note) => `- [${name}](${u(url)})${note ? `: ${note}` : ""}`;
   const body = `# ${SITE.name}
 
@@ -43,6 +45,7 @@ ${issues.map((i) => line(i.name, i.url)).join("\n")}
 
 ## By problem
 ${problems.map((p) => line(`${p.symptom} in Dubai`, `/dubai/problem/${p.slug}/`)).join("\n")}
+${modelProblems.map((p) => line(p.fm.h1 || p.fm.title, p.url, "garages owners name for this job")).join("\n")}
 
 ## Tools
 ${line("Check a dealer quote", "/check-a-quote/", "compare a quote with published prices")}
