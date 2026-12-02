@@ -20,7 +20,10 @@ jobs:
         # Waits for the Cloudflare build, then submits every sitemap URL (Bing, Yandex, Seznam, Naver share IndexNow).
         run: |
           sleep 420
-          URLS=$(curl -fsS https://knowsmycar.com/sitemap.xml | grep -o '<loc>[^<]*' | sed 's/<loc>//' | jq -R . | jq -s .)
+          # Only URLs whose <lastmod> is in the last 2 days (IndexNow wants changed URLs; full list was sent 30 Nov).
+          SINCE=$(date -u -d '2 days ago' +%F)
+          URLS=$(curl -fsS https://knowsmycar.com/sitemap.xml | grep -o '<loc>[^<]*</loc><lastmod>[0-9-]*' | sed -E 's#<loc>([^<]*)</loc><lastmod>(.*)#\2 \1#' | awk -v s="$SINCE" '$1>=s{print $2}' | jq -R . | jq -s .)
+          if [ "$(echo "$URLS" | jq length)" = "0" ]; then echo "No URLs changed since $SINCE; skipping IndexNow"; exit 0; fi
           jq -n --argjson u "$URLS" '{host:"knowsmycar.com",key:"522be4b2741e487468e27f64daf4844c",keyLocation:"https://knowsmycar.com/522be4b2741e487468e27f64daf4844c.txt",urlList:$u}' > body.json
           echo "Submitting $(jq '.urlList|length' body.json) URLs"
           curl -sS -o /dev/null -w "IndexNow HTTP %{http_code}\n" -X POST https://api.indexnow.org/indexnow -H "Content-Type: application/json; charset=utf-8" --data @body.json
