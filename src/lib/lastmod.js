@@ -29,6 +29,8 @@ export function gitDate(file) {
 const later = (...ds) => ds.filter((d) => ISO.test(d || "")).sort().at(-1) || "";
 export const DATA_DATE = () => later(gitDate("data/garages.json"), dataUpdated.date);
 // A content file: its git date, or its ISO `updated` frontmatter, whichever is later; data date as the last resort.
-export const contentDate = (file, fmUpdated) => later(gitDate(file), ISO.test(String(fmUpdated || "")) ? String(fmUpdated) : "") || DATA_DATE();
+// YAML parses `updated: 2026-12-01` as a Date, so normalise it before comparing.
+const isoOf = (v) => (v instanceof Date && !isNaN(v) ? v.toISOString().slice(0, 10) : String(v || "").slice(0, 10));
+export const contentDate = (file, fmUpdated) => later(gitDate(file), ISO.test(isoOf(fmUpdated)) ? isoOf(fmUpdated) : "") || DATA_DATE();
 // A data-driven page: the data date, or a later change to its own supporting file (e.g. intros.json).
 export const dataPageDate = (...files) => later(DATA_DATE(), ...files.map(gitDate));
