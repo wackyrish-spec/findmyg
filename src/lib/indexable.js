@@ -1,5 +1,6 @@
 // One list of indexable URLs, shared by the sitemap and by internal links that must only point at indexable pages (Karim 20 Nov).
 import { GUIDES } from "./guides.js";
+import { SERVICES } from "./services.js";
 import { PROBLEM_PAGES, problemLive } from "./problems.js";
 import { contentDate, dataPageDate } from "./lastmod.js";
 import { slugify, BRANDS, AREAS, JOB_PAGES, GARAGES, isIndexable, modelIndexable, areaIndexable, garageIndexable, JOB_TO_PROBLEM, PROBLEMS, problemGarages } from "./data.js";
@@ -24,6 +25,7 @@ export function indexableUrls() {
     if (b && fm.status === "published" && Number(fm.sourced_issues || 0) >= 3) { const p = `/dubai/${b.slug}/${(b.models.find((x) => x.model === fm.model) || { slug: slugify(fm.model) }).slug}/issues/`; urls.push(p); LASTMOD.set(p, contentDate(f.file, fm.updated)); }
   });
   GUIDES.filter((g) => g.live).forEach((g) => { urls.push(g.url); LASTMOD.set(g.url, contentDate(g.f.file, g.fm.updated)); });
+  SERVICES.filter((g) => g.live).forEach((g) => { urls.push(g.url); LASTMOD.set(g.url, contentDate(g.f.file, g.fm.updated)); });
   // Model-problem pages: approved and 4+ garages on the list (Daniel).
   PROBLEM_PAGES.filter(problemLive).forEach((p) => { urls.push(p.url); LASTMOD.set(p.url, contentDate(p.f.file, p.fm.updated)); });
   // Garage pages also move when their template's visible text changes (Daniel 28 Nov).

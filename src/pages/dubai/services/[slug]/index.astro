@@ -1,0 +1,9 @@
+---
+import GuidePage from "../../../../components/GuidePage.astro";
+import { SERVICES } from "../../../../lib/services.js";
+export function getStaticPaths() {
+  return SERVICES.map((g) => ({ params: { slug: g.slug }, props: { g } }));
+}
+const { g } = Astro.props;
+---
+<GuidePage g={g} b={null} />
