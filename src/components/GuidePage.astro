@@ -31,7 +31,9 @@ const faqLd = g.faq.length ? [{ "@context": "https://schema.org", "@type": "FAQP
 // Cross-links: a model guide links its brand guide and vice versa.
 const siblings = g.service ? [] : GUIDES.filter((x) => x !== g && x.make === g.make && x.live);
 // Service guides (window tint): no make, no brand links, "Car care" crumb has no hub page yet.
-const crumbs = g.service ? [{ name: "Dubai", url: "/dubai/" }, { name: "Car care" }, { name: fm.crumb || "Window tint" }] : [{ name: "Dubai", url: "/dubai/" }, { name: b.make, url: `/dubai/${b.slug}/` }, ...(m ? [{ name: m.model, url: `/dubai/${b.slug}/${m.slug}/` }] : []), { name: "Service cost" }];
+// Daniel 3 Dec: a model with no hub page (Macan) gets no model crumb or link; both point at the brand hub.
+const mHub = !!(m && b && b.models.some((x) => x.slug === m.slug));
+const crumbs = g.service ? [{ name: "Dubai", url: "/dubai/" }, { name: "Car care" }, { name: fm.crumb || "Window tint" }] : [{ name: "Dubai", url: "/dubai/" }, { name: b.make, url: `/dubai/${b.slug}/` }, ...(mHub ? [{ name: m.model, url: `/dubai/${b.slug}/${m.slug}/` }] : []), { name: "Service cost" }];
 ---
 <Base title={fm.title} description={fm.description} noindex={!g.live} jsonld={[article, ...faqLd]} crumbs={crumbs}>
   <article class="wrap prose issues" style="padding-block:20px 56px;max-width:760px">
@@ -40,6 +42,6 @@ const crumbs = g.service ? [{ name: "Dubai", url: "/dubai/" }, { name: "Car care
     <KeyFacts updated={g.updated} />
     <Fragment set:html={html} />
     {siblings.length > 0 && <p>More costs: {siblings.map((x, i) => <>{i > 0 && " · "}<a href={x.url}>{x.fm.h1 || x.fm.title}</a></>)}</p>}
-    {b && <p><a class="btn primary" href={m ? `/dubai/${b.slug}/${m.slug}/` : `/dubai/${b.slug}/`}>See {m ? `${b.make} ${m.model}` : b.make} specialists</a> <a class="btn" href="/check-a-quote/">Check a quote</a></p>}
+    {b && <p><a class="btn primary" href={mHub ? `/dubai/${b.slug}/${m.slug}/` : `/dubai/${b.slug}/`}>See {mHub ? `${b.make} ${m.model}` : b.make} specialists</a> <a class="btn" href="/check-a-quote/">Check a quote</a></p>}
   </article>
 </Base>
