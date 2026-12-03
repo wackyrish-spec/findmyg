@@ -1,0 +1,25 @@
+{
+  "_why": "Dealer vs independent tables at the top of brand hubs (Karim 1 Dec, approved by Daniel; seo/porsche-table-2026-12-01.md). Every cell from a published price page; dealer column expires with its offer.",
+  "porsche": {
+    "heading": "Porsche service prices in Dubai: dealer vs independent",
+    "expires": "2026-12-31",
+    "cols": ["Model", "Job", "Porsche dealer, Dubai", "Independent Porsche garages"],
+    "rows": [
+      ["Macan", "Minor service", "from AED 1,535 (95B), incl. VAT", "AED 638 (Macan), 891 (S / Turbo), Deutsche Technik, VAT not stated"],
+      ["Cayenne", "Minor service", "from AED 1,590 (958, 2011–17), 1,960 (9Y0, 2018 on), incl. VAT", "AED 814 (Cayenne), 1,067 (S / GTS), 1,144 (Turbo), Deutsche Technik, VAT not stated · AED 997.50 to 1,575 (GTS), AMF, incl. VAT"],
+      ["911", "Minor service", "from AED 2,265 (992), incl. VAT", "AED 1,299 (911 / S / 4S / GTS), 1,499 (Turbo / GT3), Deutsche Technik, VAT not stated"],
+      ["Panamera", "Minor service", "from AED 1,816 (971), incl. VAT", "AED 814 (Panamera), 1,067 (S / 4S / GTS), Deutsche Technik, VAT not stated"],
+      ["Any model", "Major service", "not published", "AED 1,049 (PRO.CTO) · 799 to 2,500 (Station One) · 2,500 (Rapido), VAT not stated"]
+    ],
+    "sources": [
+      { "label": "Dealer: Porsche Service Centre Al Quoz, Q4 2026 service promotion, starting prices, checked 6 Nov 2026, offer ends 31 Dec 2026", "url": "https://dealer.porsche.com/ae/dubai/en-GB/Service-Promo-Q4_2026" },
+      { "label": "Deutsche Technik, checked 8 Nov", "url": "https://dtservicecentre.com/porsche-service-cost-dubai/" },
+      { "label": "AMF / PorscheGarage.ae, checked 6 Nov", "url": "https://porschegarage.ae/cayenne/gts/" },
+      { "label": "PRO.CTO, checked 24 Nov", "url": "https://procto.ae/porsche-price.html" },
+      { "label": "Station One, checked 22 Nov", "url": "https://stationoneautos.com/brands/porsche-repair-service-dubai" },
+      { "label": "Rapido, checked 22 Nov", "url": "https://rapidogarage.com/porsche-repair" }
+    ],
+    "notes": ["No dealer or independent publishes a PDK service price."],
+    "caveat": "Dealer prices are promotional 'from' prices. A garage's 'minor service' may include different items, so ask both for an itemised quote."
+  }
+}

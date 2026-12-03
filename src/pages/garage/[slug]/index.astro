@@ -6,6 +6,7 @@ import { existsSync } from "node:fs";
 import GSEO from "../../../content/garage-seo.json";
 import { SITE } from "../../../lib/site.js";
 import { isIndexableUrl } from "../../../lib/indexable.js";
+import GarageKeyFacts from "../../../components/GarageKeyFacts.astro";
 import { foundingModel, communityThreads, sourceKind, groupReports, ALL_GARAGES, garageIndexable, slugify, DATA_UPDATED, benchmarks, BENCH_SRC, aedRange, structLine, stripAside } from "../../../lib/data.js";
 export function getStaticPaths() {
   return ALL_GARAGES.map((g) => ({ params: { slug: g.slug }, props: { g } }));
@@ -70,7 +71,7 @@ const nDisc = g.isDealer ? 0 : Math.min(Number(g.community_mentions?.threads_pos
 const discTxt = nDisc ? `${nDisc} owner ${nDisc === 1 ? "discussion recommends" : "discussions recommend"} it` : "";
 // Daniel 21 Nov: a meta leads with discussions only at 2+ (the cards' bar), and the car it names comes from the discussions' own models.
 const discSrc = (g.community_mentions?.sources || []).filter((x) => x.url && !/facebook/i.test(x.type || "") && x.sentiment === "positive");
-const discModel = (() => { const c = {}; for (const x of discSrc) for (const m of x.models || []) { const k = `${SHORT[(x.makes || [])[0]] || (x.makes || [])[0] || ""} ${m}`.trim(); c[k] = (c[k] || 0) + 1; } return Object.entries(c).sort((a, b) => b[1] - a[1])[0]?.[0] || ""; })();
+const discModel = (() => { const c = {}; for (const x of discSrc) for (const m of x.models || []) { const mk = SHORT[(x.makes || [])[0]] || (x.makes || [])[0] || ""; const k = (/^range rover/i.test(m) || (mk && m.toLowerCase().startsWith(mk.toLowerCase())) ? m : `${mk} ${m}`).trim(); c[k] = (c[k] || 0) + 1; } return Object.entries(c).sort((a, b) => b[1] - a[1])[0]?.[0] || ""; })();
 const discFor = discModel ? ` for the ${discModel}${g.worthDrive ? ", so we mark it worth the drive from Dubai" : ""}` : "";
 const countLead = leadLine && !/^Recommended for/.test(leadLine);
 const discHead = nDisc >= 2 ? discTxt.charAt(0).toUpperCase() + discTxt.slice(1) : "";
@@ -147,6 +148,15 @@ const firstMake = g.specs[0]?.make;
 const fmtDay = (d) => (d ? new Date(d).toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" }) : "");
 // Product spec 11c: garages without evidence get no chips, match levels or model tiles.
 const evidenced = g.hasEvidence || g.ownerCount > 0;
+// Garage key facts (Karim 3 Dec): only lines this page already builds, so counts can't drift from the hero.
+const cap = (t) => t ? t.charAt(0).toUpperCase() + t.slice(1) : "";
+const kfItems = !evidenced || g.isDealer || !garageIndexable(g) ? [] : [
+  countLead && leadLine ? `${leadLine}.` : "",
+  nDisc >= 2 ? `${discHead}${discFor}.` : nDisc === 1 ? `${cap(discTxt)}.` : "",
+  praise ? `Owners praise its ${praise}.` : "",
+  `Location: ${placeT}.`,
+];
+const kfDate = g.checked_at || g.google?.asOf || DATA_UPDATED;
 ---
 <Base
   title={pageTitle}
@@ -194,6 +204,7 @@ const evidenced = g.hasEvidence || g.ownerCount > 0;
         {moreLinks.map(([u, t]) => <a href={u}>{t}</a>)}
       </nav>
     )}
+    <GarageKeyFacts slug={g.slug} items={kfItems} updated={kfDate} />
 
     <div class="gbody">
       <div>

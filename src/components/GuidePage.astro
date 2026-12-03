@@ -1,4 +1,5 @@
 ---
+import KeyFacts from "./KeyFacts.astro";
 import Base from "../layouts/Base.astro";
 import { GUIDES } from "../lib/guides.js";
 const { g, b, m = null } = Astro.props;
@@ -36,6 +37,7 @@ const crumbs = g.service ? [{ name: "Dubai", url: "/dubai/" }, { name: "Car care
   <article class="wrap prose issues" style="padding-block:20px 56px;max-width:760px">
     <h1>{fm.h1 || fm.title}</h1>
     <p class="muted">Updated {new Date(g.updated).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" })}</p>
+    <KeyFacts updated={g.updated} />
     <Fragment set:html={html} />
     {siblings.length > 0 && <p>More costs: {siblings.map((x, i) => <>{i > 0 && " · "}<a href={x.url}>{x.fm.h1 || x.fm.title}</a></>)}</p>}
     {b && <p><a class="btn primary" href={m ? `/dubai/${b.slug}/${m.slug}/` : `/dubai/${b.slug}/`}>See {m ? `${b.make} ${m.model}` : b.make} specialists</a> <a class="btn" href="/check-a-quote/">Check a quote</a></p>}

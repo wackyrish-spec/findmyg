@@ -293,6 +293,8 @@ function matchFor(specs, c) {
   }
   return { l, ev: best[3], hit };
 }
+// Keep the brand price table (#prices) after the 3rd garage card when cards are re-ordered (Daniel 3 Dec).
+const placePrices = (box) => { const pt = $("#prices", box); if (!pt) return; const cs = $$(".gcard", box); (cs[2] || cs[cs.length - 1])?.after(pt); };
 const matchHTML = (m) => `<span class="match l${m.l}">${LEVELS[m.l]}</span>`;
 
 function rerank(announce) {
@@ -320,6 +322,7 @@ function rerank(announce) {
     });
   } else scored.sort((a, b) => a.i - b.i);
   scored.forEach(({ el }) => box.appendChild(el));
+  placePrices(box);
   const r = $("#resort");
   if (r && c && announce) { r.hidden = false; r.textContent = `Re-sorted for your ${carShort(c)}`; }
   else if (r) r.hidden = true;
@@ -671,6 +674,7 @@ if (nb) nb.addEventListener("click", () => {
       let t = $(".kmaway", el); if (!t && d < 1e9) { t = document.createElement("span"); t.className = "kmaway"; $(".meta", el)?.appendChild(t); }
       if (t) t.textContent = d < 1e9 ? `${d < 10 ? d.toFixed(1) : Math.round(d)} km away` : "";
     });
+    placePrices(box);
     nb.disabled = false; nb.textContent = "Sorted by distance";
   }, () => { nb.disabled = false; fallback(); }, { timeout: 8000, maximumAge: 6e5 });
 });

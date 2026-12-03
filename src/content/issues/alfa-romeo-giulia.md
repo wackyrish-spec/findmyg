@@ -3,7 +3,7 @@ make: Alfa Romeo
 model: Giulia
 title: "Alfa Romeo Giulia known issues: leaks, software fixes and recalls, and what to ask in Dubai"
 description: "Timing cover oil leaks, coolant hose leaks, jerky stop-start, gearbox warnings and recalls on the Giulia (952, 2017 on), how big each job is, and what to ask a Dubai garage."
-updated: "Nov 2026"
+updated: "2026-11-13"
 author: "KnowsMyCar editorial"
 status: published
 sourced_issues: 9
