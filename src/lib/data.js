@@ -279,6 +279,9 @@ export const DEALER_NOTES = {
 export function splitBrand(garages, make, model) {
   const ranked = [], others = [], dealers = [], outside = [];
   garages.forEach((g) => (g.isDealer ? dealers : g.outsideDubai && !g.worthDrive ? outside : realFor(g, make, model) || (model && realFor(g, make)) ? ranked : others).push(g));
+  // Daniel 3 Dec: card badge tier first (Strong, Good, rest), then owner discussions, then review mentions; rankFor order breaks ties; ranking floor stays last.
+  const t = new Map(ranked.map((g, i) => { const w = cardWhy(g, make, model || null); return [g, { i, b: w.badge || 0, d: w.threads || 0, m: (model ? w.mm : w.m) || w.m || 0 }]; }));
+  ranked.sort((a, b) => { const x = t.get(a), y = t.get(b); return lowRated(a) - lowRated(b) || y.b - x.b || y.d - x.d || y.m - x.m || x.i - y.i; });
   return { ranked, others: ranked.length < OTHERS_MIN ? others : [], dealers, outside };
 }
 export function splitGeneral(garages) {
