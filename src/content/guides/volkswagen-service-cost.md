@@ -12,7 +12,7 @@ schema: Article + FAQPage (3 FAQs below); no Review/AggregateRating markup
 review_by: 31 Mar 2027, or sooner if Data finds a VW dealer price
 ---
 
-**Short answer:** independent garages in Dubai publish a Volkswagen minor service (oil, filter and checks) at about AED 250 to 640 for a Golf, Polo, Jetta, Passat or Tiguan, AED 726 for a Golf GTI or Golf R at the one garage that prices by model, and AED 814 to 979 for a Touareg. A major service runs from about AED 350 at the cheapest garage to AED 2,552 to 3,861 where gearbox oil is included. VW dealers in the UAE don't publish service prices, so get their quote in writing and compare.
+**Short answer:** independent garages in Dubai publish a Volkswagen minor service (oil, filter and checks) at about AED 250 to 640 for a Golf, Polo, Jetta, Passat or Tiguan, AED 726 for a Golf GTI or Golf R at the one garage that prices by model, and AED 814 to 979 for a Touareg. A major service runs from about AED 350 to AED 2,552 to 3,861, depending on what's included (the top prices include gearbox oil). VW dealers in the UAE don't publish service prices, so get their quote in writing and compare.
 
 **Got a dealer quote?** [Check it here](/check-a-quote/) against what independents publish and what other owners paid.
 
