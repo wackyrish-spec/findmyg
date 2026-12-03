@@ -32,7 +32,7 @@ review_by: 31 Mar 2027, or sooner if Data finds a VW dealer price
 
 *Prices checked 8 Nov to 1 Dec 2026. "From" is the garage's starting price.*
 
-**Why the spread is so wide:** the cheapest prices are usually oil and filter with a quick check. On a GTI or Golf R, ask which oil is used (it should meet VW 504 00 or 502 00 spec, depending on the engine), whether the service indicator is reset with VW diagnostic software, and whether VAT is included.
+**Why the spread is so wide:** the lower prices are usually oil and filter with a quick check. On a GTI or Golf R, ask which oil is used (it should meet VW 504 00 or 502 00 spec, depending on the engine), whether the service indicator is reset with VW diagnostic software, and whether VAT is included.
 
 ## Major service
 

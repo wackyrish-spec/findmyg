@@ -12,7 +12,7 @@ schema: Article + FAQPage (3 FAQs below); no Review/AggregateRating markup
 review_by: 31 Mar 2027, or sooner if Data finds an Audi dealer price (then switch the title to "dealer vs independent")
 ---
 
-**Short answer:** independent garages in Dubai publish an Audi minor service (oil, filter and checks) at about AED 260 to 1,400, depending on the garage, the engine and whether genuine parts are used. A major service runs from about AED 370 at the cheapest garage to AED 2,552 for the most complete one, which includes gearbox oil. An AC re-gas is about AED 240 to 370. Audi dealers in the UAE don't publish service prices, so the only way to compare is to get their quote in writing and set it next to these.
+**Short answer:** independent garages in Dubai publish an Audi minor service (oil, filter and checks) at about AED 260 to 1,400, depending on the garage, the engine and whether genuine parts are used. A major service runs from about AED 370 to AED 2,552, depending on what's included (the top price includes gearbox oil). An AC re-gas is about AED 240 to 370. Audi dealers in the UAE don't publish service prices, so the only way to compare is to get their quote in writing and set it next to these.
 
 **Got a dealer quote?** [Check it here](/check-a-quote/) against what independents publish and what other owners paid.
 
@@ -31,7 +31,7 @@ review_by: 31 Mar 2027, or sooner if Data finds an Audi dealer price (then switc
 
 *Prices checked 11 Nov to 1 Dec 2026. "From" is the garage's starting price.*
 
-**Why the spread is so wide:** the cheapest prices are usually oil and filter with a quick check. A proper Audi minor service should use oil that meets VW/Audi spec (for example VW 504 00 or 508 00, depending on the engine), reset the service indicator with diagnostic software, and include a scan for stored faults. Ask which oil is used, what's checked, and whether VAT is included.
+**Why the spread is so wide:** the lower prices are usually oil and filter with a quick check. A proper Audi minor service should use oil that meets VW/Audi spec (for example VW 504 00 or 508 00, depending on the engine), reset the service indicator with diagnostic software, and include a scan for stored faults. Ask which oil is used, what's checked, and whether VAT is included.
 
 ## Major service
 
