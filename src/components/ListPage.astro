@@ -1,4 +1,5 @@
 ---
+import KeyFacts from "./KeyFacts.astro";
 import Base from "../layouts/Base.astro";
 import GarageCard from "./GarageCard.astro";
 import HelpFeedback from "./HelpFeedback.astro";
@@ -8,7 +9,7 @@ import { DATA_UPDATED, fmtDate, basisCounts } from "../lib/data.js";
 const {
   title, description, h1, lead, introText = null, garages, make = null, model = null,
   noindex, crumbs = [], related = [], pathKey, ogImage, makeFilter = [], dvi = [], dviNote = null, modelChips = [], problems = [], owners = null, faq = [], answer = null,
-  notes = null, outside = [], others = [], othersLabel = "Also in Dubai, no reviews for your car yet", dealers = [], dealerPrices = [], dealerNote = null,
+  priceTable = null, notes = null, outside = [], others = [], othersLabel = "Also in Dubai, no reviews for your car yet", dealers = [], dealerPrices = [], dealerNote = null,
 } = Astro.props;
 const pageUrl = new URL(Astro.url.pathname, Astro.site).toString();
 const shareText = `${h1}, on ${SITE.name}: ${pageUrl}?ref=wa-share`;
@@ -43,6 +44,7 @@ const faqLd = faq.length ? { "@context": "https://schema.org", "@type": "FAQPage
       <h1>{h1}</h1>
       {(R > 0 || DATA_UPDATED) && <p class="basis">{R > 0 && <>We read <b>{R.toLocaleString("en-US")}</b> reviews{T > 0 && <> and <b>{T}</b> Reddit and forum discussions</>} to find these. </>}{DATA_UPDATED && <>Updated <time datetime={DATA_UPDATED}>{fmtDate(DATA_UPDATED)}</time>.</>}</p>}
       <p class="answer">{ans1}</p>
+      <KeyFacts updated={DATA_UPDATED} answer={ans1} reviews={R} threads={T} auto={!!make && !noindex && !thin} />
       <div class="ctrls">
         <button class="pill ctl" type="button" data-setcar><span data-carset>Set your car</span></button>
         {garages.some((g) => g.lat && g.lng) && <button class="pill ctl" type="button" id="nearBtn">Near me</button>}
@@ -57,6 +59,19 @@ const faqLd = faq.length ? { "@context": "https://schema.org", "@type": "FAQPage
       )}
       <div class="resort" id="resort" hidden></div>
     </div></div>
+    {priceTable && (
+      <section class="card panel ptbl" id="prices">
+        <h2>{priceTable.heading}</h2>
+        <div class="tbl"><table class="stack"><thead><tr>{priceTable.cols.map((c) => <th>{c}</th>)}</tr></thead><tbody>
+          {priceTable.rows.map((r) => <tr>{r.map((v, i) => <td data-label={priceTable.cols[i]}>{v}</td>)}</tr>)}
+        </tbody></table></div>
+        {priceTable.notes?.map((n) => <p class="muted" style="font-size:13px;margin:8px 0 0">{n}</p>)}
+        <p class="muted" style="font-size:13px;margin:8px 0 0">{priceTable.caveat} <a href="/check-a-quote/">Check a quote</a></p>
+        <p class="muted" style="font-size:12px;margin:8px 0 0">Sources: {priceTable.sources.map((x, i) => <>{i > 0 && " · "}<a href={x.url} target="_blank" rel="noopener nofollow">{x.label}</a></>)}</p>
+      </section>
+    )}
+    {/* Daniel 3 Dec: say how the list is ordered, from rankFor() in lib/data.js (spec evidence, model match, review mentions). */}
+    {make && garages.length > 1 && <p class="basis sortline">Sorted by owner evidence: garages owners back most for {model ? `the ${model}` : make} come first.</p>}
     <p class="muted nearout" id="nearOut" hidden></p>
     {makeFilter.length > 0 && <p class="muted" id="makeFilterOut" aria-live="polite"></p>}
     <div class="results" id="results" data-make={make || ""} data-model={model || ""}>

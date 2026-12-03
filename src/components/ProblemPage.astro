@@ -1,4 +1,5 @@
 ---
+import KeyFacts from "./KeyFacts.astro";
 // Model-problem page (seo/model-problem-pages-plan.md): sourced content, then garages whose reviews mention the job, then sources.
 import Base from "../layouts/Base.astro";
 import GarageCard from "./GarageCard.astro";
@@ -29,6 +30,7 @@ const crumbs = [{ name: "Dubai", url: "/dubai/" }, { name: b.make, url: `/dubai/
   <article class="wrap prose issues" style="padding-block:20px 24px;max-width:760px">
     <h1>{fm.h1 || fm.title}</h1>
     <p class="muted">Updated {new Date(p.updated).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" })}{list.length > 0 && <> · <a href="#garages">{list.length} garages</a></>}</p>
+    <KeyFacts updated={p.updated} />
     <Fragment set:html={body} />
   </article>
   <section class="wrap" id="garages" style="padding-bottom:24px">

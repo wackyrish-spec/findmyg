@@ -1,0 +1,25 @@
+---
+// Garage key facts (Karim 3 Dec). Same box as KeyFacts, but every line is one the garage page already builds
+// from its own data (counts, discussions, praise), so nothing in it is new and no count can drift.
+// Shown on every evidenced, indexable garage page (sprint 3 Dec).
+const { items = [], updated } = Astro.props;
+// Sprint 3 Dec: every evidenced garage page (the template passes no items for dealers or pages without evidence).
+const facts = items.filter((t) => t && String(t).trim());
+const d = updated ? new Date(updated) : null;
+const iso = d && !isNaN(d) ? d.toISOString().slice(0, 10) : "";
+const fmt = (x) => new Date(x).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" });
+---
+{facts.length >= 2 && (
+  <aside class="keyfacts" aria-labelledby="gkf-h">
+    <h2 id="gkf-h">Key facts</h2>
+    <ul>{facts.map((t) => <li>{t}</li>)}</ul>
+    {iso && <p class="kf-upd">Last checked <time datetime={iso}>{fmt(iso)}</time></p>}
+  </aside>
+)}
+<style>
+  .keyfacts { border: 1px solid rgba(127,127,127,.35); border-radius: 12px; padding: 12px 16px; margin: 12px 0 16px; max-width: 760px; }
+  .keyfacts h2 { font-size: 1rem; margin: 0 0 6px; }
+  .keyfacts ul { margin: 0; padding-left: 1.1em; }
+  .keyfacts li { margin: 4px 0; line-height: 1.45; }
+  .kf-upd { margin: 8px 0 0; font-size: .85em; opacity: .75; }
+</style>

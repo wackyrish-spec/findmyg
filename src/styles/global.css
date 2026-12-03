@@ -580,3 +580,17 @@ footer .flinks .linkbtn{color:inherit;font-size:inherit}
 .gtbl .srcm{display:none}
 @media (max-width:600px){.gtbl table{min-width:0}.gtbl th,.gtbl td{padding:8px}.gtbl .srct th:last-child,.gtbl .srct td:last-child{display:none}.gtbl .srcm{display:block;margin-top:4px;font-size:12px;color:var(--muted)}.gtbl .srcm a{color:inherit}}
 @media (max-width:600px){.gtbl .hidec2 th:nth-child(2),.gtbl .hidec2 td:nth-child(2){display:none}.gtbl .hidec3 th:nth-child(3),.gtbl .hidec3 td:nth-child(3){display:none}.gtbl .hidec4 th:nth-child(4),.gtbl .hidec4 td:nth-child(4){display:none}.gtbl .hidec5 th:nth-child(5),.gtbl .hidec5 td:nth-child(5){display:none}}
+/* Brand-hub price table (Porsche, 3 Dec): a normal table on wide screens, one card per model below 600px (Yuki). */
+.ptbl table.stack td:first-child{font-weight:600}
+@media (max-width:600px){
+  .ptbl table.stack thead{display:none}
+  .ptbl table.stack, .ptbl table.stack tbody, .ptbl table.stack tr, .ptbl table.stack td{display:block;width:auto;min-width:0!important;max-width:100%}
+  .ptbl table.stack td{overflow-wrap:anywhere}
+  .ptbl table.stack tr{border:1px solid var(--line,#e5e5e5);border-radius:10px;padding:8px 10px;margin:0 0 10px}
+  .ptbl table.stack td{border:0;padding:3px 0;min-width:0;white-space:normal}
+  .ptbl table.stack td:first-child{font-size:16px}
+  .ptbl table.stack td:not(:first-child)::before{content:attr(data-label);display:block;font-size:12px;color:var(--muted,#666)}
+  .ptbl .tbl{overflow:visible}
+}
+.sortline{margin:4px 0 10px}
+@media (max-width:400px){.dvi .ptable{table-layout:fixed}.dvi .ptable td.num{white-space:normal}.dvi .ptable th,.dvi .ptable td{padding-left:4px;padding-right:4px;overflow-wrap:anywhere}}
