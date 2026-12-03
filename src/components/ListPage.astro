@@ -64,6 +64,8 @@ const faqLd = faq.length ? { "@context": "https://schema.org", "@type": "FAQPage
       )}
       <div class="resort" id="resort" hidden></div>
     </div></div>
+    {/* Daniel 3 Dec: says how splitBrand() orders the list (badge tier, then owner discussions, then review mentions). Yuki: wording + 16px top margin. */}
+    {make && garages.length > 1 && <p class="basis sortline">Sorted by owner evidence, strongest first.</p>}
     <p class="muted nearout" id="nearOut" hidden></p>
     {makeFilter.length > 0 && <p class="muted" id="makeFilterOut" aria-live="polite"></p>}
     <div class="results" id="results" data-make={make || ""} data-model={model || ""}>

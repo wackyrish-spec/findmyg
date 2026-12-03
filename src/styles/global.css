@@ -596,3 +596,4 @@ footer .flinks .linkbtn{color:inherit;font-size:inherit}
 .ptbl .pjob{display:none}
 @media (max-width:600px){.ptbl .pjob{display:inline}}
 @media (max-width:400px){.dvi .ptable{table-layout:fixed}.dvi .ptable td.num{white-space:normal}.dvi .ptable th,.dvi .ptable td{padding-left:4px;padding-right:4px;overflow-wrap:anywhere}}
+.sortline{margin:12px 0 8px}
