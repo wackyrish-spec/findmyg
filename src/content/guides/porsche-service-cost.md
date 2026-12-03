@@ -22,8 +22,8 @@ I look after a Cayenne myself, and the one thing I'd tell any Porsche owner out 
 | Model | Dealer, Porsche Service Centre Al Quoz (starting price, incl. VAT) | Independent: Deutsche Technik (VAT not stated) |
 |---|---|---|
 | Macan (95B) | 1,535 | 638 (Macan) to 891 (Macan S / Turbo) |
-| Cayenne 958 (E2, 2011 to 2017) | 1,590 | 814 (Cayenne) to 1,144 (Turbo) |
-| Cayenne 9Y0 (E3, 2018 on) | 1,960 | 814 (Cayenne) to 1,144 (Turbo) |
+| Cayenne 958 (2011–17) | 1,590 | 814 (Cayenne) to 1,144 (Turbo) |
+| Cayenne 9Y0 (2018 on) | 1,960 | 814 (Cayenne) to 1,144 (Turbo) |
 | Panamera (971) | 1,816 | 814 (Panamera) to 1,067 (S / 4S / GTS) |
 | 911 (992) | 2,265 | 1,299 (911 to GTS) to 1,499 (Turbo / GT3) |
 | Boxster / Cayman | not in the promo | 1,099 |

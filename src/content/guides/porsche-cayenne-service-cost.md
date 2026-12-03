@@ -35,8 +35,8 @@ A minor service here means engine oil, oil filter and the basic checks. Some pac
 
 | Who | Cayenne | Price (AED) | Source |
 |---|---|---|---|
-| Porsche Service Centre, Al Quoz (dealer) | 958 (E2, 2011 to 2017) | 1,590 starting price, incl. VAT | [Dealer Q4 2026 service promo](https://dealer.porsche.com/ae/dubai/en-GB/Service-Promo-Q4_2026) |
-| Porsche Service Centre, Al Quoz (dealer) | 9Y0 (E3, 2018 on) | 1,960 starting price, incl. VAT | [Dealer Q4 2026 service promo](https://dealer.porsche.com/ae/dubai/en-GB/Service-Promo-Q4_2026) |
+| Porsche Service Centre, Al Quoz (dealer) | 958 (2011–17) | 1,590 starting price, incl. VAT | [Dealer Q4 2026 service promo](https://dealer.porsche.com/ae/dubai/en-GB/Service-Promo-Q4_2026) |
+| Porsche Service Centre, Al Quoz (dealer) | 9Y0 (2018 on) | 1,960 starting price, incl. VAT | [Dealer Q4 2026 service promo](https://dealer.porsche.com/ae/dubai/en-GB/Service-Promo-Q4_2026) |
 | Deutsche Technik (independent) | Cayenne / S, GTS / Turbo | 814 / 1,067 / 1,144, VAT not stated | [Garage's own price list](https://dtservicecentre.com/porsche-service-cost-dubai/) |
 | AMF Auto Services, PorscheGarage.ae (independent) | Cayenne GTS | 998 to 1,575, incl. VAT | [Garage's own price list](https://porschegarage.ae/cayenne/gts/) |
 | PRO.CTO (independent) | Any Porsche | from 699, oil + filter + checks | [Garage's own price list](https://procto.ae/porsche-price.html) |

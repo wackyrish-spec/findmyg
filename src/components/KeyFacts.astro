@@ -2,7 +2,7 @@
 // Key facts block (Karim 29 Nov, seo/key-facts-2026-11-29.md). Shown under the H1 when the page's path is in key-facts.json.
 // Daniel 29 Nov: one date per page (the page's own date is passed in), and counts come from the page's own build variables.
 import FACTS from "../content/key-facts.json";
-const { updated, answer = "", reviews = 0, threads = 0, auto = false } = Astro.props;
+const { updated, answer = "", reviews = 0, threads = 0, auto = false, absorb = false } = Astro.props;
 const path = Astro.url.pathname.endsWith("/") ? Astro.url.pathname : `${Astro.url.pathname}/`;
 // Sprint 3 Dec: brand and model pages not in the hand-written list get the same box from their own variables only.
 const AUTO = { facts: [
@@ -11,9 +11,15 @@ const AUTO = { facts: [
   { text: "Garages can't pay to be listed or ranked." },
 ] };
 const kf = FACTS[path] || (auto ? AUTO : null);
+// When the page's answer and basis lines move into the box (absorb), make sure both are in it, answer first.
+const kf2 = kf && absorb ? { ...kf, facts: [
+  ...(kf.facts.some((f) => /\{answer\}/.test(f.text)) ? [] : [{ text: "{answer}" }]),
+  ...kf.facts,
+  ...(kf.facts.some((f) => /\{reviews\}/.test(f.text)) ? [] : [AUTO.facts[1]]),
+] } : kf;
 const fill = (t) => t.replace("{answer}", answer).replace("{reviews}", Number(reviews).toLocaleString("en-US")).replace("{threads}", String(threads));
 // A line whose variable is missing on this build is dropped, never shown with a blank or a zero.
-const facts = kf ? kf.facts.filter((f) => !(/\{answer\}/.test(f.text) && !answer) && !(/\{reviews\}/.test(f.text) && !(reviews > 0))).map((f) => ({ ...f, text: fill(f.text) })) : [];
+const facts = kf2 ? kf2.facts.filter((f) => !(/\{answer\}/.test(f.text) && !answer) && !(/\{reviews\}/.test(f.text) && !(reviews > 0))).map((f) => ({ ...f, text: fill(f.text) })) : [];
 const iso = /^\d{4}-\d{2}-\d{2}/.test(String(updated || "")) ? String(updated).slice(0, 10) : "";
 const fmt = (d) => new Date(d).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" });
 ---
@@ -36,4 +42,6 @@ const fmt = (d) => new Date(d).toLocaleDateString("en-GB", { day: "numeric", mon
   .kf-src { opacity: .75; font-size: .9em; }
   .kf-src a { color: inherit; }
   .kf-upd { margin: 8px 0 0; font-size: .85em; opacity: .75; }
+  /* Daniel 3 Dec: first garage card within 600px at 360px wide, so the box shows at most 3 lines on phones (the rest stays in the page for AI answers and desktop). */
+  @media (max-width: 600px) { .keyfacts li:nth-child(n+4) { display: none; } .keyfacts { padding: 10px 14px; margin: 8px 0 12px; } .keyfacts li { font-size: .93em; line-height: 1.36; margin: 3px 0; } .keyfacts h2 { margin: 0 0 4px; } .kf-upd { margin-top: 6px; } }
 </style>
