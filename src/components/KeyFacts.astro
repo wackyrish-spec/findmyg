@@ -12,11 +12,14 @@ const AUTO = { facts: [
 ] };
 const kf = FACTS[path] || (auto ? AUTO : null);
 // When the page's answer and basis lines move into the box (absorb), make sure both are in it, answer first.
-const kf2 = kf && absorb ? { ...kf, facts: [
-  ...(kf.facts.some((f) => /\{answer\}/.test(f.text)) ? [] : [{ text: "{answer}" }]),
-  ...kf.facts,
-  ...(kf.facts.some((f) => /\{reviews\}/.test(f.text)) ? [] : [AUTO.facts[1]]),
-] } : kf;
+// Yuki 3 Dec: the scale line ("We read N reviews...") goes right after the answer, so it is one of the 3 lines phones show.
+const hasAns = (f) => /\{answer\}/.test(f.text);
+const kf2 = kf && absorb ? (() => {
+  const base = [...(kf.facts.some(hasAns) ? [] : [{ text: "{answer}" }]), ...kf.facts];
+  if (kf.facts.some((f) => /\{reviews\}/.test(f.text))) return { ...kf, facts: base };
+  const at = base.findIndex(hasAns) + 1;
+  return { ...kf, facts: [...base.slice(0, at), AUTO.facts[1], ...base.slice(at)] };
+})() : kf;
 const fill = (t) => t.replace("{answer}", answer).replace("{reviews}", Number(reviews).toLocaleString("en-US")).replace("{threads}", String(threads));
 // A line whose variable is missing on this build is dropped, never shown with a blank or a zero.
 const facts = kf2 ? kf2.facts.filter((f) => !(/\{answer\}/.test(f.text) && !answer) && !(/\{reviews\}/.test(f.text) && !(reviews > 0))).map((f) => ({ ...f, text: fill(f.text) })) : [];
