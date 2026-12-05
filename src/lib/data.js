@@ -141,7 +141,9 @@ function norm(g) {
     // Product spec: a garage ranks only if owners can reach or find it.
     contactable: !!(g.phone || g.whatsapp || g.maps_url || (g.lat && g.lng)),
     founderPick: specs.some((s) => s.basis === "founder"),
-    outsideDubai: (g.emirate && !/dubai/i.test(g.emirate)) || OUTSIDE.test(`${g.area || ""} ${g.city || ""} ${g.address || ""}`) || (g.specialties || []).some((s) => /not Dubai/i.test(s.evidence || "")),
+    // Omar 3 Dec: Sharjah garages rank in Dubai lists with a "Sharjah" label; other emirates stay in the outside section.
+    sharjah: /sharjah/i.test(g.emirate || ""),
+    outsideDubai: !/sharjah/i.test(g.emirate || "") && ((g.emirate && !/dubai/i.test(g.emirate)) || OUTSIDE.test(`${g.area || ""} ${g.city || ""} ${g.address || ""}`) || (g.specialties || []).some((s) => /not Dubai/i.test(s.evidence || ""))),
     hasEvidence: g.business_type !== "dealer" && specs.some(real),
     topConf: Math.max(0, ...specs.map((s) => s.conf)),
     areaGroup,

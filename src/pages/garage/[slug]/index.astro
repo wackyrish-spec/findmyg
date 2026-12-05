@@ -31,11 +31,13 @@ const tidy = (n) => {
   if (t === t.toUpperCase() && /[A-Z]{4}/.test(t)) t = t.split(" ").map((w) => (w.length > 3 ? w.charAt(0) + w.slice(1).toLowerCase() : w)).join(" ");
   return t;
 };
-const outside = g.outsideDubai || g.worthDrive;
+const outside = g.outsideDubai || g.worthDrive || g.sharjah;
 const areaT = g.areaGroup || (/al q[uo]{1,2}z/i.test(g.area || "") ? "Al Quoz" : g.area) || "";
 const placeT = outside ? (g.emirate || areaT || "UAE") : `${areaT || "Dubai"}${areaT ? ", Dubai" : ""}`;
 let tName = tidy(g.name).replace(/,?\s*Dubai$/i, "");
 if (areaT && tName.toLowerCase().endsWith(areaT.toLowerCase()) && tName.length > areaT.length + 3) tName = tName.slice(0, -areaT.length).replace(/[\s,-]+$/, "");
+// 5 Dec: a listing tagline after a dash that says "best" never goes in the title (check-html rule).
+tName = tName.replace(/\s+[-|–]\s+[^-|–]*\bbest\b.*$/i, "").trim() || tName;
 const realSpecs = g.specs.filter((s) => s.conf >= 2 && /reviews|community|founder/.test(s.basis || ""));
 const showsPrice = ((g.hasEvidence || g.ownerCount > 0 || g.isDealer) && (benchmarks(g).length > 0 || g.prices.length > 0)) || g.ownerReviews.some((r) => r.price_paid > 0);
 // Karim 20 Nov (seo/garage-upgrade-2026-11-24.md): titles and meta that answer "[garage] reviews" with what owners say.
