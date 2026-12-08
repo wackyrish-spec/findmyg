@@ -3,9 +3,9 @@ slug: lexus-service-cost
 url: /dubai/lexus/service-cost/
 title: "Lexus service cost in Dubai: dealer vs independent"
 description: "Lexus oil service, minor and major service, brakes and AC in Dubai: what 4 independent garages publish, from about AED 150. Sources and dates shown."
-h1: "Lexus service cost in Dubai: what independent garages charge"
+h1: "Lexus service cost in Dubai: dealer vs independent"
 status: approved by PM Daniel (prices checked against CSV, 3 Dec 2026)
-updated: 2026-12-03
+updated: 2026-12-08
 data_source: data/price-benchmarks.csv (Lexus rows, as of 12 to 27 Nov 2026)
 links_to: /dubai/lexus/, /dubai/lexus/lx/, /dubai/problem/ac-not-cold/, /check-a-quote/
 schema: Article + FAQPage (3 FAQs below); no Review/AggregateRating markup
