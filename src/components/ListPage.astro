@@ -49,7 +49,7 @@ const faqLd = faq.length ? { "@context": "https://schema.org", "@type": "FAQPage
       <h1>{h1}</h1>
       {!kfMoves && (R > 0 || DATA_UPDATED) && <p class="basis">{R > 0 && <>We read <b>{R.toLocaleString("en-US")}</b> reviews{T > 0 && <> and <b>{T}</b> Reddit and forum discussions</>} to find these. </>}{DATA_UPDATED && <>Updated <time datetime={DATA_UPDATED}>{fmtDate(DATA_UPDATED)}</time>.</>}</p>}
       {!kfMoves && <p class="answer">{ans1}</p>}
-      <KeyFacts updated={DATA_UPDATED} answer={ans1} reviews={R} threads={T} auto={autoKF} absorb={kfMoves} />
+      <KeyFacts updated={DATA_UPDATED} answer={ans1} reviews={R} threads={T} auto={autoKF} absorb={kfMoves} quote={make ? { make, model } : null} />
       <div class="ctrls">
         <button class="pill ctl" type="button" data-setcar><span data-carset>Set your car</span></button>
         {garages.some((g) => g.lat && g.lng) && <button class="pill ctl" type="button" id="nearBtn">Near me</button>}

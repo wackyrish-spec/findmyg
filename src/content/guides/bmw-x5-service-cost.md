@@ -1,7 +1,7 @@
 ---
 slug: bmw-x5-service-cost
 url: /dubai/bmw/x5/service-cost/
-title: "BMW X5 service cost in Dubai: independent prices"
+title: "BMW X5 service cost in Dubai: independent garage prices"
 description: "BMW X5 minor service, oil change and front brake pads in Dubai: what 4 independent garages publish, from about AED 500. BMW dealers don't publish prices. Sources and dates shown."
 h1: "BMW X5 service cost in Dubai: what independent garages charge"
 status: approved by PM Daniel (prices checked against CSV, 3 Dec 2026)

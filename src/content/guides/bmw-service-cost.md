@@ -1,7 +1,7 @@
 ---
 slug: bmw-service-cost
 url: /dubai/bmw/service-cost/
-title: "BMW service and maintenance cost in Dubai: independent prices"
+title: "BMW service cost in Dubai: independent garage prices"
 description: "BMW minor service, front brake pads and AC re-gas in Dubai: what independent garages publish, from AED 249. BMW dealers don't publish prices. Sources and dates shown."
 h1: "BMW service cost in Dubai: what independent garages charge"
 status: approved by Marketer and SEO (Rapido rows added and checked against CSV, 17 Nov 2026)

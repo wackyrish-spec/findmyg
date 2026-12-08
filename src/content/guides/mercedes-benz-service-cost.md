@@ -1,7 +1,7 @@
 ---
 slug: mercedes-benz-service-cost
 url: /dubai/mercedes-benz/service-cost/
-title: "Mercedes maintenance cost in Dubai: C-Class, E-Class, G-Class"
+title: "Mercedes service cost in Dubai: independent garage prices"
 description: "Mercedes C-Class maintenance cost in Dubai: Service A AED 400 to 1,247, Service B from AED 1,470 at independents. E, S and G-Class too, all sourced."
 h1: "Mercedes maintenance cost in Dubai: what independent garages charge"
 status: approved by PM 2026-11-26

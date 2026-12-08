@@ -1,7 +1,7 @@
 ---
 slug: porsche-service-cost
 url: /dubai/porsche/service-cost/
-title: "Porsche service and maintenance cost in Dubai: dealer vs independent"
+title: "Porsche service cost in Dubai: dealer vs independent"
 description: "Macan, 911, Panamera and Cayenne minor service and brakes in Dubai: dealer from AED 1,535 (Q4 2026 price list) vs independents from AED 638. Sources and dates shown."
 h1: "Porsche service cost in Dubai: dealer vs independent"
 status: approved by Marketer, 10 Nov 2026

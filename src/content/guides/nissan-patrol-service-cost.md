@@ -1,7 +1,7 @@
 ---
 slug: nissan-patrol-service-cost
 url: /dubai/nissan/patrol/service-cost/
-title: "Nissan Patrol service cost in Dubai: independent prices"
+title: "Nissan Patrol service cost in Dubai: independent garage prices"
 description: "Nissan Patrol minor and major service, brakes and AC re-gas in Dubai: what 5 independent garages publish, from about AED 250. Sources and dates shown."
 h1: "Nissan Patrol service cost in Dubai: what independent garages charge"
 status: approved by PM Daniel (prices checked against CSV, 3 Dec 2026)

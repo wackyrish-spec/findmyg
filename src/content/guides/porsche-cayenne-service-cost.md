@@ -1,7 +1,7 @@
 ---
 slug: porsche-cayenne-service-cost
 url: /dubai/porsche/cayenne/service-cost/
-title: "Porsche Cayenne maintenance cost in Dubai (2026 prices)"
+title: "Porsche Cayenne service cost in Dubai: dealer vs independent"
 description: "Cayenne maintenance cost in Dubai by job: minor service AED 1,590+ at the dealer vs from AED 814 at Cayenne specialists. Oil, brakes, major service."
 h1: "Porsche Cayenne maintenance cost in Dubai: dealer vs independent"
 status: approved by PM 2026-11-25

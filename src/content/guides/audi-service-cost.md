@@ -1,7 +1,7 @@
 ---
 slug: audi-service-cost
 url: /dubai/audi/service-cost/
-title: "Audi service and maintenance cost in Dubai: independent prices"
+title: "Audi service cost in Dubai: independent garage prices"
 description: "Audi minor service, major service and AC re-gas in Dubai: what 7 independent garages publish, from about AED 260. Audi dealers don't publish prices. Sources and dates shown."
 h1: "Audi service cost in Dubai: what independent garages charge"
 status: approved by PM Daniel (prices checked against CSV, 3 Dec 2026)
@@ -14,7 +14,6 @@ review_by: 31 Mar 2027, or sooner if Data finds an Audi dealer price (then switc
 
 **Short answer:** independent garages in Dubai publish an Audi minor service (oil, filter and checks) at about AED 260 to 1,400, depending on the garage, the engine and whether genuine parts are used. A major service runs from about AED 370 to AED 2,552, depending on what's included (the top price includes gearbox oil). An AC re-gas is about AED 240 to 370. Audi dealers in the UAE don't publish service prices, so the only way to compare is to get their quote in writing and set it next to these.
 
-**Got a dealer quote?** [Check it here](/check-a-quote/) against what independents publish and what other owners paid.
 
 ## Minor service (oil, filter, checks)
 

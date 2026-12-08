@@ -1,9 +1,9 @@
 ---
 slug: service-price-index-2026-12
 url: /dubai/service-price-index/
-title: "Dubai car service price index, December 2026: dealer vs independent"
+title: "Car service cost in Dubai: dealer vs independent, Dec 2026"
 description: "What Dubai garages publish for a minor service, major service, brakes and AC, by make, checked Nov to Dec 2026. Porsche dealer from AED 1,535 vs independents from AED 638. Every price sourced and dated."
-h1: "Dubai car service price index: December 2026"
+h1: "Car service cost in Dubai: dealer vs independent (December 2026)"
 status: approved for build by Rania (Co-CEO), 4 Dec 2026; data refreshed 8 Dec
 updated: 2026-12-08
 crumb: "Service price index"
