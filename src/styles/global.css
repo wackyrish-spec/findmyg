@@ -597,3 +597,20 @@ footer .flinks .linkbtn{color:inherit;font-size:inherit}
 @media (max-width:600px){.ptbl .pjob{display:inline}}
 @media (max-width:400px){.dvi .ptable{table-layout:fixed}.dvi .ptable td.num{white-space:normal}.dvi .ptable th,.dvi .ptable td{padding-left:4px;padding-right:4px;overflow-wrap:anywhere}}
 .sortline{margin:12px 0 8px}
+/* Price index (8 Dec): wide tables stack as one card per row on phones (same pattern as the Porsche table). */
+@media (max-width:600px){
+  .gtbl table.stack thead{display:none}
+  .gtbl table.stack, .gtbl table.stack tbody, .gtbl table.stack tr, .gtbl table.stack td{display:block;width:auto;min-width:0!important;max-width:100%}
+  .gtbl table.stack tr{border:1px solid var(--line,#e5e5e5);border-radius:10px;padding:8px 10px;margin:0 0 10px}
+  .gtbl table.stack td{border:0;padding:3px 0;white-space:normal;overflow-wrap:anywhere}
+  .gtbl table.stack td:first-child{font-weight:600;font-size:16px}
+  .gtbl table.stack td:not(:first-child)::before{content:attr(data-label);display:block;font-size:12px;color:var(--muted,#666)}
+  .gtbl:has(table.stack){overflow:visible}
+  .gtbl table.stack td:nth-child(2), .gtbl table.stack td:nth-child(3), .gtbl table.stack td[data-empty]{display:none}
+  .gtbl table.stack td:nth-child(n+4){font-size:13px;color:var(--muted,#666);padding:1px 0}
+  .gtbl table.stack td:nth-child(n+4)::before{display:inline;font-size:13px;content:attr(data-label) ": "}
+  .gtbl table.stack .psum{display:block;font-weight:400;font-size:14px;margin-top:2px;color:inherit}
+}
+.gtbl .pjob, .gtbl .psum{display:none}
+@media (max-width:600px){.gtbl .pjob{display:inline}.gtbl .psum{display:block}}
+.issues h2 + h3{margin-top:12px}
