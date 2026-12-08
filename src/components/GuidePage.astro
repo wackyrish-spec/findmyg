@@ -11,6 +11,8 @@ const html = (await f.compiledContent()).replace(/<table>([\s\S]*?)<\/table>/g, 
   // Yuki 28 Nov: a "Garage" column that isn't first or last also folds, as a muted line under the cell before it.
   const gi = heads.findIndex((h, i) => i > 0 && i < heads.length - 1 && h.toLowerCase() === "garage");
   const hasSrc = heads.at(-1)?.toLowerCase() === "source";
+  // Price index (8 Dec): a 5+ column table becomes one card per row below 600px, each cell labelled by its column.
+  if (g.hub && heads.length >= 5) return `<div class="tbl gtbl"><table class="stack">${inner.replace(/<tr>([\s\S]*?)<\/tr>/g, (row, cells) => { let i = 0; return `<tr>${cells.replace(/<td([^>]*)>/g, (m, a) => `<td${a} data-label="${heads[i++] || ""}">`)}</tr>`; })}</table></div>`;
   if (!hasSrc && gi < 0) return `<div class="tbl gtbl">${t}</div>`;
   const body = inner.replace(/<tr>([\s\S]*?)<\/tr>/g, (row, cells) => {
     const tds = [...cells.matchAll(/<td[^>]*>([\s\S]*?)<\/td>/g)];
@@ -27,15 +29,18 @@ const pageUrl = new URL(g.url, Astro.site).toString();
 const article = { "@context": "https://schema.org", "@type": "Article", headline: fm.h1 || fm.title, description: fm.description,
   dateModified: g.updated, datePublished: g.updated, mainEntityOfPage: pageUrl, author: { "@type": "Organization", name: "KnowsMyCar" },
   publisher: { "@type": "Organization", name: "KnowsMyCar" } };
+// Price index (8 Dec): Dataset markup next to Article, per Karim's copy.
+const dataLd = g.hub ? [{ "@context": "https://schema.org", "@type": "Dataset", name: fm.h1 || fm.title, description: fm.description, url: pageUrl,
+  dateModified: g.updated, creator: { "@type": "Organization", name: "KnowsMyCar" }, spatialCoverage: "Dubai, United Arab Emirates", temporalCoverage: "2026-11/2026-12" }] : [];
 const faqLd = g.faq.length ? [{ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: g.faq.map((x) => ({ "@type": "Question", name: x.q, acceptedAnswer: { "@type": "Answer", text: x.a } })) }] : [];
 // Cross-links: a model guide links its brand guide and vice versa.
 const siblings = g.service ? [] : GUIDES.filter((x) => x !== g && x.make === g.make && x.live);
 // Service guides (window tint): no make, no brand links, "Car care" crumb has no hub page yet.
 // Daniel 3 Dec: a model with no hub page (Macan) gets no model crumb or link; both point at the brand hub.
 const mHub = !!(m && b && b.models.some((x) => x.slug === m.slug));
-const crumbs = g.service ? [{ name: "Dubai", url: "/dubai/" }, { name: "Car care" }, { name: fm.crumb || "Window tint" }] : [{ name: "Dubai", url: "/dubai/" }, { name: b.make, url: `/dubai/${b.slug}/` }, ...(mHub ? [{ name: m.model, url: `/dubai/${b.slug}/${m.slug}/` }] : []), { name: "Service cost" }];
+const crumbs = g.hub ? [{ name: "Dubai", url: "/dubai/" }, { name: fm.crumb || fm.h1 }] : g.service ? [{ name: "Dubai", url: "/dubai/" }, { name: "Car care" }, { name: fm.crumb || "Window tint" }] : [{ name: "Dubai", url: "/dubai/" }, { name: b.make, url: `/dubai/${b.slug}/` }, ...(mHub ? [{ name: m.model, url: `/dubai/${b.slug}/${m.slug}/` }] : []), { name: "Service cost" }];
 ---
-<Base title={fm.title} description={fm.description} noindex={!g.live} jsonld={[article, ...faqLd]} crumbs={crumbs}>
+<Base title={fm.title} description={fm.description} noindex={!g.live} jsonld={[article, ...dataLd, ...faqLd]} crumbs={crumbs}>
   <article class="wrap prose issues" style="padding-block:20px 56px;max-width:760px">
     <h1>{fm.h1 || fm.title}</h1>
     <p class="muted">Updated {new Date(g.updated).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" })}</p>

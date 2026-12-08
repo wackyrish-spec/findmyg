@@ -1,0 +1,6 @@
+---
+import GuidePage from "../../../components/GuidePage.astro";
+import { HUBS } from "../../../lib/services.js";
+const g = HUBS.find((x) => x.url === "/dubai/service-price-index/");
+---
+<GuidePage g={g} b={null} />
