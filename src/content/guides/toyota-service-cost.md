@@ -1,18 +1,18 @@
 ---
 slug: toyota-service-cost
 url: /dubai/toyota/service-cost/
-title: "Land Cruiser and Prado service cost in Dubai: independent prices"
+title: "Land Cruiser service cost in Dubai: dealer vs independent"
 description: "Toyota Land Cruiser and Prado service, AC re-gas and brake pads in Dubai: what 5 independent garages publish, from about AED 250. Sources and dates shown."
-h1: "Land Cruiser and Prado service cost in Dubai: what independent garages charge"
+h1: "Land Cruiser and Prado service cost in Dubai: dealer vs independent"
 status: approved by PM Daniel (prices checked against CSV, 3 Dec 2026)
-updated: 2026-12-03
+updated: 2026-12-08
 data_source: data/price-benchmarks.csv (Toyota rows, as of 10 Nov to 2 Dec 2026)
 links_to: /dubai/toyota/, /dubai/toyota/land-cruiser/, /dubai/toyota/prado/, /dubai/problem/ac-not-cold/, /check-a-quote/
 schema: Article + FAQPage (3 FAQs below); no Review/AggregateRating markup
-review_by: 31 Mar 2027, or sooner if Data finds a Toyota dealer price
+review_by: 31 Mar 2027, or sooner if the dealer offer changes
 ---
 
-**Short answer:** independent garages in Dubai publish a Toyota minor service at about AED 250 to 400, and AED 450 to 800 for a 300-series Land Cruiser at the one garage that prices it separately. A major service runs from about AED 350 to 1,700, with the Land Cruiser at the top of that range. An AC re-gas is about AED 150 to 800, depending on the gas your car uses and whether a leak test is included. Toyota dealers in the UAE don't publish service prices, so get their quote in writing and compare.
+**Short answer:** independent garages in Dubai publish a Toyota minor service at about AED 250 to 400, and AED 450 to 800 for a 300-series Land Cruiser at the one garage that prices it separately. A major service runs from about AED 350 to 1,700, with the Land Cruiser at the top of that range. An AC re-gas is about AED 150 to 800, depending on the gas your car uses and whether a leak test is included. Al-Futtaim publishes an out-of-warranty offer; see below.
 
 **Got a dealer quote?** [Check it here](/check-a-quote/) against what independents publish and what other owners paid.
 
@@ -64,7 +64,7 @@ Newer Toyotas use R1234yf gas, which costs much more than the older R134a. That 
 
 ## Dealer or independent?
 
-We don't have a Toyota dealer service price yet. Toyota dealers in the UAE don't publish service prices. If you have a recent dealer quote, [check it here](/check-a-quote/).
+Al-Futtaim Toyota's "Welcome Back" offer, for 2022 and older SUVs including the Land Cruiser and Prado, lists a minor service at AED 471 and a major service at AED 2,099, both including VAT (published at AED 449 and 1,999 excluding VAT; [dealer's offer page](https://www.toyota.ae/en/offers/aftersales/welcome-back-offer/), checked 4 Dec 2026). The dealer's minor service sits inside the independent range; the major includes alignment and an AC top-up, so compare the itemised lists. See the [service price index](/dubai/service-price-index/). If you have a recent dealer quote, [check it here](/check-a-quote/).
 
 - **Under warranty or on a dealer service plan:** stay with the dealer for anything warranty-related, and check your terms first.
 - **Out of warranty:** a Land Cruiser specialist does routine work for much less. Ask for an itemised quote, with parts and labour listed separately.
@@ -74,7 +74,7 @@ See the [Land Cruiser](/dubai/toyota/land-cruiser/) and [Prado](/dubai/toyota/pr
 ## FAQ
 
 **How much is a Land Cruiser service in Dubai?**
-Independent garages publish a Toyota minor service at about AED 250 to 400. Britfix lists a 300-series Land Cruiser minor service at AED 450 to 800 and a major service at AED 750 to 1,200 (garage price pages, Nov 2026). Toyota dealers don't publish service prices.
+Independent garages publish a Toyota minor service at about AED 250 to 400. Britfix lists a 300-series Land Cruiser minor service at AED 450 to 800 and a major service at AED 750 to 1,200 (garage price pages, Nov 2026). Al-Futtaim Toyota's out-of-warranty offer lists a minor service at AED 471 and a major service at AED 2,099, including VAT, for 2022 and older SUVs.
 
 **How much is a Prado service in Dubai?**
 Britfix lists a Prado major service at AED 700 to 1,150. Golden Horse lists an oil and filter change for the Prado and Land Cruiser at AED 300. VAT isn't stated on either.

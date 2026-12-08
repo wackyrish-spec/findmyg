@@ -143,6 +143,7 @@ nav.main a[aria-current="page"],nav.main a:hover{color:var(--ink)}
 .hero .wrap{padding-block:44px 46px;display:grid;gap:18px}
 .hero h1{font-size:clamp(44px,8vw,86px);font-weight:800;text-transform:uppercase;max-width:14ch;line-height:.95}
 .hero h1 em{font-style:normal;color:var(--blue)}
+.hero h1 .h1brand{display:block;font-size:14px;letter-spacing:.08em;line-height:1.2;margin-bottom:10px;color:var(--muted)}
 .hero p{margin:0;max-width:58ch;color:var(--muted);font-size:17px}
 .picker{position:relative;max-width:760px}
 .picker label{display:block;margin-bottom:8px}
@@ -161,6 +162,7 @@ nav.main a[aria-current="page"],nav.main a:hover{color:var(--ink)}
 .chip{flex:none;display:inline-flex;align-items:center;min-height:36px;font:600 13px/1 var(--f-body);padding:0 12px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer;text-decoration:none;white-space:nowrap}
 .chip:hover{border-color:var(--blue);color:var(--blue)}
 .herocta{display:flex;gap:10px;flex-wrap:wrap;margin-top:6px}.herocta .btn{flex:0 1 auto}
+.hero .pricehook{font-size:14px;line-height:1.4;color:var(--muted);margin:0}.pricehook b{color:var(--ink)}.pricehook a{white-space:nowrap}
 @media (max-width:520px){.herocta .btn{flex:1 1 auto;padding-inline:10px;white-space:nowrap}.tryrow{margin-inline-end:-16px;padding-inline-end:16px}}
 .areas{display:flex;flex-wrap:wrap;gap:6px}
 .chip{font:700 13px/1 var(--f-body);padding:9px 12px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer;min-height:36px}
@@ -542,15 +544,17 @@ footer .flinks .linkbtn{color:inherit;font-size:inherit}
 @media (max-width:640px){.rhead{padding-block:12px 4px;margin-bottom:8px}.rhead h1{font-size:28px}.rhead .answer{font-size:15px;line-height:1.4}.ctrls{margin-top:10px}}
 
 /* Consent banner sits above the phone sticky contact bar (Yuki 17 Nov) */
-@media (max-width:640px){body.has-sticky .consent{bottom:calc(74px + env(safe-area-inset-bottom,0px))}}
+@media (max-width:640px){body.has-sticky .consent{bottom:calc(65px + env(safe-area-inset-bottom,0px));padding-bottom:6px}}
 .whyline .linkbtn{font-weight:800;font-size:14px}
 .ghead .wanote{margin:6px 0 0}
 
-/* Slim banner on phones (Daniel 17 Nov) */
+/* Phone consent strip, docked flush to the bottom edge (Yuki 8 Dec, F4; replaces the 17 Nov slim banner) */
 @media (max-width:640px){
-  .consent{flex-direction:row;align-items:center;gap:8px;padding:8px 10px;inset-inline:8px;border-radius:12px}
+  .consent{inset:auto 0 0 0;max-width:none;border-radius:0;border-width:1px 0 0;box-shadow:0 -4px 16px rgba(0,0,0,.10);
+    flex-direction:row;align-items:center;gap:8px;padding:6px 8px calc(6px + env(safe-area-inset-bottom,0px)) 14px}
   .consent p{font-size:13px;line-height:1.3;flex:1}
   .consent .clong{display:none}
+  .consent .cacts{gap:6px}
   .consent .cacts .btn{flex:0 0 auto;min-height:44px;padding-inline:12px}
 }
 

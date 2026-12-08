@@ -1,18 +1,18 @@
 ---
 slug: lexus-service-cost
 url: /dubai/lexus/service-cost/
-title: "Lexus service cost in Dubai: LX, GX, RX and ES independent prices"
+title: "Lexus service cost in Dubai: dealer vs independent"
 description: "Lexus oil service, minor and major service, brakes and AC in Dubai: what 4 independent garages publish, from about AED 150. Sources and dates shown."
-h1: "Lexus service cost in Dubai: what independent garages charge"
+h1: "Lexus service cost in Dubai: dealer vs independent"
 status: approved by PM Daniel (prices checked against CSV, 3 Dec 2026)
-updated: 2026-12-03
+updated: 2026-12-08
 data_source: data/price-benchmarks.csv (Lexus rows, as of 12 to 27 Nov 2026)
 links_to: /dubai/lexus/, /dubai/lexus/lx/, /dubai/problem/ac-not-cold/, /check-a-quote/
 schema: Article + FAQPage (3 FAQs below); no Review/AggregateRating markup
-review_by: 31 Mar 2027, or sooner if Data finds a Lexus dealer price
+review_by: 31 Mar 2027, or sooner if the dealer offer changes
 ---
 
-**Short answer:** independent garages in Dubai publish a Lexus minor service at about AED 350 to 450, and an oil and filter service at AED 150 to 650. A major service runs from about AED 750 to 1,800, and up to AED 2,000 for an LX 570. Brake pads and an AC re-gas are about AED 190 to 350. Lexus dealers in the UAE don't publish service prices, so get their quote in writing and compare.
+**Short answer:** independent garages in Dubai publish a Lexus minor service at about AED 350 to 450, and an oil and filter service at AED 150 to 650. A major service runs from about AED 750 to 1,800, and up to AED 2,000 for an LX 570. Brake pads and an AC re-gas are about AED 190 to 350. Al-Futtaim publishes an out-of-warranty offer; see below.
 
 **Got a dealer quote?** [Check it here](/check-a-quote/) against what independents publish and what other owners paid.
 
@@ -52,7 +52,7 @@ If the AC is weak again within weeks of a re-gas, there's a leak: see [AC not co
 
 ## Dealer or independent?
 
-We don't have a Lexus dealer price yet. Lexus dealers in the UAE don't publish service prices. If you have a recent dealer quote, [check it here](/check-a-quote/).
+Al-Futtaim Lexus's "Welcome Back" offer for out-of-warranty cars lists a minor service at AED 576 for SUVs (AED 471 for sedans) and a major service at AED 3,149 for SUVs, including VAT (published excluding VAT, we added 5%; [dealer's offer page](https://www.lexus.ae/en/offers/aftersales/welcome-back-offer/), checked 4 Dec 2026). Cars under warranty don't qualify. See the [service price index](/dubai/service-price-index/). If you have a recent dealer quote, [check it here](/check-a-quote/).
 
 - **Under warranty or on a dealer service plan:** stay with the dealer for anything warranty-related, and check your terms first.
 - **Out of warranty:** Lexus models share most parts with Toyota, so a Land Cruiser or Lexus specialist does routine work for much less. Ask for an itemised quote.
@@ -62,7 +62,7 @@ See the [Lexus garages owners trust](/dubai/lexus/). If you've had your Lexus se
 ## FAQ
 
 **How much is a Lexus service in Dubai?**
-Independent garages publish a Lexus minor service at about AED 350 to 450, and an oil and filter service at AED 150 to 650 (garage price pages, Nov 2026). Lexus dealers don't publish service prices.
+Independent garages publish a Lexus minor service at about AED 350 to 450, and an oil and filter service at AED 150 to 650 (garage price pages, Nov 2026). Al-Futtaim Lexus's out-of-warranty offer lists a minor service at AED 576 for SUVs and a major service at AED 3,149, including VAT.
 
 **How much is a Lexus LX 570 major service in Dubai?**
 Britfix lists an LX 570 major service at AED 950 in one listing and AED 1,500 to 2,000 in another on the same page, VAT not stated. Ask what each includes.

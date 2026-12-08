@@ -1,7 +1,7 @@
 ---
 slug: mercedes-g-class-service-cost
 url: /dubai/mercedes-benz/g-class/service-cost/
-title: "Mercedes G-Class service cost in Dubai: G63, G500, G350d"
+title: "G-Class service cost in Dubai: G63, G500, independent prices"
 description: "G-Class Service A and Service B in Dubai: what 3 independent garages publish for the G63, G500 and G350d, from about AED 980. Sources and dates shown."
 h1: "Mercedes G-Class service cost in Dubai: what independent garages charge"
 status: approved by PM Daniel (prices checked against CSV, 3 Dec 2026)

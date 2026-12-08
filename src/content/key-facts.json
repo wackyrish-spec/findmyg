@@ -1,347 +1,394 @@
 {
- "_why": "Karim 29 Nov (seo/key-facts-2026-11-29.md): Key facts block, 3-5 sourced lines under the H1 on the 20 highest-impression pages. Every line restates a fact already on the page or in data/price-benchmarks.csv. Dates: the box shows the page's own date (DATA_UPDATED on list pages, frontmatter updated on guides, issues and problem pages). {answer}, {reviews} and {threads} are filled from the page's own build variables so the box can't drift from the sentence above it.",
- "/dubai/porsche/": {
-  "facts": [
-   {
-    "text": "{answer}"
-   },
-   {
-    "text": "Macan minor service: AED 638 at an independent specialist (VAT not stated) against AED 1,535 at the dealer (including VAT).",
-    "src": "Deutsche Technik price list, 8 Nov; Porsche Centre Q4 2026 promo, 6 Nov",
-    "url": "https://dealer.porsche.com/ae/dubai/en-GB/Service-Promo-Q4_2026"
-   },
-   {
-    "text": "Cayenne minor service: from AED 814 at an independent against AED 1,590 (958) or AED 1,960 (9Y0) at the dealer.",
-    "src": "Deutsche Technik price list; Porsche Centre Q4 2026 promo",
-    "url": "https://dtservicecentre.com/porsche-service-cost-dubai/"
-   },
-   {
-    "text": "The most common job in reviews of these garages is routine servicing, then bodywork.",
-    "src": "our reading of reviews of these garages"
-   }
-  ]
- },
- "/dubai/porsche/service-cost/": {
-  "facts": [
-   {
-    "text": "Porsche dealer minor service, Dubai: AED 1,535 to 2,265 including VAT, depending on the model.",
-    "src": "Porsche Centre Al Quoz Q4 2026 promo, checked 6 Nov",
-    "url": "https://dealer.porsche.com/ae/dubai/en-GB/Service-Promo-Q4_2026"
-   },
-   {
-    "text": "Independent specialists publish the same job at about AED 640 to 1,500, about 40% to 70% of the dealer's starting price.",
-    "src": "Deutsche Technik price list, checked 8 Nov",
-    "url": "https://dtservicecentre.com/porsche-service-cost-dubai/"
-   },
-   {
-    "text": "Dealer oil service: AED 1,055 (Macan) to 1,485 (911), including VAT.",
-    "src": "Porsche Centre Al Quoz Q4 2026 promo, checked 6 Nov",
-    "url": "https://dealer.porsche.com/ae/dubai/en-GB/Service-Promo-Q4_2026"
-   }
-  ]
- },
- "/dubai/porsche/cayenne/service-cost/": {
-  "facts": [
-   {
-    "text": "Dealer Cayenne minor service: from AED 1,590 (958, 2011 to 2017) or AED 1,960 (9Y0, 2018 on), including VAT.",
-    "src": "Porsche Centre Al Quoz Q4 2026 promo, 6 Nov",
-    "url": "https://dealer.porsche.com/ae/dubai/en-GB/Service-Promo-Q4_2026"
-   },
-   {
-    "text": "Independent Cayenne minor service: from AED 814 (parts included) up to about AED 1,575.",
-    "src": "Deutsche Technik price list, 8 Nov",
-    "url": "https://dtservicecentre.com/porsche-service-cost-dubai/"
-   },
-   {
-    "text": "Major service at independents: AED 799 to 2,500 across 3 garages that publish it.",
-    "src": "PRO.CTO, Station One Autos and Rapido Garage websites, 22 to 24 Nov",
-    "url": "https://procto.ae/porsche-price.html"
-   }
-  ]
- },
- "/dubai/porsche/cayenne/": {
-  "facts": [
-   {
-    "text": "{answer}"
-   },
-   {
-    "text": "Cayenne minor service: from AED 814 at an independent (VAT not stated) against AED 1,590 (958) or AED 1,960 (9Y0) at the dealer, including VAT.",
-    "src": "Deutsche Technik price list, 8 Nov; Porsche Centre Q4 2026 promo, 6 Nov",
-    "url": "https://dtservicecentre.com/porsche-service-cost-dubai/"
-   },
-   {
-    "text": "Full price breakdown by job and generation: Cayenne maintenance cost in Dubai.",
-    "src": "KnowsMyCar guide",
-    "url": "/dubai/porsche/cayenne/service-cost/"
-   }
-  ]
- },
- "/dubai/porsche/911/": {
-  "facts": [
-   {
-    "text": "{answer}"
-   },
-   {
-    "text": "911 (992) minor service: AED 1,299 (911 to GTS) or AED 1,499 (Turbo, GT3) at an independent, VAT not stated.",
-    "src": "Deutsche Technik price list, 8 Nov",
-    "url": "https://dtservicecentre.com/porsche-service-cost-dubai/"
-   },
-   {
-    "text": "The dealer's 911 (992) minor service starts at AED 2,265 including VAT.",
-    "src": "Porsche Centre Al Quoz Q4 2026 promo, 6 Nov",
-    "url": "https://dealer.porsche.com/ae/dubai/en-GB/Service-Promo-Q4_2026"
-   }
-  ]
- },
- "/dubai/mercedes-benz/service-cost/": {
-  "facts": [
-   {
-    "text": "Independent Mercedes Service A in Dubai: about AED 250 to 1,250 for most models, and about AED 1,360 for S-Class and GLE/GLS.",
-    "src": "garages' own price lists, 7 to 25 Nov"
-   },
-   {
-    "text": "C-Class Service A: AED 400 to 840 at three independents, and AED 1,247 including VAT at SilberArrows.",
-    "src": "DME, Deutsche Technik, Rapido Garage and SilberArrows websites",
-    "url": "https://dtservicecentre.com/mercedes-service-price"
-   },
-   {
-    "text": "Front brake pads on a C- or E-Class, fitted: AED 400 to 650 per axle.",
-    "src": "Britfix website, 10 Nov",
-    "url": "https://britfix.ae/"
-   },
-   {
-    "text": "Mercedes dealers in the UAE don't publish service prices, so get the dealer quote in writing to compare."
-   }
-  ]
- },
- "/dubai/mercedes-benz/": {
-  "facts": [
-   {
-    "text": "{answer}"
-   },
-   {
-    "text": "Service A at independents: about AED 250 to 1,250 for most models, AED 1,764 for a G-Class.",
-    "src": "garages' own price lists, 7 to 25 Nov",
-    "url": "/dubai/mercedes-benz/service-cost/"
-   },
-   {
-    "text": "The most common jobs in reviews of these garages are routine servicing and bodywork, then AC and brakes.",
-    "src": "our reading of reviews of these garages"
-   }
-  ]
- },
- "/dubai/mercedes-benz/g-class/": {
-  "facts": [
-   {
-    "text": "{answer}"
-   },
-   {
-    "text": "G-Class Service A: AED 1,764 including VAT at SilberArrows.",
-    "src": "SilberArrows service pricing, 7 Nov",
-    "url": "https://mercedes-benz.silberarrows.com/service-pricing"
-   },
-   {
-    "text": "V8 G500 and AMG G63 minor service: AED 979 and AED 1,144 at Deutsche Technik, VAT not stated.",
-    "src": "Deutsche Technik price list, 17 Nov",
-    "url": "https://dtservicecentre.com/mercedes-service-price"
-   }
-  ]
- },
- "/dubai/mercedes-benz/airmatic-suspension/": {
-  "facts": [
-   {
-    "text": "Airmatic is Mercedes' air suspension, on the S-Class from the 2000 W220 and many E-Class, CLS and ML models."
-   },
-   {
-    "text": "The most common failure is a leaking rear air spring, then leaking front struts. A failed compressor usually follows a leak, so fix the leak first."
-   },
-   {
-    "text": "As a rough guide, struts tend to wear from about 170,000 km and compressors from about 200,000 km.",
-    "src": "a parts specialist, cited on this page"
-   }
-  ]
- },
- "/dubai/bmw/": {
-  "facts": [
-   {
-    "text": "{answer}"
-   },
-   {
-    "text": "BMW minor service at independents: about AED 250 to 890, depending on the garage and engine.",
-    "src": "garages' own price lists, 10 to 25 Nov",
-    "url": "/dubai/bmw/service-cost/"
-   },
-   {
-    "text": "BMW dealers in the UAE don't publish service prices."
-   },
-   {
-    "text": "The most common job in reviews of these garages is routine servicing, then bodywork and brakes.",
-    "src": "our reading of reviews of these garages"
-   }
-  ]
- },
- "/dubai/bmw/service-cost/": {
-  "facts": [
-   {
-    "text": "BMW minor service (oil, filter, checks) at Dubai independents: about AED 250 to 890.",
-    "src": "garages' own price lists, checked Nov 2026"
-   },
-   {
-    "text": "Major service: AED 1,470 to 1,733 (4-cylinder) and AED 2,100 to 2,310 (6-cylinder) including VAT, at the one garage that publishes it.",
-    "src": "Rapido Garage website, 13 Nov",
-    "url": "https://rapidogarage.com/"
-   },
-   {
-    "text": "Front brake pads, fitted: about AED 200 to 715 per axle. AC re-gas: about AED 150 to 700.",
-    "src": "garages' own price lists"
-   },
-   {
-    "text": "BMW dealers in the UAE don't publish service prices."
-   }
-  ]
- },
- "/dubai/audi/": {
-  "facts": [
-   {
-    "text": "{answer}"
-   },
-   {
-    "text": "Audi minor service at Dubai independents: from about AED 260 to 890 across the 7 garages that publish it, depending on the model and engine.",
-    "src": "garages' own price lists, Nov 2026"
-   },
-   {
-    "text": "The most common job in reviews of these garages is routine servicing, then gearbox and suspension work.",
-    "src": "our reading of reviews of these garages"
-   }
-  ]
- },
- "/dubai/land-rover/": {
-  "facts": [
-   {
-    "text": "{answer}"
-   },
-   {
-    "text": "Range Rover minor service at independents: AED 799 to 1,270.",
-    "src": "Station One Autos website, 10 Nov; A2B price list, 7 Nov (excl. VAT)",
-    "url": "https://www.a2b-garage.com/servicing/servicing-by-make/range-rover-servicing"
-   },
-   {
-    "text": "Discovery, Defender and Evoque minor service: AED 814 to 1,145 at A2B, published excluding VAT.",
-    "src": "A2B price list, 14 Nov",
-    "url": "https://a2b-garage.com/servicing/servicing-by-make/land-rover-servicing"
-   },
-   {
-    "text": "The most common job in reviews of these garages is routine servicing, then bodywork and suspension.",
-    "src": "our reading of reviews of these garages"
-   }
-  ]
- },
- "/dubai/land-rover/range-rover/": {
-  "facts": [
-   {
-    "text": "{answer}"
-   },
-   {
-    "text": "Range Rover minor service at independents: AED 799 to 1,270.",
-    "src": "Station One Autos website, 10 Nov; A2B price list, 7 Nov (excl. VAT)",
-    "url": "https://www.a2b-garage.com/servicing/servicing-by-make/range-rover-servicing"
-   },
-   {
-    "text": "Range Rover major service at independents: AED 1,150 to 2,999, depending on the model.",
-    "src": "Britfix and Vogue Auto Services websites, 10 to 19 Nov",
-    "url": "https://britfix.ae/brands/range-rover"
-   }
-  ]
- },
- "/dubai/volkswagen/golf-gti/issues/": {
-  "facts": [
-   {
-    "text": "Covers every GTI generation: Mk5 (2004 to 2009), Mk6 (2009 to 2013), Mk7 and 7.5 (2013 to 2020) and Mk8 (2020 on), with a source for each problem."
-   },
-   {
-    "text": "Years to check first: Mk6 built before May 2012 (timing chain tensioner), early DSG cars from about 2007 to 2009 (mechatronic unit), and Mk8 from 2020 to 2021 (infotainment software)."
-   },
-   {
-    "text": "GTI minor service: AED 726. Major service: AED 2,959. Both VAT not stated.",
-    "src": "Deutsche Technik price list, 18 Nov",
-    "url": "https://dtservicecentre.com/volkswagen-service-prices/"
-   }
-  ]
- },
- "/dubai/alfa-romeo/giulia/issues/": {
-  "facts": [
-   {
-    "text": "Most known Giulia (952, 2017 on) faults are covered by Alfa Romeo service bulletins or recalls, and many are fixed with a software update."
-   },
-   {
-    "text": "Giulia minor service at independents: AED 600 to 1,418.",
-    "src": "Rapido Garage website, 13 Nov; Autotech DXB price list, 6 Nov (excl. VAT)",
-    "url": "https://rapidogarage.com/alfa-romeo/"
-   },
-   {
-    "text": "Giulia major service: AED 1,600.",
-    "src": "Rapido Garage website, 13 Nov",
-    "url": "https://rapidogarage.com/alfa-romeo/"
-   }
-  ]
- },
- "/dubai/toyota/land-cruiser/": {
-  "facts": [
-   {
-    "text": "{answer}"
-   },
-   {
-    "text": "Land Cruiser (300-series) minor service: AED 450 to 800 at Britfix, VAT not stated.",
-    "src": "Britfix website, 21 Nov",
-    "url": "https://britfix.ae/brands/toyota/minor-service"
-   },
-   {
-    "text": "The most common job in reviews of these garages is suspension work, then routine servicing.",
-    "src": "our reading of reviews of these garages"
-   }
-  ]
- },
- "/dubai/nissan/patrol/": {
-  "facts": [
-   {
-    "text": "{answer}"
-   },
-   {
-    "text": "Patrol minor service at independents: AED 249 to 750, VAT not stated.",
-    "src": "iTyreCare and Britfix websites, 12 to 21 Nov",
-    "url": "https://britfix.ae/brands/nissan"
-   },
-   {
-    "text": "The most common job in reviews of these garages is routine servicing, then bodywork and suspension.",
-    "src": "our reading of reviews of these garages"
-   }
-  ]
- },
- "/dubai/jeep/wrangler/": {
-  "facts": [
-   {
-    "text": "{answer}"
-   },
-   {
-    "text": "The most common job in reviews of these garages is routine servicing, then suspension and AC.",
-    "src": "our reading of reviews of these garages"
-   },
-   {
-    "text": "Built from {reviews} reviews and {threads} Reddit and forum discussions."
-   }
-  ]
- },
- "/dubai/": {
-  "facts": [
-   {
-    "text": "{answer}"
-   },
-   {
-    "text": "Built from {reviews} reviews and {threads} Reddit and forum discussions."
-   },
-   {
-    "text": "Free to use. Garages can't pay to be listed or ranked."
-   }
-  ]
- }
+  "_why": "Karim 29 Nov (seo/key-facts-2026-11-29.md): Key facts block, 3-5 sourced lines under the H1 on the 20 highest-impression pages. Every line restates a fact already on the page or in data/price-benchmarks.csv. Dates: the box shows the page's own date (DATA_UPDATED on list pages, frontmatter updated on guides, issues and problem pages). {answer}, {reviews} and {threads} are filled from the page's own build variables so the box can't drift from the sentence above it.",
+  "/dubai/porsche/": {
+    "facts": [
+      {
+        "text": "{answer}"
+      },
+      {
+        "text": "Macan minor service: AED 638 at an independent specialist (VAT not stated) against AED 1,535 at the dealer (including VAT).",
+        "src": "Deutsche Technik price list, 8 Nov; Porsche Centre Q4 2026 promo, 6 Nov",
+        "url": "https://dealer.porsche.com/ae/dubai/en-GB/Service-Promo-Q4_2026"
+      },
+      {
+        "text": "Cayenne minor service: from AED 814 at an independent against AED 1,590 (958) or AED 1,960 (9Y0) at the dealer.",
+        "src": "Deutsche Technik price list; Porsche Centre Q4 2026 promo",
+        "url": "https://dtservicecentre.com/porsche-service-cost-dubai/"
+      },
+      {
+        "text": "The most common job in reviews of these garages is routine servicing, then bodywork.",
+        "src": "our reading of reviews of these garages"
+      }
+    ]
+  },
+  "/dubai/porsche/service-cost/": {
+    "facts": [
+      {
+        "text": "Porsche dealer minor service, Dubai: AED 1,535 to 2,265 including VAT, depending on the model.",
+        "src": "Porsche Centre Al Quoz Q4 2026 promo, checked 6 Nov",
+        "url": "https://dealer.porsche.com/ae/dubai/en-GB/Service-Promo-Q4_2026"
+      },
+      {
+        "text": "Independent specialists publish the same job at about AED 640 to 1,500, about 40% to 70% of the dealer's starting price.",
+        "src": "Deutsche Technik price list, checked 8 Nov",
+        "url": "https://dtservicecentre.com/porsche-service-cost-dubai/"
+      },
+      {
+        "text": "Dealer oil service: AED 1,055 (Macan) to 1,485 (911), including VAT.",
+        "src": "Porsche Centre Al Quoz Q4 2026 promo, checked 6 Nov",
+        "url": "https://dealer.porsche.com/ae/dubai/en-GB/Service-Promo-Q4_2026"
+      }
+    ]
+  },
+  "/dubai/porsche/cayenne/service-cost/": {
+    "facts": [
+      {
+        "text": "Dealer Cayenne minor service: from AED 1,590 (958, 2011 to 2017) or AED 1,960 (9Y0, 2018 on), including VAT.",
+        "src": "Porsche Centre Al Quoz Q4 2026 promo, 6 Nov",
+        "url": "https://dealer.porsche.com/ae/dubai/en-GB/Service-Promo-Q4_2026"
+      },
+      {
+        "text": "Independent Cayenne minor service: from AED 814 (parts included) up to about AED 1,575.",
+        "src": "Deutsche Technik price list, 8 Nov",
+        "url": "https://dtservicecentre.com/porsche-service-cost-dubai/"
+      },
+      {
+        "text": "Major service at independents: AED 799 to 2,500 across 3 garages that publish it.",
+        "src": "PRO.CTO, Station One Autos and Rapido Garage websites, 22 to 24 Nov",
+        "url": "https://procto.ae/porsche-price.html"
+      }
+    ]
+  },
+  "/dubai/porsche/cayenne/": {
+    "facts": [
+      {
+        "text": "{answer}"
+      },
+      {
+        "text": "Cayenne minor service: from AED 814 at an independent (VAT not stated) against AED 1,590 (958) or AED 1,960 (9Y0) at the dealer, including VAT.",
+        "src": "Deutsche Technik price list, 8 Nov; Porsche Centre Q4 2026 promo, 6 Nov",
+        "url": "https://dtservicecentre.com/porsche-service-cost-dubai/"
+      },
+      {
+        "text": "Full price breakdown by job and generation: Cayenne maintenance cost in Dubai.",
+        "src": "KnowsMyCar guide",
+        "url": "/dubai/porsche/cayenne/service-cost/"
+      }
+    ]
+  },
+  "/dubai/porsche/911/": {
+    "facts": [
+      {
+        "text": "{answer}"
+      },
+      {
+        "text": "911 (992) minor service: AED 1,299 (911 to GTS) or AED 1,499 (Turbo, GT3) at an independent, VAT not stated.",
+        "src": "Deutsche Technik price list, 8 Nov",
+        "url": "https://dtservicecentre.com/porsche-service-cost-dubai/"
+      },
+      {
+        "text": "The dealer's 911 (992) minor service starts at AED 2,265 including VAT.",
+        "src": "Porsche Centre Al Quoz Q4 2026 promo, 6 Nov",
+        "url": "https://dealer.porsche.com/ae/dubai/en-GB/Service-Promo-Q4_2026"
+      }
+    ]
+  },
+  "/dubai/mercedes-benz/service-cost/": {
+    "facts": [
+      {
+        "text": "Independent Mercedes Service A in Dubai: about AED 250 to 1,250 for most models, and about AED 1,360 for S-Class and GLE/GLS.",
+        "src": "garages' own price lists, 7 to 25 Nov"
+      },
+      {
+        "text": "C-Class Service A: AED 400 to 840 at three independents, and AED 1,247 including VAT at SilberArrows.",
+        "src": "DME, Deutsche Technik, Rapido Garage and SilberArrows websites",
+        "url": "https://dtservicecentre.com/mercedes-service-price"
+      },
+      {
+        "text": "Mercedes dealers in Dubai don't publish service prices."
+      },
+      {
+        "text": "Front brake pads on a C- or E-Class, fitted: AED 400 to 650 per axle.",
+        "src": "Britfix website, 10 Nov",
+        "url": "https://britfix.ae/"
+      }
+    ],
+    "cta": {
+      "label": "Got a dealer quote? Check it against these prices",
+      "href": "/check-a-quote/?make=Mercedes-Benz"
+    }
+  },
+  "/dubai/mercedes-benz/": {
+    "facts": [
+      {
+        "text": "{answer}"
+      },
+      {
+        "text": "Service A at independents: about AED 250 to 1,250 for most models, AED 1,764 for a G-Class.",
+        "src": "garages' own price lists, 7 to 25 Nov",
+        "url": "/dubai/mercedes-benz/service-cost/"
+      },
+      {
+        "text": "The most common jobs in reviews of these garages are routine servicing and bodywork, then AC and brakes.",
+        "src": "our reading of reviews of these garages"
+      }
+    ]
+  },
+  "/dubai/mercedes-benz/g-class/": {
+    "facts": [
+      {
+        "text": "{answer}"
+      },
+      {
+        "text": "G-Class Service A: AED 1,764 including VAT at SilberArrows.",
+        "src": "SilberArrows service pricing, 7 Nov",
+        "url": "https://mercedes-benz.silberarrows.com/service-pricing"
+      },
+      {
+        "text": "V8 G500 and AMG G63 minor service: AED 979 and AED 1,144 at Deutsche Technik, VAT not stated.",
+        "src": "Deutsche Technik price list, 17 Nov",
+        "url": "https://dtservicecentre.com/mercedes-service-price"
+      }
+    ]
+  },
+  "/dubai/mercedes-benz/airmatic-suspension/": {
+    "facts": [
+      {
+        "text": "Airmatic is Mercedes' air suspension, on the S-Class from the 2000 W220 and many E-Class, CLS and ML models."
+      },
+      {
+        "text": "The most common failure is a leaking rear air spring, then leaking front struts. A failed compressor usually follows a leak, so fix the leak first."
+      },
+      {
+        "text": "As a rough guide, struts tend to wear from about 170,000 km and compressors from about 200,000 km.",
+        "src": "a parts specialist, cited on this page"
+      }
+    ]
+  },
+  "/dubai/bmw/": {
+    "facts": [
+      {
+        "text": "{answer}"
+      },
+      {
+        "text": "BMW minor service at independents: about AED 250 to 890, depending on the garage and engine.",
+        "src": "garages' own price lists, 10 to 25 Nov",
+        "url": "/dubai/bmw/service-cost/"
+      },
+      {
+        "text": "BMW dealers in the UAE don't publish service prices."
+      },
+      {
+        "text": "The most common job in reviews of these garages is routine servicing, then bodywork and brakes.",
+        "src": "our reading of reviews of these garages"
+      }
+    ]
+  },
+  "/dubai/bmw/service-cost/": {
+    "facts": [
+      {
+        "text": "BMW minor service (oil, filter, checks) at Dubai independents: about AED 250 to 890.",
+        "src": "garages' own price lists, checked Nov 2026"
+      },
+      {
+        "text": "Major service: AED 1,470 to 1,733 (4-cylinder) and AED 2,100 to 2,310 (6-cylinder) including VAT, at the one garage that publishes it.",
+        "src": "Rapido Garage website, 13 Nov",
+        "url": "https://rapidogarage.com/"
+      },
+      {
+        "text": "BMW dealers in Dubai don't publish service prices."
+      },
+      {
+        "text": "Front brake pads, fitted: about AED 200 to 715 per axle. AC re-gas: about AED 150 to 700.",
+        "src": "garages' own price lists"
+      }
+    ],
+    "cta": {
+      "label": "Got a dealer quote? Check it against these prices",
+      "href": "/check-a-quote/?make=BMW"
+    }
+  },
+  "/dubai/audi/": {
+    "facts": [
+      {
+        "text": "{answer}"
+      },
+      {
+        "text": "Audi minor service at Dubai independents: from about AED 260 to 890 across the 7 garages that publish it, depending on the model and engine.",
+        "src": "garages' own price lists, Nov 2026"
+      },
+      {
+        "text": "The most common job in reviews of these garages is routine servicing, then gearbox and suspension work.",
+        "src": "our reading of reviews of these garages"
+      }
+    ]
+  },
+  "/dubai/land-rover/": {
+    "facts": [
+      {
+        "text": "{answer}"
+      },
+      {
+        "text": "Range Rover minor service at independents: AED 799 to 1,270.",
+        "src": "Station One Autos website, 10 Nov; A2B price list, 7 Nov (excl. VAT)",
+        "url": "https://www.a2b-garage.com/servicing/servicing-by-make/range-rover-servicing"
+      },
+      {
+        "text": "Discovery, Defender and Evoque minor service: AED 814 to 1,145 at A2B, published excluding VAT.",
+        "src": "A2B price list, 14 Nov",
+        "url": "https://a2b-garage.com/servicing/servicing-by-make/land-rover-servicing"
+      },
+      {
+        "text": "The most common job in reviews of these garages is routine servicing, then bodywork and suspension.",
+        "src": "our reading of reviews of these garages"
+      }
+    ]
+  },
+  "/dubai/land-rover/range-rover/": {
+    "facts": [
+      {
+        "text": "{answer}"
+      },
+      {
+        "text": "Range Rover minor service at independents: AED 799 to 1,270.",
+        "src": "Station One Autos website, 10 Nov; A2B price list, 7 Nov (excl. VAT)",
+        "url": "https://www.a2b-garage.com/servicing/servicing-by-make/range-rover-servicing"
+      },
+      {
+        "text": "Range Rover major service at independents: AED 1,150 to 2,999, depending on the model.",
+        "src": "Britfix and Vogue Auto Services websites, 10 to 19 Nov",
+        "url": "https://britfix.ae/brands/range-rover"
+      }
+    ]
+  },
+  "/dubai/volkswagen/golf-gti/issues/": {
+    "facts": [
+      {
+        "text": "Covers every GTI generation: Mk5 (2004 to 2009), Mk6 (2009 to 2013), Mk7 and 7.5 (2013 to 2020) and Mk8 (2020 on), with a source for each problem."
+      },
+      {
+        "text": "Years to check first: Mk6 built before May 2012 (timing chain tensioner), early DSG cars from about 2007 to 2009 (mechatronic unit), and Mk8 from 2020 to 2021 (infotainment software)."
+      },
+      {
+        "text": "GTI minor service: AED 726. Major service: AED 2,959. Both VAT not stated.",
+        "src": "Deutsche Technik price list, 18 Nov",
+        "url": "https://dtservicecentre.com/volkswagen-service-prices/"
+      }
+    ]
+  },
+  "/dubai/alfa-romeo/giulia/issues/": {
+    "facts": [
+      {
+        "text": "Most known Giulia (952, 2017 on) faults are covered by Alfa Romeo service bulletins or recalls, and many are fixed with a software update."
+      },
+      {
+        "text": "Giulia minor service at independents: AED 600 to 1,418.",
+        "src": "Rapido Garage website, 13 Nov; Autotech DXB price list, 6 Nov (excl. VAT)",
+        "url": "https://rapidogarage.com/alfa-romeo/"
+      },
+      {
+        "text": "Giulia major service: AED 1,600.",
+        "src": "Rapido Garage website, 13 Nov",
+        "url": "https://rapidogarage.com/alfa-romeo/"
+      }
+    ]
+  },
+  "/dubai/toyota/land-cruiser/": {
+    "facts": [
+      {
+        "text": "{answer}"
+      },
+      {
+        "text": "Land Cruiser (300-series) minor service: AED 450 to 800 at Britfix, VAT not stated.",
+        "src": "Britfix website, 21 Nov",
+        "url": "https://britfix.ae/brands/toyota/minor-service"
+      },
+      {
+        "text": "The most common job in reviews of these garages is suspension work, then routine servicing.",
+        "src": "our reading of reviews of these garages"
+      }
+    ]
+  },
+  "/dubai/nissan/patrol/": {
+    "facts": [
+      {
+        "text": "{answer}"
+      },
+      {
+        "text": "Patrol minor service at independents: AED 249 to 750, VAT not stated.",
+        "src": "iTyreCare and Britfix websites, 12 to 21 Nov",
+        "url": "https://britfix.ae/brands/nissan"
+      },
+      {
+        "text": "The most common job in reviews of these garages is routine servicing, then bodywork and suspension.",
+        "src": "our reading of reviews of these garages"
+      }
+    ]
+  },
+  "/dubai/jeep/wrangler/": {
+    "facts": [
+      {
+        "text": "{answer}"
+      },
+      {
+        "text": "The most common job in reviews of these garages is routine servicing, then suspension and AC.",
+        "src": "our reading of reviews of these garages"
+      },
+      {
+        "text": "Built from {reviews} reviews and {threads} Reddit and forum discussions."
+      }
+    ]
+  },
+  "/dubai/": {
+    "facts": [
+      {
+        "text": "{answer}"
+      },
+      {
+        "text": "Built from {reviews} reviews and {threads} Reddit and forum discussions."
+      },
+      {
+        "text": "Free to use. Garages can't pay to be listed or ranked."
+      }
+    ]
+  },
+  "/dubai/audi/service-cost/": {
+    "facts": [
+      {
+        "text": "Audi minor service (oil, filter, checks) at Dubai independents: about AED 260 to 1,400, depending on the garage, the engine and the parts.",
+        "src": "garages' own price lists, Nov 2026"
+      },
+      {
+        "text": "AC re-gas: about AED 240 to 370.",
+        "src": "garages' own price lists, Nov 2026"
+      },
+      {
+        "text": "Audi dealers in Dubai don't publish service prices."
+      }
+    ],
+    "cta": {
+      "label": "Got a dealer quote? Check it against these prices",
+      "href": "/check-a-quote/?make=Audi"
+    }
+  },
+  "/dubai/volkswagen/service-cost/": {
+    "facts": [
+      {
+        "text": "Volkswagen minor service at Dubai independents: about AED 250 to 640 for a Golf, Polo, Jetta, Passat or Tiguan, and AED 814 to 979 for a Touareg.",
+        "src": "garages' own price lists, Nov 2026"
+      },
+      {
+        "text": "Golf GTI or Golf R minor service: AED 726 at the one garage that prices by model.",
+        "src": "Deutsche Technik price list, 18 Nov",
+        "url": "https://dtservicecentre.com/volkswagen-service-prices/"
+      },
+      {
+        "text": "Volkswagen dealers in Dubai don't publish service prices."
+      }
+    ],
+    "cta": {
+      "label": "Got a dealer quote? Check it against these prices",
+      "href": "/check-a-quote/?make=Volkswagen"
+    }
+  }
 }

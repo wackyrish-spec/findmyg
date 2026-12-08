@@ -40,7 +40,7 @@ const html = (await f.compiledContent()).replace(/<table>([\s\S]*?)<\/table>/g, 
 const pageUrl = new URL(g.url, Astro.site).toString();
 const article = { "@context": "https://schema.org", "@type": "Article", headline: fm.h1 || fm.title, description: fm.description,
   dateModified: g.updated, datePublished: g.updated, mainEntityOfPage: pageUrl, author: { "@type": "Organization", name: "KnowsMyCar" },
-  publisher: { "@type": "Organization", name: "KnowsMyCar" } };
+  publisher: { "@type": "Organization", "@id": "https://knowsmycar.com/#org", name: "KnowsMyCar" } };
 // Price index (8 Dec): Dataset markup next to Article, per Karim's copy.
 const dataLd = g.hub ? [{ "@context": "https://schema.org", "@type": "Dataset", name: fm.h1 || fm.title, description: fm.description, url: pageUrl,
   dateModified: g.updated, creator: { "@type": "Organization", name: "KnowsMyCar" }, spatialCoverage: "Dubai, United Arab Emirates", temporalCoverage: "2026-11/2026-12" }] : [];

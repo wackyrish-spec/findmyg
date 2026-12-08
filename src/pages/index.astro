@@ -4,16 +4,20 @@ import Icon from "../components/Icon.astro";
 import { BRANDS, AREAS, GARAGES, PROBLEMS, OUR_MARQUES } from "../lib/data.js";
 const evidenceGarages = GARAGES.filter((g) => g.hasEvidence).length;
 const site = {
-  "@context": "https://schema.org", "@type": "WebSite", name: "KnowsMyCar", url: Astro.site?.toString(),
+  "@context": "https://schema.org", "@type": "WebSite", name: "KnowsMyCar", url: Astro.site?.toString(), publisher: { "@id": "https://knowsmycar.com/#org" },
 };
 const org = {
-  "@context": "https://schema.org", "@type": "Organization", name: "KnowsMyCar", url: Astro.site?.toString(),
+  "@context": "https://schema.org", "@type": "Organization", "@id": "https://knowsmycar.com/#org", name: "KnowsMyCar", alternateName: "Knows My Car", url: Astro.site?.toString(),
   logo: new URL("/brand/logo-a-primary.png", Astro.site).toString(),
+  description: "Free guide to independent garages in Dubai for premium and enthusiast cars, matched by make and model from owner reviews, with dealer vs independent service prices.",
+  areaServed: { "@type": "City", name: "Dubai" },
+  // sameAs stays empty until Omar confirms which of our own profiles are live and public (Karim 8 Dec).
+  sameAs: [],
 };
 ---
 <Base title="KnowsMyCar: find the Dubai garage that knows your car" description="Free guide to Dubai's independent specialist garages. Pick your car by brand, model or chassis code and see which garages owners trust with it." jsonld={[site, org]}>
   <section class="hero"><div class="wrap">
-    <h1>Find the garage that <em>knows your car</em></h1>
+    <h1><span class="h1brand">KnowsMyCar<span class="sr">:</span></span> Find the garage that <em>knows your car</em></h1>
     <p>Dubai's independent specialists, matched to your brand, model and chassis code. Every match shows the reviews behind it. Free, with no paid listings.</p>
     <div class="picker" id="hp">
       <label class="label" for="hpIn">Your car, a garage or a problem</label>
@@ -23,6 +27,7 @@ const org = {
     </div>
     <div class="tries" aria-label="Example cars"><span class="trylab">Try a car</span><div class="tryrow">{["Cayenne 958", "E90 335i", "Patrol Y62", "Range Rover"].map((t) => <button type="button" class="chip" data-try={t}>{t}</button>)}</div></div>
     <div class="tries" aria-label="Common problems"><span class="trylab">Or a problem</span><div class="tryrow">{PROBLEMS.slice(0, 4).map((p) => <a class="chip" href={`/dubai/problem/${p.slug}/`}>{p.label}</a>)}</div></div>
+    <p class="pricehook">Porsche Macan minor service: <b>AED 638</b> at an independent, <b>from AED 1,535</b> at the dealer. <a href="/dubai/service-price-index/" data-track="priceindex">See the price index ›</a></p>
     <div class="herocta"><a class="btn outline" href="/check-a-quote/" data-track="quote">Check a dealer quote</a><button type="button" class="btn" data-reviewcta data-track="review">Review a garage</button></div>
   </div></section>
   <div class="wrap">
