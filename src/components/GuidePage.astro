@@ -12,7 +12,19 @@ const html = (await f.compiledContent()).replace(/<table>([\s\S]*?)<\/table>/g, 
   const gi = heads.findIndex((h, i) => i > 0 && i < heads.length - 1 && h.toLowerCase() === "garage");
   const hasSrc = heads.at(-1)?.toLowerCase() === "source";
   // Price index (8 Dec): a 5+ column table becomes one card per row below 600px, each cell labelled by its column.
-  if (g.hub && heads.length >= 5) return `<div class="tbl gtbl"><table class="stack">${inner.replace(/<tr>([\s\S]*?)<\/tr>/g, (row, cells) => { let i = 0; return `<tr>${cells.replace(/<td([^>]*)>/g, (m, a) => `<td${a} data-label="${heads[i++] || ""}">`)}</tr>`; })}</table></div>`;
+  // Yuki 8 Dec: compact phone card "Make · job", "N garages · AED low to high", then the two linked sources; empty guide cells hidden.
+  if (g.hub && heads.length >= 5) return `<div class="tbl gtbl"><table class="stack">${inner.replace(/<tr>([\s\S]*?)<\/tr>/g, (row, cells) => {
+    const tds = [...cells.matchAll(/<td([^>]*)>([\s\S]*?)<\/td>/g)];
+    if (tds.length < 5) return row;
+    const txt = (h) => h.replace(/<[^>]+>/g, "").trim();
+    const num = (h) => (txt(h).match(/^[\d,.]+/) || [""])[0].replace(/[,.]+$/, "").replace(/\.0+$/, "");
+    const sum = `<small class="psum">${txt(tds[2][2])} garages · AED ${num(tds[3][2])} to ${num(tds[4][2])}</small>`;
+    return `<tr>${tds.map((t, i) => {
+      const empty = !txt(t[2]) || /^[-–]$/.test(txt(t[2]));
+      const extra = i === 0 ? `<span class="pjob"> · ${txt(tds[1][2]).replace(/^[A-Z](?=[a-z])/, (c) => c.toLowerCase())}</span>${sum}` : "";
+      return `<td${t[1]} data-label="${heads[i] || ""}"${empty ? " data-empty" : ""}>${t[2]}${extra}</td>`;
+    }).join("")}</tr>`;
+  })}</table></div>`;
   if (!hasSrc && gi < 0) return `<div class="tbl gtbl">${t}</div>`;
   const body = inner.replace(/<tr>([\s\S]*?)<\/tr>/g, (row, cells) => {
     const tds = [...cells.matchAll(/<td[^>]*>([\s\S]*?)<\/td>/g)];

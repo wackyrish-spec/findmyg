@@ -606,4 +606,11 @@ footer .flinks .linkbtn{color:inherit;font-size:inherit}
   .gtbl table.stack td:first-child{font-weight:600;font-size:16px}
   .gtbl table.stack td:not(:first-child)::before{content:attr(data-label);display:block;font-size:12px;color:var(--muted,#666)}
   .gtbl:has(table.stack){overflow:visible}
+  .gtbl table.stack td:nth-child(2), .gtbl table.stack td:nth-child(3), .gtbl table.stack td[data-empty]{display:none}
+  .gtbl table.stack td:nth-child(n+4){font-size:13px;color:var(--muted,#666);padding:1px 0}
+  .gtbl table.stack td:nth-child(n+4)::before{display:inline;font-size:13px;content:attr(data-label) ": "}
+  .gtbl table.stack .psum{display:block;font-weight:400;font-size:14px;margin-top:2px;color:inherit}
 }
+.gtbl .pjob, .gtbl .psum{display:none}
+@media (max-width:600px){.gtbl .pjob{display:inline}.gtbl .psum{display:block}}
+.issues h2 + h3{margin-top:12px}
