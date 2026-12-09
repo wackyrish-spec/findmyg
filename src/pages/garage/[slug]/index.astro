@@ -61,9 +61,6 @@ const tOpts = [
   `${tN} reviews: what owners say`,
   `${tN} reviews`,
 ].filter((t) => t && t.length <= 60);
-const ovSeo = GSEO[g.slug] || {};
-const pageTitle0 = g.isDealer ? `${tN} reviews, ${placeT}` : tOpts[0] || `${tN} reviews`;
-const pageTitle = ovSeo.title || pageTitle0;
 const why1raw = realSpecs[0] ? structLine(g, realSpecs[0]) : "";
 const leadLine0 = lead ? structLine(g, lead) : "";
 const leadLine = rrName ? leadLine0.replace(/mention Land Rover\b/, "mention Range Rover or Land Rover") : leadLine0;
@@ -74,6 +71,16 @@ const discTxt = nDisc ? `${nDisc} owner ${nDisc === 1 ? "discussion recommends" 
 // Daniel 21 Nov: a meta leads with discussions only at 2+ (the cards' bar), and the car it names comes from the discussions' own models.
 const discSrc = (g.community_mentions?.sources || []).filter((x) => x.url && !/facebook/i.test(x.type || "") && x.sentiment === "positive");
 const discModel = (() => { const c = {}; for (const x of discSrc) for (const m of x.models || []) { const mk = SHORT[(x.makes || [])[0]] || (x.makes || [])[0] || ""; const k = (/^range rover/i.test(m) || (mk && m.toLowerCase().startsWith(mk.toLowerCase())) ? m : `${mk} ${m}`).trim(); c[k] = (c[k] || 0) + 1; } return Object.entries(c).sort((a, b) => b[1] - a[1])[0]?.[0] || ""; })();
+// Karim 9 Dec (seo/garage-title-template-2026-12-09.md, Omar approved): model from linked owner discussions or make from reviews, plus the area,
+// ahead of today's options. Only in Dubai, not dealers, with an area, and when the name plus "reviews" fits in 55 characters.
+const areaOK = !g.isDealer && !outside && !!areaT && `${tN} reviews`.length <= 55;
+const tTop = [
+  areaOK && nDisc >= 2 && discModel && `${tN} reviews: ${discModel} owners, ${areaT}`,
+  areaOK && MK && `${tN} reviews: ${MK} owners, ${areaT}`,
+].filter((t) => t && t.length <= 60);
+const ovSeo = GSEO[g.slug] || {};
+const pageTitle0 = g.isDealer ? `${tN} reviews, ${placeT}` : tTop[0] || tOpts[0] || `${tN} reviews`;
+const pageTitle = ovSeo.title || pageTitle0;
 const discFor = discModel ? ` for the ${discModel}${g.worthDrive ? ", so we mark it worth the drive from Dubai" : ""}` : "";
 const countLead = leadLine && !/^Recommended for/.test(leadLine);
 const discHead = nDisc >= 2 ? discTxt.charAt(0).toUpperCase() + discTxt.slice(1) : "";
@@ -100,7 +107,9 @@ const metaMakes = realSpecs.slice(0, 2).map((s) => s.make);
 const desc1 = top
   ? `${tName} in ${placeT}: ${brandsList} specialist. See what owners say, the evidence and how to contact them.`
   : `${tName}, an independent garage in ${placeT}. Reviews, contact details and directions.`;
-const desc = ovSeo.description || desc0 || desc1;
+// Karim 9 Dec: the template meta starts with "<Name> in <area>, Dubai:" when that keeps it within 160 characters.
+const desc0a = desc0 && areaOK && `${tName} in ${areaT}, Dubai: ${desc0}`.length <= 160 ? `${tName} in ${areaT}, Dubai: ${desc0}` : desc0;
+const desc = ovSeo.description || desc0a || desc1;
 // "More for your {Make}": brand, model, service-cost and issues pages, only when indexable (same list as the sitemap).
 const moreLinks = g.isDealer ? [] : realSpecs.flatMap((sp) => {
   const b = `/dubai/${sp.makeSlug}/`;
