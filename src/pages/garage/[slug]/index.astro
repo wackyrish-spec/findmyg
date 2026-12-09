@@ -32,12 +32,21 @@ const tidy = (n) => {
   return t;
 };
 const outside = g.outsideDubai || g.worthDrive || g.sharjah;
-const areaT = g.areaGroup || (/al q[uo]{1,2}z/i.test(g.area || "") ? "Al Quoz" : g.area) || "";
+// Yuki 9 Dec: a non-Latin area name, or one that just says "Dubai", isn't used in titles or metas.
+const area0 = g.areaGroup || (/al q[uo]{1,2}z/i.test(g.area || "") ? "Al Quoz" : g.area) || "";
+const areaT = /[^\u0000-\u024f]/.test(area0) || /^dubai$/i.test(area0.trim()) ? "" : area0;
 const placeT = outside ? (g.emirate || areaT || "UAE") : `${areaT || "Dubai"}${areaT ? ", Dubai" : ""}`;
 let tName = tidy(g.name).replace(/,?\s*Dubai$/i, "");
 if (areaT && tName.toLowerCase().endsWith(areaT.toLowerCase()) && tName.length > areaT.length + 3) tName = tName.slice(0, -areaT.length).replace(/[\s,-]+$/, "");
 // 5 Dec: a listing tagline after a dash that says "best" never goes in the title (check-html rule).
 tName = tName.replace(/\s+[-|–]\s+[^-|–]*\bbest\b.*$/i, "").trim() || tName;
+// Yuki 9 Dec: no dangling "in"/"at" after the area is cut, and long listing names cut at " - ", "(", "," or a word, to about 40 characters.
+{ const lat = tName.replace(/[\u0600-\u06ff]+/g, "").replace(/\(\s*\)|\s+[-–]\s*$/g, "").replace(/\s{2,}/g, " ").trim(); if (/[A-Za-z]{3}/.test(lat)) tName = lat; }
+tName = tName.replace(/\s+(in|at)$/i, "").trim();
+if (tName.length > 40) {
+  const cut = tName.split(/\s+[-|–—]\s+|\s*\(|,\s*/)[0].trim();
+  tName = cut.length >= 4 && cut.length <= 40 ? cut : tName.slice(0, 41).replace(/\s+\S*$/, "").replace(/[\s,&-]+$/, "");
+}
 const realSpecs = g.specs.filter((s) => s.conf >= 2 && /reviews|community|founder/.test(s.basis || ""));
 const showsPrice = ((g.hasEvidence || g.ownerCount > 0 || g.isDealer) && (benchmarks(g).length > 0 || g.prices.length > 0)) || g.ownerReviews.some((r) => r.price_paid > 0);
 // Karim 20 Nov (seo/garage-upgrade-2026-11-24.md): titles and meta that answer "[garage] reviews" with what owners say.
@@ -79,7 +88,8 @@ const tTop = [
   areaOK && MK && `${tN} reviews: ${MK} owners, ${areaT}`,
 ].filter((t) => t && t.length <= 60);
 const ovSeo = GSEO[g.slug] || {};
-const pageTitle0 = g.isDealer ? `${tN} reviews, ${placeT}` : tTop[0] || tOpts[0] || `${tN} reviews`;
+const dealerT = `${tN} reviews, ${placeT}`.length <= 60 ? `${tN} reviews, ${placeT}` : `${tN} reviews, ${outside ? placeT : "Dubai"}`;
+const pageTitle0 = g.isDealer ? dealerT : tTop[0] || tOpts[0] || `${tN} reviews`;
 const pageTitle = ovSeo.title || pageTitle0;
 const discFor = discModel ? ` for the ${discModel}${g.worthDrive ? ", so we mark it worth the drive from Dubai" : ""}` : "";
 const countLead = leadLine && !/^Recommended for/.test(leadLine);
