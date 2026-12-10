@@ -2,8 +2,7 @@
 // evidence for the make (the raw confidence, before the 3-year age step, because each card shows the evidence year).
 import { GARAGES, BRANDS } from "./data.js";
 export const SHARJAH_MIN = 3;
-// Daniel 10 Dec: BMW held until a third Sharjah BMW garage has owner evidence from the last 5 years (Sree's is a 2007 forum post).
-const HOLD = new Set(["bmw"]);
+const HOLD = new Set([]); // brand slugs held back by PM (BMW released 10 Dec after 2025 owner threads for Sree)
 const strong = (s, make) => s.make === make && /^(medium|high)$/.test(s.confidence);
 export const SHARJAH_BRANDS = BRANDS.map((b) => {
   const garages = GARAGES.filter((g) => g.sharjah && !g.isDealer && g.specs.some((s) => strong(s, b.make)))

@@ -76742,12 +76742,12 @@
             "5 Series"
           ],
           "level": "model",
-          "confidence": "medium",
-          "evidence": "Its own site says BMW and MINI only. An owner on Dubai Forums (2007) says it handles only BMWs; a 2nd member agrees. No recent owner thread found yet.",
-          "mentions": 0,
-          "basis": "website+forum",
+          "confidence": "high",
+          "evidence": "Recent owner threads on r/DubaiPetrolHeads: 1jgh81g (Mar 2025, BMW F10 owner says Sree fixed the fault same day; 2 more owners vouch) and 1jowhnt (Apr 2025, E46 ask: 2 owners say check Sree, \"they only do BMW\"). Own site says BMW and MINI only. Older Dubai Forums post (2007) agrees.",
+          "mentions": 5,
+          "basis": "community+website+forum",
           "car_family": "german",
-          "latest_year": 2007
+          "latest_year": 2025
         }
       ],
       "is_specialist": false,
