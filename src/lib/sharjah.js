@@ -15,6 +15,9 @@ export const SHARJAH_BRANDS = BRANDS.map((b) => {
 export const sharjahFor = (slug) => SHARJAH_BRANDS.find((x) => x.b.slug === slug) || null;
 // The card line: the evidence in our words, then the year it was last seen, so older evidence reads as older.
 export const sharjahNote = (s) => {
-  const ev = String(s.evidence || s.cardEvidence || "").replace(/\s*\(latest \d{4}\)$/, "").replace(/\.$/, "");
+  const ev = String(s.evidence || s.cardEvidence || "").replace(/\s*\(latest \d{4}\)$/, "").replace(/\.$/, "")
+    // Reddit post ids (1jgh81g, v56r0e) are our references, not visitor text: drop them, keep the dates.
+    .replace(/\s*\b(?=[a-z0-9]*\d)(?=[a-z0-9]*[a-z])[a-z0-9]{6,7}\b(?=\s*\()/g, "")
+    .replace(/:\s*\(/g, " (").replace(/\) and \(/g, "), and another (");
   return `${ev}. Latest evidence: ${s.year || "year not known"}.`;
 };
