@@ -11667,7 +11667,16 @@
           "mentions": 0,
           "basis": "community",
           "car_family": "german",
-          "latest_year": 2026
+          "latest_year": 2026,
+          "evidence_items": [
+            {
+              "url": "https://www.reddit.com/r/DubaiPetrolHeads/comments/1ssgkie/",
+              "date": "2026-04-22",
+              "quote": "If you're willing to drive to Shj industrial area then I highly recommend Tunetown Auto they are great and budget friendly.",
+              "read": "full",
+              "read_via": "TinyFish fetch_content on www.reddit.com, 10 Dec 2026"
+            }
+          ]
         }
       ],
       "is_specialist": true,
@@ -61107,6 +61116,12 @@
           ],
           "url": "https://ityrecare.com/pro-tips-for-nissan-patrol-maintenance",
           "note": "Garage's own website claims this make; not owner evidence"
+        },
+        {
+          "make": "Lexus",
+          "models": [],
+          "url": "https://ityrecare.com/lexus-service-dubai",
+          "note": "Garage's own website claims this make; not owner evidence"
         }
       ],
       "possible_matches": [],
@@ -61406,6 +61421,34 @@
           "url": "https://ityrecare.com/pro-tips-for-nissan-patrol-maintenance",
           "as_of": "2026-11-21",
           "note": "starting price ('from'); 'from AED 349 for the major one' (from own-page snippet)"
+        },
+        {
+          "job": "minor_service",
+          "make": "Lexus",
+          "model": null,
+          "aed_low": 249,
+          "aed_high": null,
+          "vat": "VAT not stated",
+          "includes_parts": null,
+          "includes": null,
+          "source": "garage's own website",
+          "url": "https://ityrecare.com/lexus-service-dubai",
+          "as_of": "2026-12-10",
+          "note": "starting price ('from'); own Lexus page FAQ"
+        },
+        {
+          "job": "major_service",
+          "make": "Lexus",
+          "model": null,
+          "aed_low": 349,
+          "aed_high": null,
+          "vat": "VAT not stated",
+          "includes_parts": null,
+          "includes": null,
+          "source": "garage's own website",
+          "url": "https://ityrecare.com/lexus-service-dubai",
+          "as_of": "2026-12-10",
+          "note": "starting price ('from'); own Lexus page FAQ"
         }
       ],
       "evidence_summary": "Its own website says it works on BMW (not owner evidence).",
@@ -73374,15 +73417,180 @@
           ],
           "basis": "web listing (census), unverified",
           "as_of": "2026-11-27"
+        },
+        {
+          "make": "Toyota",
+          "models": [
+            "Land Cruiser",
+            "Prado"
+          ],
+          "url": "https://gomaagarage.ae/brands/toyota",
+          "note": "Garage's own website claims this make; not owner evidence"
         }
       ],
       "possible_matches": [],
-      "price_examples": [],
+      "price_examples": [
+        {
+          "job": "major_service",
+          "make": "Mercedes-Benz",
+          "model": null,
+          "aed_low": 2549,
+          "aed_high": null,
+          "vat": "published incl. VAT",
+          "includes_parts": true,
+          "includes": "original oil, oil/air/AC filters, spark plugs, drive belt, rear brake pads + sensor, disc skimming, coolant, AC gas refill, throttle/injector cleaning, diagnosis, reset, wash",
+          "source": "garage's own website",
+          "url": "https://gomaagarage.ae/offers/major-service-package",
+          "as_of": "2026-12-10",
+          "note": "Major service package offer price per make ('Up to 15% OFF'); final price confirmed on WhatsApp by engine/oil capacity"
+        },
+        {
+          "job": "major_service",
+          "make": "BMW",
+          "model": null,
+          "aed_low": 2549,
+          "aed_high": null,
+          "vat": "published incl. VAT",
+          "includes_parts": true,
+          "includes": "original oil, oil/air/AC filters, spark plugs, drive belt, rear brake pads + sensor, disc skimming, coolant, AC gas refill, throttle/injector cleaning, diagnosis, reset, wash",
+          "source": "garage's own website",
+          "url": "https://gomaagarage.ae/offers/major-service-package",
+          "as_of": "2026-12-10",
+          "note": "Major service package offer price per make ('Up to 15% OFF'); final price confirmed on WhatsApp by engine/oil capacity"
+        },
+        {
+          "job": "major_service",
+          "make": "Audi",
+          "model": null,
+          "aed_low": 2549,
+          "aed_high": null,
+          "vat": "published incl. VAT",
+          "includes_parts": true,
+          "includes": "original oil, oil/air/AC filters, spark plugs, drive belt, rear brake pads + sensor, disc skimming, coolant, AC gas refill, throttle/injector cleaning, diagnosis, reset, wash",
+          "source": "garage's own website",
+          "url": "https://gomaagarage.ae/offers/major-service-package",
+          "as_of": "2026-12-10",
+          "note": "Major service package offer price per make ('Up to 15% OFF'); final price confirmed on WhatsApp by engine/oil capacity"
+        },
+        {
+          "job": "major_service",
+          "make": "Volkswagen",
+          "model": null,
+          "aed_low": 2549,
+          "aed_high": null,
+          "vat": "published incl. VAT",
+          "includes_parts": true,
+          "includes": "original oil, oil/air/AC filters, spark plugs, drive belt, rear brake pads + sensor, disc skimming, coolant, AC gas refill, throttle/injector cleaning, diagnosis, reset, wash",
+          "source": "garage's own website",
+          "url": "https://gomaagarage.ae/offers/major-service-package",
+          "as_of": "2026-12-10",
+          "note": "Major service package offer price per make ('Up to 15% OFF'); final price confirmed on WhatsApp by engine/oil capacity"
+        },
+        {
+          "job": "major_service",
+          "make": "Toyota",
+          "model": null,
+          "aed_low": 1599,
+          "aed_high": null,
+          "vat": "published incl. VAT",
+          "includes_parts": true,
+          "includes": "original oil, oil/air/AC filters, spark plugs, drive belt, rear brake pads + sensor, disc skimming, coolant, AC gas refill, throttle/injector cleaning, diagnosis, reset, wash",
+          "source": "garage's own website",
+          "url": "https://gomaagarage.ae/offers/major-service-package",
+          "as_of": "2026-12-10",
+          "note": "Major service package offer price per make ('Up to 15% OFF'); final price confirmed on WhatsApp by engine/oil capacity"
+        },
+        {
+          "job": "major_service",
+          "make": "Lexus",
+          "model": null,
+          "aed_low": 2299,
+          "aed_high": null,
+          "vat": "published incl. VAT",
+          "includes_parts": true,
+          "includes": "original oil, oil/air/AC filters, spark plugs, drive belt, rear brake pads + sensor, disc skimming, coolant, AC gas refill, throttle/injector cleaning, diagnosis, reset, wash",
+          "source": "garage's own website",
+          "url": "https://gomaagarage.ae/offers/major-service-package",
+          "as_of": "2026-12-10",
+          "note": "Major service package offer price per make ('Up to 15% OFF'); final price confirmed on WhatsApp by engine/oil capacity"
+        },
+        {
+          "job": "major_service",
+          "make": "Porsche",
+          "model": null,
+          "aed_low": 4009,
+          "aed_high": null,
+          "vat": "published incl. VAT",
+          "includes_parts": true,
+          "includes": "original oil, oil/air/AC filters, spark plugs, drive belt, rear brake pads + sensor, disc skimming, coolant, AC gas refill, throttle/injector cleaning, diagnosis, reset, wash",
+          "source": "garage's own website",
+          "url": "https://gomaagarage.ae/offers/major-service-package",
+          "as_of": "2026-12-10",
+          "note": "Major service package offer price per make ('Up to 15% OFF'); final price confirmed on WhatsApp by engine/oil capacity"
+        },
+        {
+          "job": "major_service",
+          "make": "Land Rover",
+          "model": "Range Rover",
+          "aed_low": 2899,
+          "aed_high": null,
+          "vat": "published incl. VAT",
+          "includes_parts": true,
+          "includes": "original oil, oil/air/AC filters, spark plugs, drive belt, rear brake pads + sensor, disc skimming, coolant, AC gas refill, throttle/injector cleaning, diagnosis, reset, wash",
+          "source": "garage's own website",
+          "url": "https://gomaagarage.ae/offers/major-service-package",
+          "as_of": "2026-12-10",
+          "note": "Major service package offer price for Range Rover ('Up to 15% OFF'); final price confirmed on WhatsApp"
+        },
+        {
+          "job": "oil_service",
+          "make": null,
+          "model": null,
+          "aed_low": 295,
+          "aed_high": null,
+          "vat": "published incl. VAT",
+          "includes_parts": true,
+          "includes": "Mobil 1 fully synthetic oil + filter, checks, reset",
+          "source": "garage's own website",
+          "url": "https://gomaagarage.ae/offers/major-service-package",
+          "as_of": "2026-12-10",
+          "note": "starting price ('from'); Mobil 1 oil change offer, makes not stated"
+        },
+        {
+          "job": "oil_service",
+          "make": "Mercedes-Benz",
+          "model": null,
+          "aed_low": 395,
+          "aed_high": null,
+          "vat": "published incl. VAT",
+          "includes_parts": true,
+          "includes": "genuine MB 5W-40 (229.5) oil + original filter, diagnostics, 32-point check",
+          "source": "garage's own website",
+          "url": "https://gomaagarage.ae/offers/major-service-package",
+          "as_of": "2026-12-10",
+          "note": "starting price ('from'); genuine oil change offer"
+        },
+        {
+          "job": "oil_service",
+          "make": "BMW",
+          "model": null,
+          "aed_low": 395,
+          "aed_high": null,
+          "vat": "published incl. VAT",
+          "includes_parts": true,
+          "includes": "genuine BMW 5W-30 LL-04 oil + original filter, diagnostics, 32-point check",
+          "source": "garage's own website",
+          "url": "https://gomaagarage.ae/offers/major-service-package",
+          "as_of": "2026-12-10",
+          "note": "starting price ('from'); genuine oil change offer"
+        }
+      ],
       "evidence_summary": "",
       "worth_the_drive": false,
       "added_by": "data (places_match)",
       "checked_at": "2026-11-27",
-      "whatsapp_basis": "phone from garage's listing (UAE mobile)"
+      "whatsapp_basis": "phone from garage's listing (UAE mobile)",
+      "website_note": "Own site gomaagarage.ae (Al Quoz Industrial 2, phone 050 439 7030 matches listing; WhatsApp same number); listing has no website field."
     },
     {
       "id": "bmw-agmc-8def",
@@ -76747,7 +76955,30 @@
           "mentions": 5,
           "basis": "community+website+forum",
           "car_family": "german",
-          "latest_year": 2025
+          "latest_year": 2025,
+          "evidence_items": [
+            {
+              "url": "https://www.reddit.com/r/DubaiPetrolHeads/comments/1jgh81g/",
+              "date": "2025-03-21",
+              "quote": "Sree Auto - BMW experts in UAE past 30 years! Most of my builds and mods are done from here!",
+              "read": "full",
+              "read_via": "TinyFish fetch_content on www.reddit.com, 10 Dec 2026"
+            },
+            {
+              "url": "https://www.reddit.com/r/DubaiPetrolHeads/comments/1jowhnt/",
+              "date": "2025-04-01",
+              "quote": "Check Sree Auto in sharjah. They only do bmw and are reasonable in their rates also",
+              "read": "full",
+              "read_via": "TinyFish fetch_content on www.reddit.com, 10 Dec 2026"
+            },
+            {
+              "url": "https://www.reddit.com/r/DubaiPetrolHeads/comments/pjz0iy/",
+              "date": "2021-09-07",
+              "quote": "Janu garage sharjah and SREE auto sharjah. Absolute bmw pros. They only work on beemers",
+              "read": "full",
+              "read_via": "TinyFish fetch_content on www.reddit.com, 10 Dec 2026"
+            }
+          ]
         }
       ],
       "is_specialist": false,
@@ -76828,7 +77059,16 @@
           "mentions": 3,
           "basis": "community+website",
           "car_family": "german",
-          "latest_year": 2021
+          "latest_year": 2021,
+          "evidence_items": [
+            {
+              "url": "https://www.reddit.com/r/DubaiPetrolHeads/comments/pjz0iy/",
+              "date": "2021-09-07",
+              "quote": "Janu garage sharjah and SREE auto sharjah. Absolute bmw pros. They only work on beemers",
+              "read": "full",
+              "read_via": "TinyFish fetch_content on www.reddit.com, 10 Dec 2026"
+            }
+          ]
         }
       ],
       "is_specialist": false,
@@ -77447,7 +77687,16 @@
           "mentions": 0,
           "basis": "community",
           "car_family": "german",
-          "latest_year": 2025
+          "latest_year": 2025,
+          "evidence_items": [
+            {
+              "url": "https://www.reddit.com/r/UAE/comments/1ne0xph/",
+              "date": "2025",
+              "quote": "(owner of 3 Mercedes for 12 yrs; page blocked on re-read)",
+              "read": "snippet",
+              "read_via": "search snippet only"
+            }
+          ]
         }
       ],
       "is_specialist": false,
@@ -77524,7 +77773,23 @@
           "mentions": 0,
           "basis": "community",
           "car_family": "german",
-          "latest_year": 2026
+          "latest_year": 2026,
+          "evidence_items": [
+            {
+              "url": "https://www.reddit.com/r/DubaiPetrolHeads/comments/1s26ag6/",
+              "date": "2026-03-24",
+              "quote": "Silu Garage in Sharjah, recently had work done there, and they did a good job. They mostly work on Mercs only.",
+              "read": "full",
+              "read_via": "TinyFish fetch_content on www.reddit.com, 10 Dec 2026"
+            },
+            {
+              "url": "https://www.reddit.com/r/DubaiPetrolHeads/comments/1mjecgf/",
+              "date": "2025-08-06",
+              "quote": "this and sharjah - Silu auto [only merc]",
+              "read": "full",
+              "read_via": "TinyFish fetch_content on www.reddit.com, 10 Dec 2026"
+            }
+          ]
         }
       ],
       "is_specialist": false,
@@ -79159,11 +79424,20 @@
           "models": [],
           "level": "brand",
           "confidence": "medium",
-          "evidence": "Mercedes-only workshop: own site (kojak-auto-maintenance.com) covers Mercedes-Benz only, Industrial Area 4 address; Mercedes in listing name. One owner on r/dubaicars 1o4m0qj (Oct 2025): \"they only do Mercedes\".",
+          "evidence": "Its own site lists Mercedes-Benz only. One owner on r/dubaicars (Oct 2025): 'they only do Mercedes'.",
           "mentions": 1,
           "basis": "website+community",
           "car_family": "german",
-          "latest_year": 2026
+          "latest_year": 2025,
+          "evidence_items": [
+            {
+              "url": "https://www.reddit.com/r/dubaicars/comments/1o4m0qj/",
+              "date": "2025-10-12",
+              "quote": "Not in Dubai but I'd go to Kojak garage Sharjah - they only do Mercedes",
+              "read": "full",
+              "read_via": "TinyFish fetch_content on www.reddit.com, 10 Dec 2026"
+            }
+          ]
         }
       ],
       "is_specialist": false,
@@ -79565,11 +79839,27 @@
           "models": [],
           "level": "brand",
           "confidence": "medium",
-          "evidence": "Owners on Reddit recommend the Sharjah (Al Sajaa) branch for Mercedes: r/DubaiPetrolHeads v56r0e (Jun 2022, \"they only work on MB cars\") and 1mjecgf (Aug 2025, \"they only do Mercedes\", big Sajaa compound); also r/dubai (2020). Mercedes-only independent (astana-benz.com).",
+          "evidence": "Owners on Reddit recommend the Sharjah (Al Sajaa) branch for Mercedes: r/DubaiPetrolHeads v56r0e (Jun 2022, \"they only work on MB cars\"); also r/dubai (2020). Mercedes-only independent (astana-benz.com).",
           "mentions": 3,
           "basis": "community+website",
           "car_family": "german",
-          "latest_year": 2025
+          "latest_year": 2025,
+          "evidence_items": [
+            {
+              "url": "https://www.reddit.com/r/DubaiPetrolHeads/comments/v56r0e/",
+              "date": "2022-06-05",
+              "quote": "Astana service in sharjah, they only work on MB cars",
+              "read": "full",
+              "read_via": "TinyFish fetch_content on www.reddit.com, 10 Dec 2026"
+            },
+            {
+              "url": "https://www.reddit.com/r/DubaiPetrolHeads/comments/1mjecgf/",
+              "date": "2025-08-06",
+              "quote": "go to Astana it’s in sharjah Saja ... they only do Mercedes",
+              "read": "snippet",
+              "read_via": "search snippet only"
+            }
+          ]
         }
       ],
       "is_specialist": false,
