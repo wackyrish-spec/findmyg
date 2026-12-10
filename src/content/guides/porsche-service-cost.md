@@ -52,7 +52,7 @@ A pre-purchase inspection at a Porsche specialist costs far less than the proble
 
 ## What owners paid
 
-Owner-reported Porsche prices will appear here as reviews come in. If you've had your Porsche serviced in Dubai, [add what you paid](/dubai/porsche/). It's anonymous and takes two minutes.
+Owner-reported Porsche prices will appear here as reviews come in. If you've had your Porsche serviced in Dubai, [add what you paid](#paid). It's anonymous and takes 30 seconds.
 
 See the [Porsche garages owners trust](/dubai/porsche/), the [Cayenne cost guide](/dubai/porsche/cayenne/service-cost/), or [check a quote you've been given](/check-a-quote/).
 

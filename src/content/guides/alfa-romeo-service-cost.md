@@ -54,7 +54,7 @@ We don't have an Alfa Romeo dealer price yet. Alfa Romeo dealers in the UAE don'
 - **Under warranty:** stay with the dealer for anything warranty-related, and check your terms first.
 - **Out of warranty:** an independent with Alfa diagnostic software does routine work for much less. Ask for an itemised quote.
 
-See the [Giulia garages owners trust](/dubai/alfa-romeo/giulia/), or [all Alfa Romeos](/dubai/alfa-romeo/). If you've had your Alfa serviced in Dubai, [add what you paid](/dubai/alfa-romeo/). It's anonymous and takes two minutes.
+See the [Giulia garages owners trust](/dubai/alfa-romeo/giulia/), or [all Alfa Romeos](/dubai/alfa-romeo/). If you've had your Alfa serviced in Dubai, [add what you paid](#paid). It's anonymous and takes 30 seconds.
 
 ## FAQ
 

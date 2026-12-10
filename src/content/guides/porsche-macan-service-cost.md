@@ -44,7 +44,7 @@ A Macan major service varies a lot because of what's bundled: spark plugs, PDK o
 - **Under warranty or Porsche Approved:** stay with the dealer for anything warranty-related, and check your terms before servicing elsewhere.
 - **Out of warranty:** independent specialists publish a Macan minor service at about 40% to 90% of the dealer's promo starting price, going by the table above. Ask for an itemised quote.
 
-See the [Porsche garages owners trust](/dubai/porsche/), or the [Porsche service cost guide](/dubai/porsche/service-cost/) for the 911, Cayenne and Panamera. If you've had your Macan serviced in Dubai, [add what you paid](/dubai/porsche/). It's anonymous and takes two minutes.
+See the [Porsche garages owners trust](/dubai/porsche/), or the [Porsche service cost guide](/dubai/porsche/service-cost/) for the 911, Cayenne and Panamera. If you've had your Macan serviced in Dubai, [add what you paid](#paid). It's anonymous and takes 30 seconds.
 
 ## FAQ
 

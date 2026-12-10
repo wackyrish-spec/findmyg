@@ -57,7 +57,7 @@ Al-Futtaim Lexus's "Welcome Back" offer for out-of-warranty cars lists a minor s
 - **Under warranty or on a dealer service plan:** stay with the dealer for anything warranty-related, and check your terms first.
 - **Out of warranty:** Lexus models share most parts with Toyota, so a Land Cruiser or Lexus specialist does routine work for much less. Ask for an itemised quote.
 
-See the [Lexus garages owners trust](/dubai/lexus/). If you've had your Lexus serviced in Dubai, [add what you paid](/dubai/lexus/). It's anonymous and takes two minutes.
+See the [Lexus garages owners trust](/dubai/lexus/). If you've had your Lexus serviced in Dubai, [add what you paid](#paid). It's anonymous and takes 30 seconds.
 
 ## FAQ
 

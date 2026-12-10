@@ -53,7 +53,7 @@ We don't have a BMW dealer price for the X5. BMW dealers in the UAE don't publis
 - **Under warranty or BMW Approved:** stay with the dealer for anything warranty-related, and check your terms first.
 - **Out of warranty:** an independent with BMW diagnostic software does routine work for much less. Ask for an itemised quote.
 
-See the [X5 garages owners trust](/dubai/bmw/x5/), or the [BMW service cost guide](/dubai/bmw/service-cost/) for other models. If you've had your X5 serviced in Dubai, [add what you paid](/dubai/bmw/x5/). It's anonymous and takes two minutes.
+See the [X5 garages owners trust](/dubai/bmw/x5/), or the [BMW service cost guide](/dubai/bmw/service-cost/) for other models. If you've had your X5 serviced in Dubai, [add what you paid](#paid). It's anonymous and takes 30 seconds.
 
 ## FAQ
 

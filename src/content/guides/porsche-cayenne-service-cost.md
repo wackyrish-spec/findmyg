@@ -74,7 +74,7 @@ None of them state VAT. The dealer's Q4 promo doesn't list a major service price
 
 ## What owners paid
 
-We'll show real owner-reported prices here as they come in. If you've had your Cayenne serviced in Dubai, [add what you paid](/dubai/porsche/cayenne/). It takes two minutes, it's anonymous, and it's the most useful thing the next Cayenne owner can read.
+We'll show real owner-reported prices here as they come in. If you've had your Cayenne serviced in Dubai, [add what you paid](#paid). It takes 30 seconds, it's anonymous, and it's the most useful thing the next Cayenne owner can read.
 
 See the [Cayenne garages owners trust](/dubai/porsche/cayenne/), the [common Cayenne issues](/dubai/porsche/cayenne/issues/), or [check a quote you've been given](/check-a-quote/) against these prices.
 

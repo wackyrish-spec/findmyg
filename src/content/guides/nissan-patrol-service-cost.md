@@ -59,7 +59,7 @@ We don't have a Nissan dealer price yet. Nissan dealers in the UAE don't publish
 - **Under warranty or on a dealer service plan:** stay with the dealer for anything warranty-related, and check your terms first.
 - **Out of warranty:** a Patrol specialist does routine work for much less. Ask for an itemised quote, with parts and labour listed separately.
 
-See the [Patrol garages owners trust](/dubai/nissan/patrol/). If you've had your Patrol serviced in Dubai, [add what you paid](/dubai/nissan/patrol/). It's anonymous and takes two minutes.
+See the [Patrol garages owners trust](/dubai/nissan/patrol/). If you've had your Patrol serviced in Dubai, [add what you paid](#paid). It's anonymous and takes 30 seconds.
 
 ## FAQ
 
