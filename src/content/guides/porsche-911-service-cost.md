@@ -48,7 +48,7 @@ A 911 major service varies a lot because of what's bundled: spark plugs, PDK oil
 - **Under warranty or Porsche Approved:** stay with the dealer for anything warranty-related, and check your terms before servicing elsewhere.
 - **Out of warranty:** a Porsche specialist with PIWIS-compatible diagnostics publishes a 911 Carrera minor service at about 45% to 80% of the dealer's promo starting price, going by the tables above. Ask for an itemised quote.
 
-See the [911 garages owners trust](/dubai/porsche/911/), or the [Porsche service cost guide](/dubai/porsche/service-cost/) for the Macan, Cayenne and Panamera. If you've had your 911 serviced in Dubai, [add what you paid](/dubai/porsche/911/). It's anonymous and takes two minutes.
+See the [911 garages owners trust](/dubai/porsche/911/), or the [Porsche service cost guide](/dubai/porsche/service-cost/) for the Macan, Cayenne and Panamera. If you've had your 911 serviced in Dubai, [add what you paid](#paid). It's anonymous and takes 30 seconds.
 
 ## FAQ
 

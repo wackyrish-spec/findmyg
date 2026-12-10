@@ -64,7 +64,7 @@ We don't have a VW dealer price yet. VW dealers in the UAE don't publish service
 - **Under warranty:** stay with the dealer for anything warranty-related, and check your terms first.
 - **Out of warranty:** an independent with VW diagnostic software does routine work for much less. Ask for an itemised quote.
 
-See the VW garages owners trust for the [Golf GTI](/dubai/volkswagen/golf-gti/), the [Golf R](/dubai/volkswagen/golf-r/), or [all Volkswagens](/dubai/volkswagen/). If you've had your VW serviced in Dubai, [add what you paid](/dubai/volkswagen/). It's anonymous and takes two minutes.
+See the VW garages owners trust for the [Golf GTI](/dubai/volkswagen/golf-gti/), the [Golf R](/dubai/volkswagen/golf-r/), or [all Volkswagens](/dubai/volkswagen/). If you've had your VW serviced in Dubai, [add what you paid](#paid). It's anonymous and takes 30 seconds.
 
 ## FAQ
 

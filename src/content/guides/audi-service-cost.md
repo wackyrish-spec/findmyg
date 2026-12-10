@@ -67,7 +67,7 @@ We don't have an Audi dealer price yet. Audi dealers in the UAE don't publish se
 
 ## What owners paid
 
-Owner-reported Audi prices will appear here as reviews come in. If you've had your Audi serviced in Dubai, [add what you paid](/dubai/audi/). It's anonymous and takes two minutes.
+Owner-reported Audi prices will appear here as reviews come in. If you've had your Audi serviced in Dubai, [add what you paid](#paid). It's anonymous and takes 30 seconds.
 
 See the [Audi garages owners trust](/dubai/audi/), or [check a quote you've been given](/check-a-quote/).
 

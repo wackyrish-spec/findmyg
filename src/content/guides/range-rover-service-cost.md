@@ -65,7 +65,7 @@ Have a Land Rover specialist inspect it first. Ask them to check the air suspens
 
 ## What owners paid
 
-Owner-reported Range Rover and Defender prices will appear here as reviews come in. If you've had yours serviced in Dubai, [add what you paid](/dubai/land-rover/range-rover/). It's anonymous and takes two minutes.
+Owner-reported Range Rover and Defender prices will appear here as reviews come in. If you've had yours serviced in Dubai, [add what you paid](#paid). It's anonymous and takes 30 seconds.
 
 See the [Range Rover garages owners trust](/dubai/land-rover/range-rover/), all [Land Rover specialists](/dubai/land-rover/), or [check a quote you've been given](/check-a-quote/).
 

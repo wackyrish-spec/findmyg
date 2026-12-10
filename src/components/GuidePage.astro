@@ -1,5 +1,7 @@
 ---
 import KeyFacts from "./KeyFacts.astro";
+import PaidBlock from "./PaidBlock.astro";
+import FACTS from "../content/key-facts.json";
 import Base from "../layouts/Base.astro";
 import { GUIDES } from "../lib/guides.js";
 const { g, b, m = null } = Astro.props;
@@ -37,6 +39,20 @@ const html = (await f.compiledContent()).replace(/<table>([\s\S]*?)<\/table>/g, 
   const cls = [hasSrc ? "srct" : "", gi > 0 ? `hidec${gi + 1}` : ""].filter(Boolean).join(" ");
   return `<div class="tbl gtbl"><table class="${cls}">${body}</table></div>`;
 });
+// "What did you pay?" (10 Dec): brand and model cost guides get the block straight after the short answer, a
+// "Paid something different? Add it." line under each table, and lose their separate "Got a dealer quote?" line.
+const paidOn = !!b && !g.service && !g.hub;
+let html1 = html, html2 = "";
+if (paidOn) {
+  const h = html.replace(/<p><strong>Got a dealer quote\?<\/strong>[\s\S]*?<\/p>\s*/, "")
+    .replace(/<\/table><\/div>/g, '</table></div><p class="tmore">Paid something different? <a href="#paid">Add it</a>.</p>');
+  // Daniel/Yuki 4 Dec (kfMoves on cost guides): below 600px the short answer doesn't repeat under a key-facts box that says the same.
+  const kfOn = !!FACTS[g.url.endsWith("/") ? g.url : `${g.url}/`];
+  const h0 = kfOn ? h.replace(/<p><strong>Short answer:?<\/strong>/, (x) => x.replace("<p>", '<p class="sadup">')) : h;
+  const at = h0.search(/<p( class="sadup")?><strong>Short answer:?<\/strong>/);
+  const end = at >= 0 ? h0.indexOf("</p>", at) + 4 : 0;
+  [html1, html2] = [h0.slice(0, end), h0.slice(end)];
+}
 const pageUrl = new URL(g.url, Astro.site).toString();
 const article = { "@context": "https://schema.org", "@type": "Article", headline: fm.h1 || fm.title, description: fm.description,
   dateModified: g.updated, datePublished: g.updated, mainEntityOfPage: pageUrl, author: { "@type": "Organization", name: "KnowsMyCar" },
@@ -57,7 +73,7 @@ const crumbs = g.hub ? [{ name: "Dubai", url: "/dubai/" }, { name: fm.crumb || f
     <h1>{fm.h1 || fm.title}</h1>
     <p class="muted">Updated {new Date(g.updated).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" })}</p>
     <KeyFacts updated={g.updated} />
-    <Fragment set:html={html} />
+    {paidOn ? <><Fragment set:html={html1} /><PaidBlock make={b.make} model={m?.model || ""} /><Fragment set:html={html2} /></> : <Fragment set:html={html} />}
     {siblings.length > 0 && <p>More costs: {siblings.map((x, i) => <>{i > 0 && " · "}<a href={x.url}>{x.fm.h1 || x.fm.title}</a></>)}</p>}
     {b && <p><a class="btn primary" href={mHub ? `/dubai/${b.slug}/${m.slug}/` : `/dubai/${b.slug}/`}>See {mHub ? `${b.make} ${m.model}` : b.make} specialists</a> <a class="btn" href="/check-a-quote/">Check a quote</a></p>}
   </article>

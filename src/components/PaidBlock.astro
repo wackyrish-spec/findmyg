@@ -1,0 +1,61 @@
+---
+// "What did you pay?" (Daniel's spec research/owner-prices-spec-2026-12-04.md, Yuki's mock preview/2026-12-06-owner-prices/).
+// The quote-check form in paid mode: same fields plus "I paid this / I was quoted this" (kind, default paid). Phones show a
+// button that opens the form inline; 600px and up show it open. Figures only: no garage name, no account.
+import { BENCHMARKS } from "../lib/data.js";
+const { make = "", model = "", job = "minor_service" } = Astro.props;
+const ready = !!(import.meta.env.PUBLIC_SUPABASE_URL && import.meta.env.PUBLIC_SUPABASE_ANON_KEY);
+---
+<section class="card panel paid" id="paid">
+  <h2>What did you pay?</h2>
+  <p class="lead">Add your price in 30 seconds. It's anonymous, and it helps the next owner.</p>
+  <button class="btn primary paidopen" type="button" data-track="paid-open">Add what you paid</button>
+  <form id="qcForm" data-mode="paid" data-make={make} data-model={model || ""} data-ready={ready ? "1" : ""} novalidate>
+    <div class="seg" role="radiogroup" aria-label="Paid or quoted">
+      <label class="on"><input type="radio" name="qcKind" value="paid" checked />I paid this</label>
+      <label><input type="radio" name="qcKind" value="quote" />I was quoted this</label>
+    </div>
+    <div class="picker c2" id="qcCar"><label class="label" for="qcIn">Your car</label>
+      <div class="pickrow"><input id="qcIn" autocomplete="off" role="combobox" aria-expanded="false" placeholder="e.g. Cayenne 958" /></div>
+      <div class="sugg" role="listbox" hidden></div></div>
+    <label class="fld c2" for="qcJob">Job<select id="qcJob" required><option value="">Choose</option>{BENCHMARKS.filter((x) => !x.pageOnly).map((x) => <option value={x.key} selected={x.key === job}>{x.plain}</option>)}<option value="other">Other</option></select></label>
+    <label class="fld c2" for="qcAed"><span id="qcAedLab">Price paid (AED, incl. VAT)</span><input id="qcAed" inputmode="numeric" required placeholder="e.g. 750" /></label>
+    <label class="fld c2" for="qcNote" id="qcNoteWrap" hidden>What's the job?<input id="qcNote" maxlength="80" placeholder="e.g. coolant pipe replacement" /></label>
+    <label class="fld c2" for="qcSide">Where<select id="qcSide"><option value="independent">Independent garage</option><option value="dealer">Main dealer</option></select></label>
+    <label class="fld c2" for="qcMonth">When<input id="qcMonth" type="month" /></label>
+    <div class="go"><button class="btn primary" type="submit">Add my price</button></div>
+    <div class="err" id="qcErr" hidden></div>
+    <p class="fine">No garage name, no account. We review every price before it shows.</p>
+  </form>
+  <div id="qcOut" hidden aria-live="polite"></div>
+</section>
+<script>import "../scripts/quote.js";</script>
+<style>
+  .paid { margin: 18px 0 22px; padding: 18px 18px 16px; }
+  .paid h2 { font: 700 26px/1.05 var(--f-display); text-transform: uppercase; margin: 0 0 4px; }
+  .paid .lead { margin: 0 0 12px; color: var(--muted); font-size: 15px; }
+  .paid .paidopen { width: 100%; justify-content: center; min-height: 44px; display: none; }
+  .paid form { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 10px 12px; align-items: end; margin: 0; }
+  .paid form .fld, .paid form .picker { margin: 0; min-width: 0; }
+  .paid .seg { grid-column: 1 / -1; display: flex; gap: 6px; flex-wrap: wrap; }
+  .paid .seg label { position: relative; border: 1px solid var(--line); border-radius: 999px; padding: 8px 12px; font: 700 13px var(--f-body); background: var(--surface); cursor: pointer; min-height: 36px; }
+  .paid .seg input { position: absolute; opacity: 0; inset: 0; margin: 0; cursor: pointer; }
+  .paid .seg label.on { border-color: var(--ink); background: var(--soft); }
+  .paid .seg label:focus-within { outline: 2px solid var(--blue); outline-offset: 2px; }
+  .paid .c2 { grid-column: span 2; } .paid .c1 { grid-column: span 1; } .paid .go { grid-column: span 2; }
+  .paid .picker .label { display: block; font: 800 13px var(--f-body); text-transform: none; letter-spacing: 0; color: var(--ink); margin: 0 0 5px; }
+  .paid .picker .pickrow { display: block; padding: 0; border: 0; border-radius: 0; background: none; }
+  .paid .picker .pickrow input { font: 500 15px var(--f-body); padding: 10px 12px; border-radius: 10px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); width: 100%; min-height: 44px; box-shadow: none; }
+  .paid .picker .pickrow input:focus { outline: 2px solid var(--blue); outline-offset: 1px; }
+  .paid .go .btn { width: 100%; justify-content: center; min-height: 44px; }
+  .paid .fine, .paid .err { grid-column: 1 / -1; margin: 0; font-size: 12.5px; color: var(--muted); }
+  .paid .err { color: #b3261e; font-size: 14px; }
+  .paid #qcOut h3 { font: 700 22px/1.1 var(--f-display); text-transform: uppercase; margin: 0 0 6px; }
+  .paid #qcOut p { margin: 0 0 8px; }
+  @media (max-width: 599px) {
+    .paid:not(.open) form { display: none; }
+    .paid:not(.open) .paidopen { display: flex; }
+    .paid form { grid-template-columns: 1fr 1fr; }
+    .paid .c2, .paid .go { grid-column: 1 / -1; }
+  }
+</style>

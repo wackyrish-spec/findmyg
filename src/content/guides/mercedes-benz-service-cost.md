@@ -93,7 +93,7 @@ Newer Mercedes models use R1234yf gas, which costs much more than the older R134
 |---|---|---|---|---|
 | 2019 C300 | Major service, done the same day | SilberArrows | about 1,600 | One owner, Oct 2026, in an [r/DubaiPetrolHeads discussion](https://www.reddit.com/r/DubaiPetrolHeads/comments/1gtnka6/any_good_mercedes_specialists/) |
 
-*One owner's report, not a price list. More owner prices will appear here as reviews come in.* If you've had your Mercedes serviced in Dubai, [add what you paid](/dubai/mercedes-benz/). It's anonymous and takes two minutes.
+*One owner's report, not a price list. More owner prices will appear here as reviews come in.* If you've had your Mercedes serviced in Dubai, [add what you paid](#paid). It's anonymous and takes 30 seconds.
 
 See the [Mercedes garages owners trust](/dubai/mercedes-benz/), or [check a quote you've been given](/check-a-quote/).
 

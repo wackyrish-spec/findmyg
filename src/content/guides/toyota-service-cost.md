@@ -69,7 +69,7 @@ Al-Futtaim Toyota's "Welcome Back" offer, for 2022 and older SUVs including the 
 - **Under warranty or on a dealer service plan:** stay with the dealer for anything warranty-related, and check your terms first.
 - **Out of warranty:** a Land Cruiser specialist does routine work for much less. Ask for an itemised quote, with parts and labour listed separately.
 
-See the [Land Cruiser](/dubai/toyota/land-cruiser/) and [Prado](/dubai/toyota/prado/) garages owners trust. If you've had your Toyota serviced in Dubai, [add what you paid](/dubai/toyota/). It's anonymous and takes two minutes.
+See the [Land Cruiser](/dubai/toyota/land-cruiser/) and [Prado](/dubai/toyota/prado/) garages owners trust. If you've had your Toyota serviced in Dubai, [add what you paid](#paid). It's anonymous and takes 30 seconds.
 
 ## FAQ
 

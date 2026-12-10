@@ -618,3 +618,7 @@ footer .flinks .linkbtn{color:inherit;font-size:inherit}
 .gtbl .pjob, .gtbl .psum{display:none}
 @media (max-width:600px){.gtbl .pjob{display:inline}.gtbl .psum{display:block}}
 .issues h2 + h3{margin-top:12px}
+.tmore{margin:8px 0 18px;font-size:14px}
+@media (max-width:599px){.prose .sadup{display:none}}
+/* Yuki 10 Dec: from 641px the consent card sits bottom-right so it does not cover the content column. */
+@media (min-width:641px){.consent{inset:auto 24px 24px auto;margin:0;max-width:420px}}

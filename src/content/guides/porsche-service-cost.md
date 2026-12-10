@@ -15,7 +15,7 @@ review_by: 31 Dec 2026 (dealer prices are a Q4 2026 promo that ends then)
 
 **Got a dealer quote?** [Check it here](/check-a-quote/) against what independents publish and what other owners paid.
 
-I look after a Cayenne myself, and the one thing I'd tell any Porsche owner out of warranty is this: you have a choice. Here are the published numbers, by model, with where each one came from.
+Out of warranty, a Porsche owner has a choice. Here are the published numbers, by model, with where each one came from.
 
 ## Minor service by model (AED)
 
@@ -52,7 +52,7 @@ A pre-purchase inspection at a Porsche specialist costs far less than the proble
 
 ## What owners paid
 
-Owner-reported Porsche prices will appear here as reviews come in. If you've had your Porsche serviced in Dubai, [add what you paid](/dubai/porsche/). It's anonymous and takes two minutes.
+Owner-reported Porsche prices will appear here as reviews come in. If you've had your Porsche serviced in Dubai, [add what you paid](#paid). It's anonymous and takes 30 seconds.
 
 See the [Porsche garages owners trust](/dubai/porsche/), the [Cayenne cost guide](/dubai/porsche/cayenne/service-cost/), or [check a quote you've been given](/check-a-quote/).
 
