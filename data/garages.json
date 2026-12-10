@@ -76824,11 +76824,11 @@
           ],
           "level": "model",
           "confidence": "medium",
-          "evidence": "Two different owners on r/dubai recommend it for BMW: one took an E70 X5 there after warranty (2017), another says it does BMWs only and did E90 bushings (2019); its own site says independent BMW specialist in Sharjah.",
-          "mentions": 0,
+          "evidence": "Two different owners on r/dubai recommend it for BMW: one took an E70 X5 there after warranty (2017), another says it does BMWs only and did E90 bushings (2019); its own site says independent BMW specialist in Sharjah. Also r/DubaiPetrolHeads pjz0iy (Sep 2021): an owner calls Janu Sharjah and Sree \"absolute BMW pros, they only work on beemers\" and fixed their X6 for far below the dealer quote.",
+          "mentions": 3,
           "basis": "community+website",
           "car_family": "german",
-          "latest_year": 2019
+          "latest_year": 2021
         }
       ],
       "is_specialist": false,
@@ -79159,9 +79159,9 @@
           "models": [],
           "level": "brand",
           "confidence": "medium",
-          "evidence": "Mercedes-only workshop: own site (kojak-auto-maintenance.com) covers Mercedes-Benz only, Industrial Area 4 address; Mercedes in listing name",
-          "mentions": 0,
-          "basis": "website",
+          "evidence": "Mercedes-only workshop: own site (kojak-auto-maintenance.com) covers Mercedes-Benz only, Industrial Area 4 address; Mercedes in listing name. One owner on r/dubaicars 1o4m0qj (Oct 2025): \"they only do Mercedes\".",
+          "mentions": 1,
+          "basis": "website+community",
           "car_family": "german",
           "latest_year": 2026
         }
@@ -79565,11 +79565,11 @@
           "models": [],
           "level": "brand",
           "confidence": "medium",
-          "evidence": "Recommended for Mercedes on Reddit r/dubai (2020); Sharjah branch of a Mercedes-only independent (astana-benz.com)",
-          "mentions": 0,
+          "evidence": "Owners on Reddit recommend the Sharjah (Al Sajaa) branch for Mercedes: r/DubaiPetrolHeads v56r0e (Jun 2022, \"they only work on MB cars\") and 1mjecgf (Aug 2025, \"they only do Mercedes\", big Sajaa compound); also r/dubai (2020). Mercedes-only independent (astana-benz.com).",
+          "mentions": 3,
           "basis": "community+website",
           "car_family": "german",
-          "latest_year": 2020
+          "latest_year": 2025
         }
       ],
       "is_specialist": false,
