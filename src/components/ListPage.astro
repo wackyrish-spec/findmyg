@@ -78,6 +78,7 @@ const faqLd = faq.length ? { "@context": "https://schema.org", "@type": "FAQPage
             <div class="tbl"><table class="stack"><thead><tr>{priceTable.cols.map((c) => <th>{c}</th>)}</tr></thead><tbody>
               {priceTable.rows.map((r) => <tr>{r.map((v, j) => <td data-label={priceTable.cols[j]}>{v}{j === 0 && r[1] && <span class="pjob"> · {String(r[1]).toLowerCase()}</span>}</td>)}</tr>)}
             </tbody></table></div>
+            {make && <p class="tmore" style="margin:8px 0 0">Paid something different? <a href={`${Astro.url.pathname.split("/").slice(0, 3).join("/")}/service-cost/#paid`}>Add it</a>.</p>}
             {priceTable.notes?.map((n) => <p class="muted" style="font-size:13px;margin:8px 0 0">{n}</p>)}
             <p class="muted" style="font-size:13px;margin:8px 0 0">{priceTable.caveat} <a href="/check-a-quote/">Check a quote</a></p>
             <p class="muted" style="font-size:12px;margin:8px 0 0">Sources: {priceTable.sources.map((x, k) => <>{k > 0 && " · "}<a href={x.url} target="_blank" rel="noopener nofollow">{x.label}</a></>)}</p>

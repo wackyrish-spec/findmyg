@@ -618,3 +618,5 @@ footer .flinks .linkbtn{color:inherit;font-size:inherit}
 .gtbl .pjob, .gtbl .psum{display:none}
 @media (max-width:600px){.gtbl .pjob{display:inline}.gtbl .psum{display:block}}
 .issues h2 + h3{margin-top:12px}
+.tmore{margin:8px 0 18px;font-size:14px}
+@media (max-width:599px){.prose .sadup{display:none}}

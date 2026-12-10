@@ -15,7 +15,7 @@ review_by: 31 Dec 2026 (dealer prices are a Q4 2026 promo that ends then)
 
 **Got a dealer quote?** [Check it here](/check-a-quote/) against what independents publish and what other owners paid.
 
-I look after a Cayenne myself, and the one thing I'd tell any Porsche owner out of warranty is this: you have a choice. Here are the published numbers, by model, with where each one came from.
+Out of warranty, a Porsche owner has a choice. Here are the published numbers, by model, with where each one came from.
 
 ## Minor service by model (AED)
 
