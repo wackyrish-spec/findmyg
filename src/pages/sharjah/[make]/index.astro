@@ -1,0 +1,28 @@
+---
+// Sharjah brand pages (Omar 10 Dec): only brands with 3+ evidenced Sharjah garages get a page; copy from Karim
+// (seo/sharjah/sharjah-brand-copy-2026-12-10.md). Each card carries its evidence and the year it was last seen.
+import ListPage from "../../../components/ListPage.astro";
+import { intro } from "../../../lib/data.js";
+import { SHARJAH_BRANDS, sharjahNote } from "../../../lib/sharjah.js";
+export function getStaticPaths() {
+  return SHARJAH_BRANDS.map((x) => ({ params: { make: x.b.slug }, props: { x } }));
+}
+const { x } = Astro.props;
+const { b } = x;
+const it = intro(`sharjah/${b.slug}`);
+const garages = x.garages.map((y) => y.g);
+const notes = Object.fromEntries(x.garages.map((y) => [y.g.slug, sharjahNote(y.s)]));
+---
+<ListPage
+  title={it?.title || `${b.make} garages in Sharjah`}
+  description={it?.description || `Independent ${b.make} workshops in Sharjah, each with the evidence shown.`}
+  h1={it?.h1 || `${b.make} garages in Sharjah`}
+  lead={`Independent ${b.make} workshops in Sharjah, each with the evidence and its year.`}
+  introText={it?.text}
+  garages={garages}
+  evidNotes={notes}
+  make={b.make}
+  noindex={!it}
+  crumbs={[{ name: "Sharjah" }, { name: b.make }]}
+  related={[{ name: `${b.make} garages in Dubai`, url: `/dubai/${b.slug}/` }]}
+/>

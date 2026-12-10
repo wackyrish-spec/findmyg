@@ -3,6 +3,7 @@ import { GUIDES } from "./guides.js";
 import { SERVICES, HUBS } from "./services.js";
 import { PROBLEM_PAGES, problemLive } from "./problems.js";
 import { contentDate, dataPageDate } from "./lastmod.js";
+import { SHARJAH_BRANDS } from "./sharjah.js";
 import { slugify, BRANDS, AREAS, JOB_PAGES, GARAGES, isIndexable, modelIndexable, areaIndexable, garageIndexable, JOB_TO_PROBLEM, PROBLEMS, problemGarages } from "./data.js";
 let cache = null;
 const LASTMOD = new Map();
@@ -16,6 +17,7 @@ export function indexableUrls() {
     if (isIndexable(`dubai/${b.slug}`, b.evidenceCount)) urls.push(`/dubai/${b.slug}/`);
     b.models.forEach((m) => { if (modelIndexable(`dubai/${b.slug}/${m.slug}`, b.evidenceCount, m.evidenceCount)) urls.push(`/dubai/${b.slug}/${m.slug}/`); });
   });
+  SHARJAH_BRANDS.forEach((x) => { if (isIndexable(`sharjah/${x.b.slug}`, x.garages.length)) { const p = `/sharjah/${x.b.slug}/`; urls.push(p); LASTMOD.set(p, dataPageDate("src/content/intros.json")); } });
   AREAS.forEach((a) => { if (areaIndexable(`dubai/area/${a.slug}`, a)) urls.push(`/dubai/area/${a.slug}/`); });
   JOB_PAGES.forEach((j) => { if (!JOB_TO_PROBLEM[j.slug] && isIndexable(`dubai/job/${j.slug}`, j.evidenceCount)) urls.push(`/dubai/job/${j.slug}/`); });
   PROBLEMS.forEach((p) => { if (isIndexable(`dubai/problem/${p.slug}`, problemGarages(p).length)) urls.push(`/dubai/problem/${p.slug}/`); });
