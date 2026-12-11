@@ -622,3 +622,6 @@ footer .flinks .linkbtn{color:inherit;font-size:inherit}
 @media (max-width:599px){.prose .sadup{display:none}}
 /* Yuki 10 Dec: from 641px the consent card sits bottom-right so it does not cover the content column. */
 @media (min-width:641px){.consent{inset:auto 24px 24px auto;margin:0;max-width:420px}}
+/* Cayenne guide short-answer box (Yuki 11 Dec): table from 600px, stacked cards below. */
+.sabox .sam{display:none}
+@media (max-width:599px){.sabox .sad{display:none}.sabox .sam{display:block}.sabox .samc{border:1px solid var(--line,#e5e5e5);border-radius:10px;padding:6px 10px;margin:0 0 6px;line-height:1.35}.sabox .samc b{display:block;font-size:14px}.sabox .samc span{display:inline-block;font-size:14px;margin-right:10px}}

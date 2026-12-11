@@ -50,7 +50,9 @@ if (paidOn) {
   const kfOn = !!FACTS[g.url.endsWith("/") ? g.url : `${g.url}/`];
   const h0 = kfOn ? h.replace(/<p><strong>Short answer:?<\/strong>/, (x) => x.replace("<p>", '<p class="sadup">')) : h;
   const at = h0.search(/<p( class="sadup")?><strong>Short answer:?<\/strong>/);
-  const end = at >= 0 ? h0.indexOf("</p>", at) + 4 : 0;
+  let end = at >= 0 ? h0.indexOf("</p>", at) + 4 : 0;
+  // A short answer that leads into a table (Cayenne, 11 Dec) keeps the table and its notes together: the paid block goes after them.
+  if (at >= 0 && /^\s*<div class="tbl/.test(h0.slice(end))) { const h2 = h0.indexOf("<h2", end); if (h2 > end) end = h2; }
   [html1, html2] = [h0.slice(0, end), h0.slice(end)];
 }
 const pageUrl = new URL(g.url, Astro.site).toString();
