@@ -10,8 +10,10 @@ import { DATA_UPDATED, fmtDate, basisCounts } from "../lib/data.js";
 const {
   title, description, h1, lead, introText = null, garages, make = null, model = null,
   noindex, crumbs = [], related = [], pathKey, ogImage, makeFilter = [], dvi = [], dviNote = null, modelChips = [], problems = [], owners = null, faq = [], answer = null,
-  priceTable = null, notes = null, evidNotes = null, outside = [], others = [], othersLabel = "Also in Dubai, no reviews for your car yet", dealers = [], dealerPrices = [], dealerNote = null,
+  priceTable = null, notes = null, evidNotes = null, outside = [], others = [], othersLabel = "Also in Dubai, no reviews for your car yet", dealers = [], dealerPrices = [], dealerNote = null, updated = null,
 } = Astro.props;
+// A page can pass its own data date (Sharjah: the newest check of its garages); else the site-wide one.
+const UPD = updated && updated > DATA_UPDATED ? updated : DATA_UPDATED;
 const pageUrl = new URL(Astro.url.pathname, Astro.site).toString();
 const shareText = `${h1}, on ${SITE.name}: ${pageUrl}?ref=wa-share`;
 const thin = garages.length < 3;
@@ -39,7 +41,7 @@ const autoKF = !!make && !noindex && !thin && !KF[kfPath];
 const kfMoves = (autoKF || (!!KF[kfPath] && !noindex)) && !!ans1 && R > 0; // Daniel 3 Dec: every list page, hand-written ones included
 const strip = (h) => String(h).replace(/<[^>]+>/g, "").replace(/\s+/g, " ").trim();
 const webPage = { "@context": "https://schema.org", "@type": "CollectionPage", url: pageUrl, name: h1, ...(answer ? { description: answer } : {}),
-  ...(DATA_UPDATED ? { dateModified: DATA_UPDATED } : {}), publisher: { "@type": "Organization", name: SITE.name, url: abs("/") } };
+  ...(UPD ? { dateModified: UPD } : {}), publisher: { "@type": "Organization", name: SITE.name, url: abs("/") } };
 const faqLd = faq.length ? { "@context": "https://schema.org", "@type": "FAQPage",
   mainEntity: faq.map((f) => ({ "@type": "Question", name: strip(f.q), acceptedAnswer: { "@type": "Answer", text: strip(f.a) } })) } : null;
 ---
@@ -47,9 +49,9 @@ const faqLd = faq.length ? { "@context": "https://schema.org", "@type": "FAQPage
   <div class="wrap">
     <div class="rhead"><div>
       <h1>{h1}</h1>
-      {!kfMoves && (R > 0 || DATA_UPDATED) && <p class="basis">{R > 0 && <>We read <b>{R.toLocaleString("en-US")}</b> reviews{T > 0 && <> and <b>{T}</b> Reddit and forum discussions</>} to find these. </>}{DATA_UPDATED && <>Updated <time datetime={DATA_UPDATED}>{fmtDate(DATA_UPDATED)}</time>.</>}</p>}
+      {!kfMoves && (R > 0 || UPD) && <p class="basis">{R > 0 && <>We read <b>{R.toLocaleString("en-US")}</b> reviews{T > 0 && <> and <b>{T}</b> Reddit and forum discussions</>} to find these. </>}{UPD && <>Updated <time datetime={UPD}>{fmtDate(UPD)}</time>.</>}</p>}
       {!kfMoves && <p class="answer">{ans1}</p>}
-      <KeyFacts updated={DATA_UPDATED} answer={ans1} reviews={R} threads={T} auto={autoKF} absorb={kfMoves} quote={make ? { make, model } : null} />
+      <KeyFacts updated={UPD} answer={ans1} reviews={R} threads={T} auto={autoKF} absorb={kfMoves} quote={make ? { make, model } : null} />
       <div class="ctrls">
         <button class="pill ctl" type="button" data-setcar><span data-carset>Set your car</span></button>
         {garages.some((g) => g.lat && g.lng) && <button class="pill ctl" type="button" id="nearBtn">Near me</button>}
