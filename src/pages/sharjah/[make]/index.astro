@@ -11,6 +11,8 @@ const { x } = Astro.props;
 const { b } = x;
 const it = intro(`sharjah/${b.slug}`);
 const garages = x.garages.map((y) => y.g);
+// "Updated" = the newest date any of these garages was checked (Daniel 11 Dec: not the site-wide 25 Nov date).
+const updated = garages.map((g) => g.google?.asOf || "").filter((d) => /^\d{4}-\d{2}-\d{2}$/.test(d)).sort().pop() || null;
 const notes = Object.fromEntries(x.garages.map((y) => [y.g.slug, sharjahNote(y.s)]));
 ---
 <ListPage
@@ -21,6 +23,7 @@ const notes = Object.fromEntries(x.garages.map((y) => [y.g.slug, sharjahNote(y.s
   introText={it?.text}
   garages={garages}
   evidNotes={notes}
+  updated={updated}
   make={b.make}
   noindex={!it}
   crumbs={[{ name: "Sharjah" }, { name: b.make }]}
