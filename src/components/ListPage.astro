@@ -10,7 +10,7 @@ import { DATA_UPDATED, fmtDate, basisCounts } from "../lib/data.js";
 const {
   title, description, h1, lead, introText = null, garages, make = null, model = null,
   noindex, crumbs = [], related = [], pathKey, ogImage, makeFilter = [], dvi = [], dviNote = null, modelChips = [], problems = [], owners = null, faq = [], answer = null,
-  priceTable = null, notes = null, outside = [], others = [], othersLabel = "Also in Dubai, no reviews for your car yet", dealers = [], dealerPrices = [], dealerNote = null,
+  priceTable = null, notes = null, evidNotes = null, outside = [], others = [], othersLabel = "Also in Dubai, no reviews for your car yet", dealers = [], dealerPrices = [], dealerNote = null,
 } = Astro.props;
 const pageUrl = new URL(Astro.url.pathname, Astro.site).toString();
 const shareText = `${h1}, on ${SITE.name}: ${pageUrl}?ref=wa-share`;
@@ -25,7 +25,7 @@ const itemList = {
   itemListElement: garages.slice(0, 30).map((g, i) => ({
     "@type": "ListItem", position: i + 1,
     item: { "@type": "AutoRepair", "@id": abs(`/garage/${g.slug}/`), name: g.name, url: abs(`/garage/${g.slug}/`),
-      address: { "@type": "PostalAddress", ...(g.area ? { addressLocality: g.area } : {}), addressRegion: "Dubai", addressCountry: "AE" } },
+      address: { "@type": "PostalAddress", ...(g.area ? { addressLocality: g.area } : {}), addressRegion: g.sharjah ? "Sharjah" : "Dubai", addressCountry: "AE" } },
   })),
 };
 // Wed 18 spec 2: basis line from our own counts; the answer's first sentence stays on top, the rest moves below the list.
@@ -70,7 +70,7 @@ const faqLd = faq.length ? { "@context": "https://schema.org", "@type": "FAQPage
     {makeFilter.length > 0 && <p class="muted" id="makeFilterOut" aria-live="polite"></p>}
     <div class="results" id="results" data-make={make || ""} data-model={model || ""}>
       {garages.map((g, i) => <>
-        <GarageCard g={g} make={make} model={model} note={notes?.[g.slug]} />
+        <GarageCard g={g} make={make} model={model} note={notes?.[g.slug]} evid={evidNotes?.[g.slug]} />
         {/* Daniel 3 Dec: the price table sits after the 3rd card (or after the last if fewer); site.js keeps it there after a re-sort. */}
         {priceTable && i === Math.min(2, garages.length - 1) && (
           <section class="card panel ptbl" id="prices">

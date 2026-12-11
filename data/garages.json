@@ -349,7 +349,58 @@
           "latest_year": 2026
         }
       ],
-      "self_claims": [],
+      "self_claims": [
+        {
+          "make": "Toyota",
+          "models": [],
+          "url": "https://cargarage.ae/more-services/",
+          "note": "Garage's own website claims this make; not owner evidence"
+        },
+        {
+          "make": "Lexus",
+          "models": [],
+          "url": "https://cargarage.ae/more-services/",
+          "note": "Garage's own website claims this make; not owner evidence"
+        },
+        {
+          "make": "Nissan",
+          "models": [],
+          "url": "https://cargarage.ae/more-services/",
+          "note": "Garage's own website claims this make; not owner evidence"
+        },
+        {
+          "make": "Mercedes-Benz",
+          "models": [],
+          "url": "https://cargarage.ae/more-services/",
+          "note": "Garage's own website claims this make; not owner evidence"
+        },
+        {
+          "make": "BMW",
+          "models": [],
+          "url": "https://cargarage.ae/more-services/",
+          "note": "Garage's own website claims this make; not owner evidence"
+        },
+        {
+          "make": "Audi",
+          "models": [],
+          "url": "https://cargarage.ae/more-services/",
+          "note": "Garage's own website claims this make; not owner evidence"
+        },
+        {
+          "make": "Porsche",
+          "models": [],
+          "url": "https://cargarage.ae/more-services/",
+          "note": "Garage's own website claims this make; not owner evidence"
+        },
+        {
+          "make": "Land Rover",
+          "models": [
+            "Range Rover"
+          ],
+          "url": "https://cargarage.ae/more-services/",
+          "note": "Garage's own website claims this make; not owner evidence"
+        }
+      ],
       "is_specialist": true,
       "external_ratings": [
         {
@@ -391,7 +442,300 @@
         "https://cargarage.ae/"
       ],
       "possible_matches": [],
-      "price_examples": [],
+      "price_examples": [
+        {
+          "job": "major_service",
+          "make": "Toyota",
+          "model": null,
+          "aed_low": 439.95,
+          "aed_high": 733.95,
+          "vat": "published excl. VAT; 5% added",
+          "includes_parts": true,
+          "includes": "10,000 km service: engine oil + filter and multi-point top-ups/checks (15-item list)",
+          "source": "garage's own website",
+          "url": "https://cargarage.ae/more-services/",
+          "as_of": "2026-12-09",
+          "note": "'Premier Major Service' offer for Japanese/Korean/Chinese/American cars: 4-cyl 419, 6-cyl 599, 8-cyl 699 + VAT; turbo & hybrid sports cars not included",
+          "aed_original": [
+            419,
+            699
+          ]
+        },
+        {
+          "job": "ac_regas",
+          "make": "Toyota",
+          "model": null,
+          "aed_low": 99,
+          "aed_high": 149,
+          "vat": "VAT not stated",
+          "includes_parts": null,
+          "includes": "AC gas top-up 99; full AC service with machine 149",
+          "source": "garage's own website",
+          "url": "https://cargarage.ae/more-services/",
+          "as_of": "2026-12-09",
+          "note": "Japanese & Korean cars AC offer"
+        },
+        {
+          "job": "major_service",
+          "make": "Nissan",
+          "model": null,
+          "aed_low": 439.95,
+          "aed_high": 733.95,
+          "vat": "published excl. VAT; 5% added",
+          "includes_parts": true,
+          "includes": "10,000 km service: engine oil + filter and multi-point top-ups/checks (15-item list)",
+          "source": "garage's own website",
+          "url": "https://cargarage.ae/more-services/",
+          "as_of": "2026-12-09",
+          "note": "'Premier Major Service' offer for Japanese/Korean/Chinese/American cars: 4-cyl 419, 6-cyl 599, 8-cyl 699 + VAT; turbo & hybrid sports cars not included",
+          "aed_original": [
+            419,
+            699
+          ]
+        },
+        {
+          "job": "ac_regas",
+          "make": "Nissan",
+          "model": null,
+          "aed_low": 99,
+          "aed_high": 149,
+          "vat": "VAT not stated",
+          "includes_parts": null,
+          "includes": "AC gas top-up 99; full AC service with machine 149",
+          "source": "garage's own website",
+          "url": "https://cargarage.ae/more-services/",
+          "as_of": "2026-12-09",
+          "note": "Japanese & Korean cars AC offer"
+        },
+        {
+          "job": "brake_pads_front",
+          "make": "Toyota",
+          "model": null,
+          "aed_low": 124.95,
+          "aed_high": null,
+          "vat": "published excl. VAT; 5% added",
+          "includes_parts": null,
+          "includes": "front brake fixing, disc skimming, caliper pin greasing, brake fluid top-up",
+          "source": "garage's own website",
+          "url": "https://cargarage.ae/more-services/",
+          "as_of": "2026-12-09",
+          "note": "Japanese & Korean cars brake pad offer (front 119 + VAT; rear same); page says 'genuine quality parts' but not whether pads are included",
+          "aed_original": 119
+        },
+        {
+          "job": "brake_pads_front",
+          "make": "Lexus",
+          "model": null,
+          "aed_low": 124.95,
+          "aed_high": null,
+          "vat": "published excl. VAT; 5% added",
+          "includes_parts": null,
+          "includes": "front brake fixing, disc skimming, caliper pin greasing, brake fluid top-up",
+          "source": "garage's own website",
+          "url": "https://cargarage.ae/more-services/",
+          "as_of": "2026-12-09",
+          "note": "Japanese & Korean cars brake pad offer (front 119 + VAT; rear same); page says 'genuine quality parts' but not whether pads are included",
+          "aed_original": 119
+        },
+        {
+          "job": "brake_pads_front",
+          "make": "Nissan",
+          "model": null,
+          "aed_low": 124.95,
+          "aed_high": null,
+          "vat": "published excl. VAT; 5% added",
+          "includes_parts": null,
+          "includes": "front brake fixing, disc skimming, caliper pin greasing, brake fluid top-up",
+          "source": "garage's own website",
+          "url": "https://cargarage.ae/more-services/",
+          "as_of": "2026-12-09",
+          "note": "Japanese & Korean cars brake pad offer (front 119 + VAT; rear same); page says 'genuine quality parts' but not whether pads are included",
+          "aed_original": 119
+        },
+        {
+          "job": "oil_service",
+          "make": "Mercedes-Benz",
+          "model": null,
+          "aed_low": 366.45,
+          "aed_high": 576.45,
+          "vat": "published excl. VAT; 5% added",
+          "includes_parts": true,
+          "includes": "engine oil 5W30, oil filter, air filter clean, coolant top-up, diagnostic report",
+          "source": "garage's own website",
+          "url": "https://cargarage.ae/more-services/",
+          "as_of": "2026-12-09",
+          "note": "German cars minor oil change offer: 4-cyl 349, 6-cyl 449, 8-cyl 549 + VAT",
+          "aed_original": [
+            349,
+            549
+          ]
+        },
+        {
+          "job": "brake_pads_front",
+          "make": "Mercedes-Benz",
+          "model": null,
+          "aed_low": 156.45,
+          "aed_high": null,
+          "vat": "published excl. VAT; 5% added",
+          "includes_parts": null,
+          "includes": "brake pads fixing, disc skimming, caliper pin greasing, fluid top-up, diagnostic report",
+          "source": "garage's own website",
+          "url": "https://cargarage.ae/more-services/",
+          "as_of": "2026-12-09",
+          "note": "German cars front brake service offer 149 + VAT (rear same); pad parts not stated",
+          "aed_original": 149
+        },
+        {
+          "job": "oil_service",
+          "make": "BMW",
+          "model": null,
+          "aed_low": 366.45,
+          "aed_high": 576.45,
+          "vat": "published excl. VAT; 5% added",
+          "includes_parts": true,
+          "includes": "engine oil 5W30, oil filter, air filter clean, coolant top-up, diagnostic report",
+          "source": "garage's own website",
+          "url": "https://cargarage.ae/more-services/",
+          "as_of": "2026-12-09",
+          "note": "German cars minor oil change offer: 4-cyl 349, 6-cyl 449, 8-cyl 549 + VAT",
+          "aed_original": [
+            349,
+            549
+          ]
+        },
+        {
+          "job": "brake_pads_front",
+          "make": "BMW",
+          "model": null,
+          "aed_low": 156.45,
+          "aed_high": null,
+          "vat": "published excl. VAT; 5% added",
+          "includes_parts": null,
+          "includes": "brake pads fixing, disc skimming, caliper pin greasing, fluid top-up, diagnostic report",
+          "source": "garage's own website",
+          "url": "https://cargarage.ae/more-services/",
+          "as_of": "2026-12-09",
+          "note": "German cars front brake service offer 149 + VAT (rear same); pad parts not stated",
+          "aed_original": 149
+        },
+        {
+          "job": "oil_service",
+          "make": "Audi",
+          "model": null,
+          "aed_low": 366.45,
+          "aed_high": 576.45,
+          "vat": "published excl. VAT; 5% added",
+          "includes_parts": true,
+          "includes": "engine oil 5W30, oil filter, air filter clean, coolant top-up, diagnostic report",
+          "source": "garage's own website",
+          "url": "https://cargarage.ae/more-services/",
+          "as_of": "2026-12-09",
+          "note": "German cars minor oil change offer: 4-cyl 349, 6-cyl 449, 8-cyl 549 + VAT",
+          "aed_original": [
+            349,
+            549
+          ]
+        },
+        {
+          "job": "brake_pads_front",
+          "make": "Audi",
+          "model": null,
+          "aed_low": 156.45,
+          "aed_high": null,
+          "vat": "published excl. VAT; 5% added",
+          "includes_parts": null,
+          "includes": "brake pads fixing, disc skimming, caliper pin greasing, fluid top-up, diagnostic report",
+          "source": "garage's own website",
+          "url": "https://cargarage.ae/more-services/",
+          "as_of": "2026-12-09",
+          "note": "German cars front brake service offer 149 + VAT (rear same); pad parts not stated",
+          "aed_original": 149
+        },
+        {
+          "job": "oil_service",
+          "make": "Porsche",
+          "model": null,
+          "aed_low": 366.45,
+          "aed_high": 576.45,
+          "vat": "published excl. VAT; 5% added",
+          "includes_parts": true,
+          "includes": "engine oil 5W30, oil filter, air filter clean, coolant top-up, diagnostic report",
+          "source": "garage's own website",
+          "url": "https://cargarage.ae/more-services/",
+          "as_of": "2026-12-09",
+          "note": "German cars minor oil change offer: 4-cyl 349, 6-cyl 449, 8-cyl 549 + VAT",
+          "aed_original": [
+            349,
+            549
+          ]
+        },
+        {
+          "job": "brake_pads_front",
+          "make": "Porsche",
+          "model": null,
+          "aed_low": 156.45,
+          "aed_high": null,
+          "vat": "published excl. VAT; 5% added",
+          "includes_parts": null,
+          "includes": "brake pads fixing, disc skimming, caliper pin greasing, fluid top-up, diagnostic report",
+          "source": "garage's own website",
+          "url": "https://cargarage.ae/more-services/",
+          "as_of": "2026-12-09",
+          "note": "German cars front brake service offer 149 + VAT (rear same); pad parts not stated",
+          "aed_original": 149
+        },
+        {
+          "job": "oil_service",
+          "make": "Land Rover",
+          "model": null,
+          "aed_low": 366.45,
+          "aed_high": 576.45,
+          "vat": "published excl. VAT; 5% added",
+          "includes_parts": true,
+          "includes": "engine oil 5W30, oil filter, air filter clean, coolant top-up, diagnostic report",
+          "source": "garage's own website",
+          "url": "https://cargarage.ae/more-services/",
+          "as_of": "2026-12-09",
+          "note": "German cars minor oil change offer: 4-cyl 349, 6-cyl 449, 8-cyl 549 + VAT; page names Range Rover",
+          "aed_original": [
+            349,
+            549
+          ]
+        },
+        {
+          "job": "brake_pads_front",
+          "make": "Land Rover",
+          "model": null,
+          "aed_low": 156.45,
+          "aed_high": null,
+          "vat": "published excl. VAT; 5% added",
+          "includes_parts": null,
+          "includes": "brake pads fixing, disc skimming, caliper pin greasing, fluid top-up, diagnostic report",
+          "source": "garage's own website",
+          "url": "https://cargarage.ae/more-services/",
+          "as_of": "2026-12-09",
+          "note": "German cars front brake service offer 149 + VAT (rear same); pad parts not stated",
+          "aed_original": 149
+        },
+        {
+          "job": "oil_service",
+          "make": null,
+          "model": null,
+          "aed_low": 168.0,
+          "aed_high": 313.95,
+          "vat": "published excl. VAT; 5% added",
+          "includes_parts": true,
+          "includes": "engine oil 5W30 + genuine oil filter",
+          "source": "garage's own website",
+          "url": "https://cargarage.ae/more-services/",
+          "as_of": "2026-12-09",
+          "note": "10,000 km engine oil change promo: 4-cyl 160, 6-cyl 249, 8-cyl 299 + VAT; makes not stated",
+          "aed_original": [
+            160,
+            299
+          ]
+        }
+      ],
       "evidence_summary": "4 of 60 Google reviews we read mention Nissan work (mostly Pathfinder).",
       "price_signal": {
         "reviews_read": 60,
@@ -2009,7 +2353,16 @@
           "latest_year": 2025
         }
       ],
-      "self_claims": [],
+      "self_claims": [
+        {
+          "make": "Land Rover",
+          "models": [
+            "Range Rover"
+          ],
+          "url": "https://www.dmeauto.ae/range-rover-repair-service/",
+          "note": "Garage's own website claims this make; not owner evidence"
+        }
+      ],
       "is_specialist": true,
       "external_ratings": [
         {
@@ -2135,6 +2488,20 @@
           "url": "https://dmeauto.ae/maserati-repair-service-center-in-dubai",
           "as_of": "2026-12-03",
           "note": "range by model on garage's own page"
+        },
+        {
+          "job": "minor_service",
+          "make": "Land Rover",
+          "model": "Range Rover",
+          "aed_low": 750,
+          "aed_high": 1200,
+          "vat": "VAT not stated",
+          "includes_parts": true,
+          "includes": "JLR-spec synthetic oil, OEM filters, fluid top-ups, multi-point check",
+          "source": "garage's own website",
+          "url": "https://www.dmeauto.ae/range-rover-repair-service/",
+          "as_of": "2026-12-08",
+          "note": "own FAQ: minor service packages start from 750 to 1,200 depending on model and engine"
         }
       ],
       "evidence_summary": "6 of 60 Google reviews we read mention Mercedes-Benz work. 4 of 60 Google reviews we read mention Audi work.",
@@ -6086,7 +6453,24 @@
           "latest_year": 2026
         }
       ],
-      "self_claims": [],
+      "self_claims": [
+        {
+          "make": "Toyota",
+          "models": [
+            "Land Cruiser"
+          ],
+          "url": "https://titanperformanceuae.com/4x4-garage-dubai/",
+          "note": "Garage's own website claims this make; not owner evidence"
+        },
+        {
+          "make": "Nissan",
+          "models": [
+            "Patrol"
+          ],
+          "url": "https://titanperformanceuae.com/4x4-garage-dubai/",
+          "note": "Garage's own website claims this make; not owner evidence"
+        }
+      ],
       "is_specialist": true,
       "external_ratings": [
         {
@@ -11283,7 +11667,16 @@
           "mentions": 0,
           "basis": "community",
           "car_family": "german",
-          "latest_year": 2026
+          "latest_year": 2026,
+          "evidence_items": [
+            {
+              "url": "https://www.reddit.com/r/DubaiPetrolHeads/comments/1ssgkie/",
+              "date": "2026-04-22",
+              "quote": "If you're willing to drive to Shj industrial area then I highly recommend Tunetown Auto they are great and budget friendly.",
+              "read": "full",
+              "read_via": "TinyFish fetch_content on www.reddit.com, 10 Dec 2026"
+            }
+          ]
         }
       ],
       "is_specialist": true,
@@ -13724,6 +14117,21 @@
           "includes_parts": true,
           "as_of": "2026-11-06",
           "aed_original": 1350
+        },
+        {
+          "job": "major_service",
+          "make": "Alfa Romeo",
+          "model": "Giulia/Stelvio 2.0",
+          "aed_low": 1890,
+          "aed_high": 1890,
+          "vat": "published excl. VAT; 5% added",
+          "includes_parts": true,
+          "includes": "20,000 km service: oil & filter, cabin filter, air filter, brake fluid",
+          "source": "garage's own website",
+          "url": "https://autotechdxb.com/pricing.html",
+          "as_of": "2026-12-08",
+          "note": "own service schedule price for 20,000 km interval (2.0 petrol); final quote may vary after inspection",
+          "aed_original": 1800
         }
       ],
       "evidence_summary": "21 of 52 Google reviews we read mention Alfa Romeo work (mostly Giulia, Stelvio). Founder's pick for Alfa Romeo, also recommended by Alfa owners on Reddit.",
@@ -24834,6 +25242,30 @@
           ],
           "url": "https://golden-horse.ae/services/toyota/toyota-land-cruiser-repair/",
           "note": "Garage's own website claims this make; not owner evidence"
+        },
+        {
+          "make": "Volkswagen",
+          "models": [],
+          "url": "https://golden-horse.ae/services/volkswagen/volkswagen-oil-change/",
+          "note": "Garage's own website claims this make; not owner evidence"
+        },
+        {
+          "make": "Mercedes-Benz",
+          "models": [],
+          "url": "https://golden-horse.ae/",
+          "note": "Garage's own website claims this make; not owner evidence"
+        },
+        {
+          "make": "Porsche",
+          "models": [],
+          "url": "https://golden-horse.ae/",
+          "note": "Garage's own website claims this make; not owner evidence"
+        },
+        {
+          "make": "Audi",
+          "models": [],
+          "url": "https://golden-horse.ae/",
+          "note": "Garage's own website claims this make; not owner evidence"
         }
       ],
       "is_specialist": false,
@@ -25229,6 +25661,120 @@
           "url": "https://golden-horse.ae/brands/alfa-romeo/",
           "as_of": "2026-11-24",
           "note": "starting price ('from') (own-page search snippet)"
+        },
+        {
+          "job": "oil_service",
+          "make": "Volkswagen",
+          "model": null,
+          "aed_low": 315.0,
+          "aed_high": null,
+          "aed_original": 300,
+          "vat": "published excl. VAT; 5% added",
+          "includes_parts": true,
+          "includes": "oil and filter change",
+          "source": "garage's own website",
+          "url": "https://golden-horse.ae/services/volkswagen/volkswagen-oil-change/",
+          "as_of": "2026-12-08",
+          "note": "starting price ('from'); page says all prices exclude 5% VAT"
+        },
+        {
+          "job": "brake_pads_front",
+          "make": "Volkswagen",
+          "model": null,
+          "aed_low": 199.5,
+          "aed_high": null,
+          "aed_original": 190,
+          "vat": "published excl. VAT; 5% added",
+          "includes_parts": null,
+          "includes": "pads per axle, wear sensor and service reset, discs checked",
+          "source": "garage's own website",
+          "url": "https://golden-horse.ae/services/volkswagen/volkswagen-brake-pad-replacement/",
+          "as_of": "2026-12-08",
+          "note": "starting price ('from'), per axle"
+        },
+        {
+          "job": "oil_service",
+          "make": "Mercedes-Benz",
+          "model": null,
+          "aed_low": 300,
+          "aed_high": null,
+          "vat": "VAT not stated",
+          "includes_parts": true,
+          "includes": "engine oil and filters",
+          "source": "garage's own website",
+          "url": "https://golden-horse.ae/services/mercedes/mercedes-oil-change/",
+          "as_of": "2026-12-08",
+          "note": "starting price ('from')"
+        },
+        {
+          "job": "brake_pads_front",
+          "make": "Mercedes-Benz",
+          "model": null,
+          "aed_low": 190,
+          "aed_high": null,
+          "vat": "VAT not stated",
+          "includes_parts": false,
+          "includes": "brake pads per axle, wear sensor + service reset",
+          "source": "garage's own website",
+          "url": "https://golden-horse.ae/services/mercedes/mercedes-brake-pad-replacement/",
+          "as_of": "2026-12-08",
+          "note": "starting price ('from') per axle; same page also says front pads AED 880 / rear 865 depending on model and pad type (parts-inclusive figure, not stored)"
+        },
+        {
+          "job": "oil_service",
+          "make": "Porsche",
+          "model": null,
+          "aed_low": 300,
+          "aed_high": null,
+          "vat": "VAT not stated",
+          "includes_parts": true,
+          "includes": "engine oil and filters",
+          "source": "garage's own website",
+          "url": "https://golden-horse.ae/services/porsche/porsche-oil-change/",
+          "as_of": "2026-12-08",
+          "note": "starting price ('from')"
+        },
+        {
+          "job": "brake_pads_front",
+          "make": "Porsche",
+          "model": null,
+          "aed_low": 190,
+          "aed_high": null,
+          "vat": "VAT not stated",
+          "includes_parts": false,
+          "includes": "brake pads per axle, wear sensor + service reset",
+          "source": "garage's own website",
+          "url": "https://golden-horse.ae/services/porsche/porsche-brake-pad-replacement/",
+          "as_of": "2026-12-08",
+          "note": "starting price ('from') per axle"
+        },
+        {
+          "job": "oil_service",
+          "make": "Audi",
+          "model": null,
+          "aed_low": 300,
+          "aed_high": null,
+          "vat": "VAT not stated",
+          "includes_parts": true,
+          "includes": "engine oil and filters",
+          "source": "garage's own website",
+          "url": "https://golden-horse.ae/services/audi/audi-oil-change/",
+          "as_of": "2026-12-08",
+          "note": "starting price ('from')"
+        },
+        {
+          "job": "brake_pads_front",
+          "make": "Audi",
+          "model": null,
+          "aed_low": 190,
+          "aed_high": null,
+          "vat": "VAT not stated",
+          "includes_parts": false,
+          "includes": "brake pads per axle, wear sensor + service reset",
+          "source": "garage's own website",
+          "url": "https://golden-horse.ae/services/audi/audi-brake-pad-replacement/",
+          "as_of": "2026-12-08",
+          "note": "starting price ('from') per axle"
         }
       ],
       "evidence_summary": "3 of 60 Google reviews we read mention MINI work (mostly Cooper). Also Cadillac (3). Its own website says it works on Alfa Romeo (not owner evidence).",
@@ -45051,6 +45597,34 @@
           "url": "https://stationoneautos.com/brands/volkswagen-repair-workshop-dubai",
           "as_of": "2026-12-01",
           "note": "starting price ('from'); own VW page FAQ: 'typically starts from AED 250 to AED 350 depending on engine size and oil'"
+        },
+        {
+          "job": "minor_service",
+          "make": "Alfa Romeo",
+          "model": null,
+          "aed_low": 450,
+          "aed_high": 800,
+          "vat": "VAT not stated",
+          "includes_parts": true,
+          "includes": "oil change, oil filter, fluid top-ups, inspection",
+          "source": "garage's own website",
+          "url": "https://stationoneautos.com/brands/alfa-romeo-repair-specialist-dubai",
+          "as_of": "2026-12-08",
+          "note": "own FAQ 'typically ranges' by engine size and oil grade; written quote after inspection"
+        },
+        {
+          "job": "major_service",
+          "make": "Alfa Romeo",
+          "model": null,
+          "aed_low": 1200,
+          "aed_high": 2800,
+          "vat": "VAT not stated",
+          "includes_parts": true,
+          "includes": "spark plugs, brake fluid flush, full diagnostics",
+          "source": "garage's own website",
+          "url": "https://stationoneautos.com/brands/alfa-romeo-repair-specialist-dubai",
+          "as_of": "2026-12-08",
+          "note": "own FAQ 'typically ranges'; written quote after inspection"
         }
       ],
       "evidence_summary": "3 of 55 Google reviews we read mention BMW work. Its own website says it works on Alfa Romeo (not owner evidence).",
@@ -54287,7 +54861,8 @@
           "source": "garage's own website",
           "url": "https://bmwgarage.ae/bmw-maintenance-cost-uae/",
           "as_of": "2026-11-10",
-          "note": "garage's guide price; larger engines AED 630-787.50"
+          "note": "garage's guide price; larger engines AED 630-787.50",
+          "garage_label": "AMF Auto Services (BMWGarage.ae)"
         },
         {
           "job": "minor_service",
@@ -54301,7 +54876,8 @@
           "source": "garage's own website",
           "url": "https://bmwgarage.ae/bmw-maintenance-cost-uae/",
           "as_of": "2026-11-10",
-          "note": "starting price ('from')"
+          "note": "starting price ('from')",
+          "garage_label": "AMF Auto Services (BMWGarage.ae)"
         },
         {
           "job": "brake_pads_front",
@@ -54315,7 +54891,8 @@
           "source": "garage's own website",
           "url": "https://bmwgarage.ae/brake/pads/",
           "as_of": "2026-11-10",
-          "note": "estimate range"
+          "note": "estimate range",
+          "garage_label": "AMF Auto Services (BMWGarage.ae)"
         },
         {
           "job": "ac_regas",
@@ -54329,7 +54906,8 @@
           "source": "garage's own website",
           "url": "https://bmwgarage.ae/ac/",
           "as_of": "2026-11-10",
-          "note": "estimate range"
+          "note": "estimate range",
+          "garage_label": "AMF Auto Services (BMWGarage.ae)"
         },
         {
           "job": "oil_service",
@@ -54343,7 +54921,8 @@
           "source": "garage's own website",
           "url": "https://bmwgarage.ae/bmw-maintenance-cost-uae/",
           "as_of": "2026-11-10",
-          "note": "garage's guide range"
+          "note": "garage's guide range",
+          "garage_label": "AMF Auto Services (BMWGarage.ae)"
         },
         {
           "job": "minor_service",
@@ -54441,7 +55020,8 @@
           "source": "garage's own website",
           "url": "https://bmwgarage.ae/x5/tune-up",
           "as_of": "2026-12-03",
-          "note": "estimate range on garage's own page"
+          "note": "estimate range on garage's own page",
+          "garage_label": "AMF Auto Services (BMWGarage.ae)"
         }
       ],
       "evidence_summary": "Its own websites say it works on BMW, Land Rover, Porsche, Volkswagen (not owner evidence).",
@@ -60536,6 +61116,12 @@
           ],
           "url": "https://ityrecare.com/pro-tips-for-nissan-patrol-maintenance",
           "note": "Garage's own website claims this make; not owner evidence"
+        },
+        {
+          "make": "Lexus",
+          "models": [],
+          "url": "https://ityrecare.com/lexus-service-dubai",
+          "note": "Garage's own website claims this make; not owner evidence"
         }
       ],
       "possible_matches": [],
@@ -60835,6 +61421,34 @@
           "url": "https://ityrecare.com/pro-tips-for-nissan-patrol-maintenance",
           "as_of": "2026-11-21",
           "note": "starting price ('from'); 'from AED 349 for the major one' (from own-page snippet)"
+        },
+        {
+          "job": "minor_service",
+          "make": "Lexus",
+          "model": null,
+          "aed_low": 249,
+          "aed_high": null,
+          "vat": "VAT not stated",
+          "includes_parts": null,
+          "includes": null,
+          "source": "garage's own website",
+          "url": "https://ityrecare.com/lexus-service-dubai",
+          "as_of": "2026-12-10",
+          "note": "starting price ('from'); own Lexus page FAQ"
+        },
+        {
+          "job": "major_service",
+          "make": "Lexus",
+          "model": null,
+          "aed_low": 349,
+          "aed_high": null,
+          "vat": "VAT not stated",
+          "includes_parts": null,
+          "includes": null,
+          "source": "garage's own website",
+          "url": "https://ityrecare.com/lexus-service-dubai",
+          "as_of": "2026-12-10",
+          "note": "starting price ('from'); own Lexus page FAQ"
         }
       ],
       "evidence_summary": "Its own website says it works on BMW (not owner evidence).",
@@ -62008,6 +62622,34 @@
           "url": "https://britfix.ae/brands/maserati",
           "as_of": "2026-12-03",
           "note": "'from' price on garage's own page"
+        },
+        {
+          "job": "brake_pads_front",
+          "make": "Toyota",
+          "model": "Land Cruiser (300-series)",
+          "aed_low": 350,
+          "aed_high": 1700,
+          "vat": "VAT not stated",
+          "includes_parts": true,
+          "includes": "brake pads (axle not stated)",
+          "source": "garage's own website",
+          "url": "https://britfix.ae/brands/toyota/brake-pads",
+          "as_of": "2026-12-08",
+          "note": "starting price ('from') 350 up to 1,700 per own model table"
+        },
+        {
+          "job": "oil_service",
+          "make": "Volkswagen",
+          "model": "Golf GTI / R",
+          "aed_low": 150,
+          "aed_high": 650,
+          "vat": "VAT not stated",
+          "includes_parts": true,
+          "includes": "oil change",
+          "source": "garage's own website",
+          "url": "https://britfix.ae/brands/volkswagen/oil-change",
+          "as_of": "2026-12-08",
+          "note": "starting price ('from') 150 up to 650 per own model table"
         }
       ],
       "evidence_summary": "Its own website quotes work on BMW, Land Rover, Porsche, Mercedes-Benz (not owner evidence).",
@@ -71045,6 +71687,18 @@
           "models": [],
           "url": "https://germancarsexpert.com/german/porsche-repair-in-dubai/",
           "note": "Garage's own website claims this make; not owner evidence"
+        },
+        {
+          "make": "Alfa Romeo",
+          "models": [],
+          "url": "https://germancarsexpert.com/european/alfa-romeo-repair-in-dubai/",
+          "note": "Garage's own website claims this make; not owner evidence"
+        },
+        {
+          "make": "Volkswagen",
+          "models": [],
+          "url": "https://germancarsexpert.com/german/volkswagen-repair-in-dubai/",
+          "note": "Garage's own website claims this make; not owner evidence"
         }
       ],
       "possible_matches": [],
@@ -71257,6 +71911,90 @@
           "source": "garage's own website",
           "url": "https://germancarsexpert.com/german/porsche-repair-in-dubai/",
           "as_of": "2026-12-03",
+          "note": "own brand page 'Current Offers' (same offer prices on every brand page)"
+        },
+        {
+          "job": "minor_service",
+          "make": "Alfa Romeo",
+          "model": null,
+          "aed_low": 499,
+          "aed_high": 499,
+          "vat": "VAT not stated",
+          "includes_parts": true,
+          "includes": "engine oil + oil filter, health check, diagnostics, top-ups, car wash",
+          "source": "garage's own website",
+          "url": "https://germancarsexpert.com/european/alfa-romeo-repair-in-dubai/",
+          "as_of": "2026-12-08",
+          "note": "own brand page 'Current Offers' (same offer prices on every brand page)"
+        },
+        {
+          "job": "brake_pads_front",
+          "make": "Alfa Romeo",
+          "model": null,
+          "aed_low": 699,
+          "aed_high": null,
+          "vat": "VAT not stated",
+          "includes_parts": true,
+          "includes": "genuine or OEM pads, labour & fitting; front or rear (axle not stated)",
+          "source": "garage's own website",
+          "url": "https://germancarsexpert.com/european/alfa-romeo-repair-in-dubai/",
+          "as_of": "2026-12-08",
+          "note": "starting price ('from'); own brand page 'Current Offers' (same offer prices on every brand page)"
+        },
+        {
+          "job": "ac_regas",
+          "make": "Alfa Romeo",
+          "model": null,
+          "aed_low": 299,
+          "aed_high": 299,
+          "vat": "VAT not stated",
+          "includes_parts": true,
+          "includes": "AC service (gas top-up and system check)",
+          "source": "garage's own website",
+          "url": "https://germancarsexpert.com/european/alfa-romeo-repair-in-dubai/",
+          "as_of": "2026-12-08",
+          "note": "own brand page 'Current Offers' (same offer prices on every brand page)"
+        },
+        {
+          "job": "minor_service",
+          "make": "Volkswagen",
+          "model": null,
+          "aed_low": 499,
+          "aed_high": 499,
+          "vat": "VAT not stated",
+          "includes_parts": true,
+          "includes": "engine oil + oil filter, health check, diagnostics, top-ups, car wash",
+          "source": "garage's own website",
+          "url": "https://germancarsexpert.com/german/volkswagen-repair-in-dubai/",
+          "as_of": "2026-12-08",
+          "note": "own brand page 'Current Offers' (same offer prices on every brand page)"
+        },
+        {
+          "job": "brake_pads_front",
+          "make": "Volkswagen",
+          "model": null,
+          "aed_low": 699,
+          "aed_high": null,
+          "vat": "VAT not stated",
+          "includes_parts": true,
+          "includes": "genuine or OEM pads, labour & fitting; front or rear (axle not stated)",
+          "source": "garage's own website",
+          "url": "https://germancarsexpert.com/german/volkswagen-repair-in-dubai/",
+          "as_of": "2026-12-08",
+          "note": "starting price ('from'); own brand page 'Current Offers' (same offer prices on every brand page)"
+        },
+        {
+          "job": "ac_regas",
+          "make": "Volkswagen",
+          "model": null,
+          "aed_low": 299,
+          "aed_high": 299,
+          "vat": "VAT not stated",
+          "includes_parts": true,
+          "includes": "AC service (gas top-up and system check)",
+          "source": "garage's own website",
+          "url": "https://germancarsexpert.com/german/volkswagen-repair-in-dubai/",
+          "as_of": "2026-12-08",
           "note": "own brand page 'Current Offers' (same offer prices on every brand page)"
         }
       ],
@@ -72679,15 +73417,180 @@
           ],
           "basis": "web listing (census), unverified",
           "as_of": "2026-11-27"
+        },
+        {
+          "make": "Toyota",
+          "models": [
+            "Land Cruiser",
+            "Prado"
+          ],
+          "url": "https://gomaagarage.ae/brands/toyota",
+          "note": "Garage's own website claims this make; not owner evidence"
         }
       ],
       "possible_matches": [],
-      "price_examples": [],
+      "price_examples": [
+        {
+          "job": "major_service",
+          "make": "Mercedes-Benz",
+          "model": null,
+          "aed_low": 2549,
+          "aed_high": null,
+          "vat": "published incl. VAT",
+          "includes_parts": true,
+          "includes": "original oil, oil/air/AC filters, spark plugs, drive belt, rear brake pads + sensor, disc skimming, coolant, AC gas refill, throttle/injector cleaning, diagnosis, reset, wash",
+          "source": "garage's own website",
+          "url": "https://gomaagarage.ae/offers/major-service-package",
+          "as_of": "2026-12-10",
+          "note": "Major service package offer price per make ('Up to 15% OFF'); final price confirmed on WhatsApp by engine/oil capacity"
+        },
+        {
+          "job": "major_service",
+          "make": "BMW",
+          "model": null,
+          "aed_low": 2549,
+          "aed_high": null,
+          "vat": "published incl. VAT",
+          "includes_parts": true,
+          "includes": "original oil, oil/air/AC filters, spark plugs, drive belt, rear brake pads + sensor, disc skimming, coolant, AC gas refill, throttle/injector cleaning, diagnosis, reset, wash",
+          "source": "garage's own website",
+          "url": "https://gomaagarage.ae/offers/major-service-package",
+          "as_of": "2026-12-10",
+          "note": "Major service package offer price per make ('Up to 15% OFF'); final price confirmed on WhatsApp by engine/oil capacity"
+        },
+        {
+          "job": "major_service",
+          "make": "Audi",
+          "model": null,
+          "aed_low": 2549,
+          "aed_high": null,
+          "vat": "published incl. VAT",
+          "includes_parts": true,
+          "includes": "original oil, oil/air/AC filters, spark plugs, drive belt, rear brake pads + sensor, disc skimming, coolant, AC gas refill, throttle/injector cleaning, diagnosis, reset, wash",
+          "source": "garage's own website",
+          "url": "https://gomaagarage.ae/offers/major-service-package",
+          "as_of": "2026-12-10",
+          "note": "Major service package offer price per make ('Up to 15% OFF'); final price confirmed on WhatsApp by engine/oil capacity"
+        },
+        {
+          "job": "major_service",
+          "make": "Volkswagen",
+          "model": null,
+          "aed_low": 2549,
+          "aed_high": null,
+          "vat": "published incl. VAT",
+          "includes_parts": true,
+          "includes": "original oil, oil/air/AC filters, spark plugs, drive belt, rear brake pads + sensor, disc skimming, coolant, AC gas refill, throttle/injector cleaning, diagnosis, reset, wash",
+          "source": "garage's own website",
+          "url": "https://gomaagarage.ae/offers/major-service-package",
+          "as_of": "2026-12-10",
+          "note": "Major service package offer price per make ('Up to 15% OFF'); final price confirmed on WhatsApp by engine/oil capacity"
+        },
+        {
+          "job": "major_service",
+          "make": "Toyota",
+          "model": null,
+          "aed_low": 1599,
+          "aed_high": null,
+          "vat": "published incl. VAT",
+          "includes_parts": true,
+          "includes": "original oil, oil/air/AC filters, spark plugs, drive belt, rear brake pads + sensor, disc skimming, coolant, AC gas refill, throttle/injector cleaning, diagnosis, reset, wash",
+          "source": "garage's own website",
+          "url": "https://gomaagarage.ae/offers/major-service-package",
+          "as_of": "2026-12-10",
+          "note": "Major service package offer price per make ('Up to 15% OFF'); final price confirmed on WhatsApp by engine/oil capacity"
+        },
+        {
+          "job": "major_service",
+          "make": "Lexus",
+          "model": null,
+          "aed_low": 2299,
+          "aed_high": null,
+          "vat": "published incl. VAT",
+          "includes_parts": true,
+          "includes": "original oil, oil/air/AC filters, spark plugs, drive belt, rear brake pads + sensor, disc skimming, coolant, AC gas refill, throttle/injector cleaning, diagnosis, reset, wash",
+          "source": "garage's own website",
+          "url": "https://gomaagarage.ae/offers/major-service-package",
+          "as_of": "2026-12-10",
+          "note": "Major service package offer price per make ('Up to 15% OFF'); final price confirmed on WhatsApp by engine/oil capacity"
+        },
+        {
+          "job": "major_service",
+          "make": "Porsche",
+          "model": null,
+          "aed_low": 4009,
+          "aed_high": null,
+          "vat": "published incl. VAT",
+          "includes_parts": true,
+          "includes": "original oil, oil/air/AC filters, spark plugs, drive belt, rear brake pads + sensor, disc skimming, coolant, AC gas refill, throttle/injector cleaning, diagnosis, reset, wash",
+          "source": "garage's own website",
+          "url": "https://gomaagarage.ae/offers/major-service-package",
+          "as_of": "2026-12-10",
+          "note": "Major service package offer price per make ('Up to 15% OFF'); final price confirmed on WhatsApp by engine/oil capacity"
+        },
+        {
+          "job": "major_service",
+          "make": "Land Rover",
+          "model": "Range Rover",
+          "aed_low": 2899,
+          "aed_high": null,
+          "vat": "published incl. VAT",
+          "includes_parts": true,
+          "includes": "original oil, oil/air/AC filters, spark plugs, drive belt, rear brake pads + sensor, disc skimming, coolant, AC gas refill, throttle/injector cleaning, diagnosis, reset, wash",
+          "source": "garage's own website",
+          "url": "https://gomaagarage.ae/offers/major-service-package",
+          "as_of": "2026-12-10",
+          "note": "Major service package offer price for Range Rover ('Up to 15% OFF'); final price confirmed on WhatsApp"
+        },
+        {
+          "job": "oil_service",
+          "make": null,
+          "model": null,
+          "aed_low": 295,
+          "aed_high": null,
+          "vat": "published incl. VAT",
+          "includes_parts": true,
+          "includes": "Mobil 1 fully synthetic oil + filter, checks, reset",
+          "source": "garage's own website",
+          "url": "https://gomaagarage.ae/offers/major-service-package",
+          "as_of": "2026-12-10",
+          "note": "starting price ('from'); Mobil 1 oil change offer, makes not stated"
+        },
+        {
+          "job": "oil_service",
+          "make": "Mercedes-Benz",
+          "model": null,
+          "aed_low": 395,
+          "aed_high": null,
+          "vat": "published incl. VAT",
+          "includes_parts": true,
+          "includes": "genuine MB 5W-40 (229.5) oil + original filter, diagnostics, 32-point check",
+          "source": "garage's own website",
+          "url": "https://gomaagarage.ae/offers/major-service-package",
+          "as_of": "2026-12-10",
+          "note": "starting price ('from'); genuine oil change offer"
+        },
+        {
+          "job": "oil_service",
+          "make": "BMW",
+          "model": null,
+          "aed_low": 395,
+          "aed_high": null,
+          "vat": "published incl. VAT",
+          "includes_parts": true,
+          "includes": "genuine BMW 5W-30 LL-04 oil + original filter, diagnostics, 32-point check",
+          "source": "garage's own website",
+          "url": "https://gomaagarage.ae/offers/major-service-package",
+          "as_of": "2026-12-10",
+          "note": "starting price ('from'); genuine oil change offer"
+        }
+      ],
       "evidence_summary": "",
       "worth_the_drive": false,
       "added_by": "data (places_match)",
       "checked_at": "2026-11-27",
-      "whatsapp_basis": "phone from garage's listing (UAE mobile)"
+      "whatsapp_basis": "phone from garage's listing (UAE mobile)",
+      "website_note": "Own site gomaagarage.ae (Al Quoz Industrial 2, phone 050 439 7030 matches listing; WhatsApp same number); listing has no website field."
     },
     {
       "id": "bmw-agmc-8def",
@@ -76017,8 +76920,8 @@
     },
     {
       "id": "sree-auto-garage-bmw-mini-repair-workshop-634d",
-      "name": "SREE AUTO GARAGE (BMW , MINI REPAIR WORKSHOP)",
-      "listing_name": "SREE AUTO GARAGE (BMW , MINI REPAIR WORKSHOP)",
+      "name": "SREE AUTO GARAGE (BMW, MINI REPAIR WORKSHOP)",
+      "listing_name": "SREE AUTO GARAGE (BMW, MINI REPAIR WORKSHOP)",
       "emirate": "Sharjah",
       "area": "Industrial Area 2",
       "address": "8C92+MHX BMW ROAD - Industrial Area 2 - Industrial Area - Sharjah",
@@ -76048,11 +76951,34 @@
           ],
           "level": "model",
           "confidence": "high",
-          "evidence": "Four owner threads on r/DubaiPetrolHeads (2025-2026) recommend it for BMW, including an E46 and an M5 (F10); owners say it only does BMW. Its own site says BMW and MINI only.",
-          "mentions": 0,
-          "basis": "community+website",
+          "evidence": "Recent owner threads on r/DubaiPetrolHeads: 1jgh81g (Mar 2025, BMW F10 owner says Sree fixed the fault same day; 2 more owners vouch) and 1jowhnt (Apr 2025, E46 ask: 2 owners say check Sree, \"they only do BMW\"). Own site says BMW and MINI only. Older Dubai Forums post (2007) agrees.",
+          "mentions": 5,
+          "basis": "community+website+forum",
           "car_family": "german",
-          "latest_year": 2026
+          "latest_year": 2025,
+          "evidence_items": [
+            {
+              "url": "https://www.reddit.com/r/DubaiPetrolHeads/comments/1jgh81g/",
+              "date": "2025-03-21",
+              "quote": "Sree Auto - BMW experts in UAE past 30 years! Most of my builds and mods are done from here!",
+              "read": "full",
+              "read_via": "TinyFish fetch_content on www.reddit.com, 10 Dec 2026"
+            },
+            {
+              "url": "https://www.reddit.com/r/DubaiPetrolHeads/comments/1jowhnt/",
+              "date": "2025-04-01",
+              "quote": "Check Sree Auto in sharjah. They only do bmw and are reasonable in their rates also",
+              "read": "full",
+              "read_via": "TinyFish fetch_content on www.reddit.com, 10 Dec 2026"
+            },
+            {
+              "url": "https://www.reddit.com/r/DubaiPetrolHeads/comments/pjz0iy/",
+              "date": "2021-09-07",
+              "quote": "Janu garage sharjah and SREE auto sharjah. Absolute bmw pros. They only work on beemers",
+              "read": "full",
+              "read_via": "TinyFish fetch_content on www.reddit.com, 10 Dec 2026"
+            }
+          ]
         }
       ],
       "is_specialist": false,
@@ -76073,7 +76999,8 @@
           "type": "google_places",
           "as_of": "2026-12-03",
           "found_via": "queue"
-        }
+        },
+        "https://www.dubaiforums.com/d/12083-bmw-mechanic"
       ],
       "self_claims": [
         {
@@ -76128,11 +77055,20 @@
           ],
           "level": "model",
           "confidence": "medium",
-          "evidence": "Two different owners on r/dubai recommend it for BMW: one took an E70 X5 there after warranty (2017), another says it does BMWs only and did E90 bushings (2019); its own site says independent BMW specialist in Sharjah.",
-          "mentions": 0,
+          "evidence": "Two different owners on r/dubai recommend it for BMW: one took an E70 X5 there after warranty (2017), another says it does BMWs only and did E90 bushings (2019); its own site says independent BMW specialist in Sharjah. Also r/DubaiPetrolHeads pjz0iy (Sep 2021): an owner calls Janu Sharjah and Sree \"absolute BMW pros, they only work on beemers\" and fixed their X6 for far below the dealer quote.",
+          "mentions": 3,
           "basis": "community+website",
           "car_family": "german",
-          "latest_year": 2019
+          "latest_year": 2021,
+          "evidence_items": [
+            {
+              "url": "https://www.reddit.com/r/DubaiPetrolHeads/comments/pjz0iy/",
+              "date": "2021-09-07",
+              "quote": "Janu garage sharjah and SREE auto sharjah. Absolute bmw pros. They only work on beemers",
+              "read": "full",
+              "read_via": "TinyFish fetch_content on www.reddit.com, 10 Dec 2026"
+            }
+          ]
         }
       ],
       "is_specialist": false,
@@ -76741,7 +77677,28 @@
       "dealer_for": [],
       "hours": "",
       "services": [],
-      "specialties": [],
+      "specialties": [
+        {
+          "make": "Mercedes-Benz",
+          "models": [],
+          "level": "brand",
+          "confidence": "medium",
+          "evidence": "Recommended for Mercedes on Reddit r/UAE (2025) by an owner of three Mercedes who has used it for 12 years",
+          "mentions": 0,
+          "basis": "community",
+          "car_family": "german",
+          "latest_year": 2025,
+          "evidence_items": [
+            {
+              "url": "https://www.reddit.com/r/UAE/comments/1ne0xph/",
+              "date": "2025",
+              "quote": "(owner of 3 Mercedes for 12 yrs; page blocked on re-read)",
+              "read": "snippet",
+              "read_via": "search snippet only"
+            }
+          ]
+        }
+      ],
       "is_specialist": false,
       "external_ratings": [
         {
@@ -76816,18 +77773,23 @@
           "mentions": 0,
           "basis": "community",
           "car_family": "german",
-          "latest_year": 2026
-        },
-        {
-          "make": "BMW",
-          "models": [],
-          "level": "brand",
-          "confidence": "medium",
-          "evidence": "An owner on r/UAE (2023) says they take their BMW to Silu; same owner says the shop does mainly Mercedes.",
-          "mentions": 0,
-          "basis": "community",
-          "car_family": "german",
-          "latest_year": 2023
+          "latest_year": 2026,
+          "evidence_items": [
+            {
+              "url": "https://www.reddit.com/r/DubaiPetrolHeads/comments/1s26ag6/",
+              "date": "2026-03-24",
+              "quote": "Silu Garage in Sharjah, recently had work done there, and they did a good job. They mostly work on Mercs only.",
+              "read": "full",
+              "read_via": "TinyFish fetch_content on www.reddit.com, 10 Dec 2026"
+            },
+            {
+              "url": "https://www.reddit.com/r/DubaiPetrolHeads/comments/1mjecgf/",
+              "date": "2025-08-06",
+              "quote": "this and sharjah - Silu auto [only merc]",
+              "read": "full",
+              "read_via": "TinyFish fetch_content on www.reddit.com, 10 Dec 2026"
+            }
+          ]
         }
       ],
       "is_specialist": false,
@@ -77476,6 +78438,1982 @@
       "worth_the_drive": false,
       "added_by": "data (places_match)",
       "checked_at": "2026-12-04",
+      "whatsapp_basis": "phone from garage's listing (UAE mobile)"
+    },
+    {
+      "id": "ama-auto-german-car-workshop-9a7b",
+      "name": "AMA AUTO - German car workshop",
+      "listing_name": "AMA AUTO - German car workshop",
+      "emirate": "Sharjah",
+      "area": "opposite Shoppex trading",
+      "address": "25 St - opposite Shoppex trading - Industrial Area 11 - Industrial Area - Sharjah",
+      "lat": 25.290239699999997,
+      "lng": 55.4253383,
+      "phone": "052 612 2012",
+      "whatsapp": "+971526122012",
+      "website": "",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=AMA%20AUTO%20-%20German%20car%20workshop&query_place_id=ChIJ_WJzgPBbXz4RdSI0wg_AMZ8",
+      "google_place_id": "ChIJ_WJzgPBbXz4RdSI0wg_AMZ8",
+      "categories": [
+        "car_repair",
+        "establishment",
+        "point_of_interest",
+        "service"
+      ],
+      "business_type": "workshop",
+      "dealer_for": [],
+      "hours": "",
+      "services": [],
+      "specialties": [],
+      "is_specialist": false,
+      "external_ratings": [
+        {
+          "source": "Google",
+          "rating": 4.5,
+          "count": 189,
+          "url": "https://www.google.com/maps/search/?api=1&query=AMA%20AUTO%20-%20German%20car%20workshop&query_place_id=ChIJ_WJzgPBbXz4RdSI0wg_AMZ8",
+          "as_of": "2026-12-08"
+        }
+      ],
+      "external_reviews": [],
+      "review_summary": "",
+      "reviews_analysed": 0,
+      "sources": [
+        {
+          "type": "google_places",
+          "as_of": "2026-12-08",
+          "found_via": "queue"
+        }
+      ],
+      "self_claims": [
+        {
+          "makes": [
+            "BMW",
+            "Mercedes",
+            "Audi",
+            "Volkswagen",
+            "Porsche",
+            "listing name",
+            "German-only"
+          ],
+          "basis": "web listing (census), unverified",
+          "as_of": "2026-12-08"
+        }
+      ],
+      "possible_matches": [],
+      "price_examples": [],
+      "evidence_summary": "",
+      "worth_the_drive": false,
+      "added_by": "data (places_match)",
+      "checked_at": "2026-12-08",
+      "whatsapp_basis": "phone from garage's listing (UAE mobile)",
+      "dubai_lists": false
+    },
+    {
+      "id": "modena-auto-maintenance-vw-audi-porsche-23c3",
+      "name": "Modena Auto Maintenance - VW, Audi, Porsche",
+      "listing_name": "Modena Auto Maintenance - VW, Audi, Porsche",
+      "emirate": "Sharjah",
+      "area": "Industrial Areas",
+      "address": "31 17 St - Industrial Areas - Industrial Area - Sharjah",
+      "lat": 25.3304917,
+      "lng": 55.40309430000001,
+      "phone": "054 323 3082",
+      "whatsapp": "+971543233082",
+      "website": "",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=Modena%20Auto%20Maintenance%20-%20VW%2C%20Audi%2C%20Porsche&query_place_id=ChIJZ5q8s8BZXz4RBeo8kylYJPo",
+      "google_place_id": "ChIJZ5q8s8BZXz4RBeo8kylYJPo",
+      "categories": [
+        "car_repair",
+        "establishment",
+        "point_of_interest",
+        "service"
+      ],
+      "business_type": "workshop",
+      "dealer_for": [],
+      "hours": "",
+      "services": [],
+      "specialties": [],
+      "is_specialist": false,
+      "external_ratings": [
+        {
+          "source": "Google",
+          "rating": 4.3,
+          "count": 52,
+          "url": "https://www.google.com/maps/search/?api=1&query=Modena%20Auto%20Maintenance%20-%20VW%2C%20Audi%2C%20Porsche&query_place_id=ChIJZ5q8s8BZXz4RBeo8kylYJPo",
+          "as_of": "2026-12-08"
+        }
+      ],
+      "external_reviews": [],
+      "review_summary": "",
+      "reviews_analysed": 0,
+      "sources": [
+        {
+          "type": "google_places",
+          "as_of": "2026-12-08",
+          "found_via": "queue"
+        }
+      ],
+      "self_claims": [
+        {
+          "makes": [
+            "Volkswagen",
+            "Audi",
+            "Porsche",
+            "place name"
+          ],
+          "basis": "web listing (census), unverified",
+          "as_of": "2026-12-08"
+        }
+      ],
+      "possible_matches": [],
+      "price_examples": [],
+      "evidence_summary": "",
+      "worth_the_drive": false,
+      "added_by": "data (places_match)",
+      "checked_at": "2026-12-08",
+      "whatsapp_basis": "phone from garage's listing (UAE mobile)",
+      "dubai_lists": false
+    },
+    {
+      "id": "rukn-al-badhya-garage-mercedes-bmw-audi-volkwagen--31b3",
+      "name": "Rukn Al Badhya Garage (Mercedes, BMW, Audi, Volkwagen, Porsche, Range Rover)",
+      "listing_name": "Rukn Al Badhya Garage (Mercedes, BMW, Audi, Volkwagen, Porsche, Range Rover)",
+      "emirate": "Sharjah",
+      "area": "Dejla Street",
+      "address": "Dejla Street - Industrial Areas - Industrial Area - Sharjah",
+      "lat": 25.3257564,
+      "lng": 55.403607799999996,
+      "phone": "050 809 6833",
+      "whatsapp": "+971508096833",
+      "website": "",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=Rukn%20Al%20Badhya%20Garage%20%28Mercedes%2C%20BMW%2C%20Audi%2C%20Volkwagen%2C%20Porsche%2C%20Range%20Rover%29&query_place_id=ChIJrVl4YXtZXz4RTg-g_oVTgmU",
+      "google_place_id": "ChIJrVl4YXtZXz4RTg-g_oVTgmU",
+      "categories": [
+        "car_repair",
+        "establishment",
+        "point_of_interest",
+        "service"
+      ],
+      "business_type": "workshop",
+      "dealer_for": [],
+      "hours": "",
+      "services": [],
+      "specialties": [],
+      "is_specialist": false,
+      "external_ratings": [
+        {
+          "source": "Google",
+          "rating": 4.6,
+          "count": 14,
+          "url": "https://www.google.com/maps/search/?api=1&query=Rukn%20Al%20Badhya%20Garage%20%28Mercedes%2C%20BMW%2C%20Audi%2C%20Volkwagen%2C%20Porsche%2C%20Range%20Rover%29&query_place_id=ChIJrVl4YXtZXz4RTg-g_oVTgmU",
+          "as_of": "2026-12-08"
+        }
+      ],
+      "external_reviews": [],
+      "review_summary": "",
+      "reviews_analysed": 0,
+      "sources": [
+        {
+          "type": "google_places",
+          "as_of": "2026-12-08",
+          "found_via": "queue"
+        }
+      ],
+      "self_claims": [
+        {
+          "makes": [
+            "Mercedes",
+            "BMW",
+            "Audi",
+            "Volkswagen",
+            "Porsche",
+            "Range Rover",
+            "place name",
+            "European-only"
+          ],
+          "basis": "web listing (census), unverified",
+          "as_of": "2026-12-08"
+        }
+      ],
+      "possible_matches": [],
+      "price_examples": [],
+      "evidence_summary": "",
+      "worth_the_drive": false,
+      "added_by": "data (places_match)",
+      "checked_at": "2026-12-08",
+      "whatsapp_basis": "phone from garage's listing (UAE mobile)",
+      "dubai_lists": false
+    },
+    {
+      "id": "titu-garage-e2e2",
+      "name": "Titu Garage",
+      "listing_name": "Titu Garage",
+      "emirate": "Sharjah",
+      "area": "Al Sajaa",
+      "address": "8JWV+VF9 - Al Sajaa - Emirates Industrial City - Sharjah",
+      "lat": 25.3470126,
+      "lng": 55.6436079,
+      "phone": "050 682 3600",
+      "whatsapp": "+971506823600",
+      "website": "",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=Titu%20Garage&query_place_id=ChIJ_W6M3K0IlSwReizcNJEoAbw",
+      "google_place_id": "ChIJ_W6M3K0IlSwReizcNJEoAbw",
+      "categories": [
+        "car_repair",
+        "establishment",
+        "point_of_interest",
+        "service"
+      ],
+      "business_type": "workshop",
+      "dealer_for": [],
+      "hours": "",
+      "services": [],
+      "specialties": [],
+      "is_specialist": false,
+      "external_ratings": [
+        {
+          "source": "Google",
+          "rating": 4.3,
+          "count": 18,
+          "url": "https://www.google.com/maps/search/?api=1&query=Titu%20Garage&query_place_id=ChIJ_W6M3K0IlSwReizcNJEoAbw",
+          "as_of": "2026-12-08"
+        }
+      ],
+      "external_reviews": [],
+      "review_summary": "",
+      "reviews_analysed": 0,
+      "sources": [
+        {
+          "type": "google_places",
+          "as_of": "2026-12-08",
+          "found_via": "queue"
+        }
+      ],
+      "self_claims": [
+        {
+          "makes": [
+            "Nissan",
+            "FB group owner recommendation"
+          ],
+          "basis": "web listing (census), unverified",
+          "as_of": "2026-12-08"
+        }
+      ],
+      "possible_matches": [],
+      "price_examples": [],
+      "evidence_summary": "",
+      "worth_the_drive": false,
+      "added_by": "data (places_match)",
+      "checked_at": "2026-12-08",
+      "whatsapp_basis": "phone from garage's listing (UAE mobile)",
+      "dubai_lists": false
+    },
+    {
+      "id": "auto-works-services-6b9f",
+      "name": "Auto Works Services",
+      "listing_name": "Auto Works Services",
+      "emirate": "Dubai",
+      "area": "Al Quoz Industrial 1",
+      "address": "Inside of Approved Automotive - 3B St - Al Qouz Ind.first - Al Quoz - Dubai",
+      "lat": 25.1490741,
+      "lng": 55.238505100000005,
+      "phone": "056 536 5688",
+      "whatsapp": "+971565365688",
+      "website": "",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=Auto%20Works%20Services&query_place_id=ChIJ0W6InAVpXz4RVJqx-ats1qI",
+      "google_place_id": "ChIJ0W6InAVpXz4RVJqx-ats1qI",
+      "categories": [
+        "car_repair",
+        "establishment",
+        "point_of_interest",
+        "service"
+      ],
+      "business_type": "workshop",
+      "dealer_for": [],
+      "hours": "",
+      "services": [],
+      "specialties": [],
+      "is_specialist": false,
+      "external_ratings": [
+        {
+          "source": "Google",
+          "rating": 4.7,
+          "count": 30,
+          "url": "https://www.google.com/maps/search/?api=1&query=Auto%20Works%20Services&query_place_id=ChIJ0W6InAVpXz4RVJqx-ats1qI",
+          "as_of": "2026-12-08"
+        }
+      ],
+      "external_reviews": [],
+      "review_summary": "",
+      "reviews_analysed": 0,
+      "sources": [
+        {
+          "type": "google_places",
+          "as_of": "2026-12-08",
+          "found_via": "queue"
+        }
+      ],
+      "self_claims": [
+        {
+          "makes": [
+            "BMW/Mercedes/Porsche"
+          ],
+          "basis": "web listing (census), unverified",
+          "as_of": "2026-12-08"
+        }
+      ],
+      "possible_matches": [],
+      "price_examples": [],
+      "evidence_summary": "",
+      "worth_the_drive": false,
+      "added_by": "data (places_match)",
+      "checked_at": "2026-12-08",
+      "whatsapp_basis": "phone from garage's listing (UAE mobile)"
+    },
+    {
+      "id": "pab-auto-maintenance-br-dip-1-4c17",
+      "name": "PAB Auto Maintenance(Br.) DIP-1",
+      "listing_name": "PAB Auto Maintenance(Br.) DIP-1",
+      "emirate": "Dubai",
+      "area": "Dubai Investment Park 1",
+      "address": "41st Street, 598 Community, Arenco Warehouse, Dubai Investment Park - 1 - مجمع دبي للاستثمار الأول - دبي",
+      "lat": 24.9879608,
+      "lng": 55.1573188,
+      "phone": "04 880 8180",
+      "whatsapp": "",
+      "website": "",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=PAB%20Auto%20Maintenance%28Br.%29%20DIP-1&query_place_id=ChIJM7jzeI1zXz4R1Ljmdi99_6Q",
+      "google_place_id": "ChIJM7jzeI1zXz4R1Ljmdi99_6Q",
+      "categories": [
+        "car_repair",
+        "establishment",
+        "point_of_interest",
+        "service"
+      ],
+      "business_type": "workshop",
+      "dealer_for": [],
+      "hours": "",
+      "services": [],
+      "specialties": [],
+      "is_specialist": false,
+      "external_ratings": [
+        {
+          "source": "Google",
+          "rating": 4.6,
+          "count": 308,
+          "url": "https://www.google.com/maps/search/?api=1&query=PAB%20Auto%20Maintenance%28Br.%29%20DIP-1&query_place_id=ChIJM7jzeI1zXz4R1Ljmdi99_6Q",
+          "as_of": "2026-12-08"
+        }
+      ],
+      "external_reviews": [],
+      "review_summary": "",
+      "reviews_analysed": 0,
+      "sources": [
+        {
+          "type": "google_places",
+          "as_of": "2026-12-08",
+          "found_via": "queue"
+        }
+      ],
+      "self_claims": [
+        {
+          "makes": [
+            "Mercedes/BMW/Land Rover"
+          ],
+          "basis": "web listing (census), unverified",
+          "as_of": "2026-12-08"
+        }
+      ],
+      "possible_matches": [],
+      "price_examples": [],
+      "evidence_summary": "",
+      "worth_the_drive": false,
+      "added_by": "data (places_match)",
+      "checked_at": "2026-12-08"
+    },
+    {
+      "id": "bavarland-auto-repairing-garage-l-l-c-d710",
+      "name": "Bavarland Auto Repairing Garage L.L.C",
+      "listing_name": "Bavarland Auto Repairing Garage L.L.C",
+      "emirate": "Dubai",
+      "area": "Dubai Investment Park",
+      "address": "2, Warehouse No : 5B - Dubai Investment Park First - Dubai",
+      "lat": 24.9832613,
+      "lng": 55.157688799999995,
+      "phone": "04 572 3084",
+      "whatsapp": "",
+      "website": "",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=Bavarland%20Auto%20Repairing%20Garage%20L.L.C&query_place_id=ChIJLTfR7SVzXz4RQ00H_rcXy7A",
+      "google_place_id": "ChIJLTfR7SVzXz4RQ00H_rcXy7A",
+      "categories": [
+        "car_repair",
+        "establishment",
+        "point_of_interest",
+        "service"
+      ],
+      "business_type": "workshop",
+      "dealer_for": [],
+      "hours": "",
+      "services": [],
+      "specialties": [],
+      "is_specialist": false,
+      "external_ratings": [
+        {
+          "source": "Google",
+          "rating": 5,
+          "count": 31,
+          "url": "https://www.google.com/maps/search/?api=1&query=Bavarland%20Auto%20Repairing%20Garage%20L.L.C&query_place_id=ChIJLTfR7SVzXz4RQ00H_rcXy7A",
+          "as_of": "2026-12-08"
+        }
+      ],
+      "external_reviews": [],
+      "review_summary": "",
+      "reviews_analysed": 0,
+      "sources": [
+        {
+          "type": "google_places",
+          "as_of": "2026-12-08",
+          "found_via": "queue"
+        }
+      ],
+      "self_claims": [
+        {
+          "makes": [
+            "VW"
+          ],
+          "basis": "web listing (census), unverified",
+          "as_of": "2026-12-08"
+        }
+      ],
+      "possible_matches": [],
+      "price_examples": [],
+      "evidence_summary": "",
+      "worth_the_drive": false,
+      "added_by": "data (places_match)",
+      "checked_at": "2026-12-08"
+    },
+    {
+      "id": "quick-fix-auto-garage-6a09",
+      "name": "Quick Fix Auto Garage",
+      "listing_name": "Quick Fix Auto Garage",
+      "emirate": "Dubai",
+      "area": "Al Quoz Industrial 2",
+      "address": "Al Khail Rd - behind Al Khail Gate - Al Qouz Ind.second - Al Quoz - Dubai",
+      "lat": 25.1387535,
+      "lng": 55.245848800000005,
+      "phone": "052 503 4787",
+      "whatsapp": "+971525034787",
+      "website": "",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=Quick%20Fix%20Auto%20Garage&query_place_id=ChIJH3qRY6JDhyARI_nIcyPBnrk",
+      "google_place_id": "ChIJH3qRY6JDhyARI_nIcyPBnrk",
+      "categories": [
+        "car_repair",
+        "establishment",
+        "point_of_interest",
+        "service"
+      ],
+      "business_type": "workshop",
+      "dealer_for": [],
+      "hours": "",
+      "services": [],
+      "specialties": [],
+      "is_specialist": false,
+      "external_ratings": [
+        {
+          "source": "Google",
+          "rating": 5,
+          "count": 6,
+          "url": "https://www.google.com/maps/search/?api=1&query=Quick%20Fix%20Auto%20Garage&query_place_id=ChIJH3qRY6JDhyARI_nIcyPBnrk",
+          "as_of": "2026-12-08"
+        }
+      ],
+      "external_reviews": [],
+      "review_summary": "",
+      "reviews_analysed": 0,
+      "sources": [
+        {
+          "type": "google_places",
+          "as_of": "2026-12-08",
+          "found_via": "queue"
+        }
+      ],
+      "self_claims": [
+        {
+          "makes": [
+            "Land Rover/Audi"
+          ],
+          "basis": "web listing (census), unverified",
+          "as_of": "2026-12-08"
+        }
+      ],
+      "possible_matches": [],
+      "price_examples": [],
+      "evidence_summary": "",
+      "worth_the_drive": false,
+      "added_by": "data (places_match)",
+      "checked_at": "2026-12-08",
+      "whatsapp_basis": "phone from garage's listing (UAE mobile)"
+    },
+    {
+      "id": "germancarspecialist-33ce",
+      "name": "GermanCarSpecialist",
+      "listing_name": "GermanCarSpecialist",
+      "emirate": "Sharjah",
+      "area": "Industrial Area 7",
+      "address": "Industrial Area 7 - Industrial Area - Sharjah",
+      "lat": 25.3075559,
+      "lng": 55.3848354,
+      "phone": "056 103 2279",
+      "whatsapp": "+971561032279",
+      "website": "",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=GermanCarSpecialist&query_place_id=ChIJ51_hTwBZXz4R070dXh8ZDVI",
+      "google_place_id": "ChIJ51_hTwBZXz4R070dXh8ZDVI",
+      "categories": [
+        "car_repair",
+        "establishment",
+        "point_of_interest",
+        "service"
+      ],
+      "business_type": "workshop",
+      "dealer_for": [],
+      "hours": "",
+      "services": [],
+      "specialties": [],
+      "is_specialist": false,
+      "external_ratings": [],
+      "external_reviews": [],
+      "review_summary": "",
+      "reviews_analysed": 0,
+      "sources": [
+        {
+          "type": "google_places",
+          "as_of": "2026-12-08",
+          "found_via": "queue"
+        }
+      ],
+      "self_claims": [
+        {
+          "makes": [
+            "Mercedes/BMW/Audi/VW/Porsche",
+            "maps listing name",
+            "low"
+          ],
+          "basis": "web listing (census), unverified",
+          "as_of": "2026-12-08"
+        }
+      ],
+      "possible_matches": [],
+      "price_examples": [],
+      "evidence_summary": "",
+      "worth_the_drive": false,
+      "added_by": "data (places_match)",
+      "checked_at": "2026-12-08",
+      "whatsapp_basis": "phone from garage's listing (UAE mobile)",
+      "dubai_lists": false
+    },
+    {
+      "id": "audivolkswagen-workshop-cc89",
+      "name": "AudiVolkswagen workshop",
+      "listing_name": "AudiVolkswagen workshop",
+      "emirate": "Sharjah",
+      "area": "Industrial Area 7",
+      "address": "Industrial Area 7 - Industrial Area - Sharjah",
+      "lat": 25.3074518,
+      "lng": 55.3847854,
+      "phone": "056 103 2279",
+      "whatsapp": "+971561032279",
+      "website": "",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=AudiVolkswagen%20workshop&query_place_id=ChIJE5tuwehZXz4RE8-o6ndTQB8",
+      "google_place_id": "ChIJE5tuwehZXz4RE8-o6ndTQB8",
+      "categories": [
+        "car_repair",
+        "establishment",
+        "point_of_interest",
+        "service"
+      ],
+      "business_type": "workshop",
+      "dealer_for": [],
+      "hours": "",
+      "services": [],
+      "specialties": [],
+      "is_specialist": false,
+      "external_ratings": [
+        {
+          "source": "Google",
+          "rating": 3,
+          "count": 2,
+          "url": "https://www.google.com/maps/search/?api=1&query=AudiVolkswagen%20workshop&query_place_id=ChIJE5tuwehZXz4RE8-o6ndTQB8",
+          "as_of": "2026-12-08"
+        }
+      ],
+      "external_reviews": [],
+      "review_summary": "",
+      "reviews_analysed": 0,
+      "sources": [
+        {
+          "type": "google_places",
+          "as_of": "2026-12-08",
+          "found_via": "queue"
+        }
+      ],
+      "self_claims": [
+        {
+          "makes": [
+            "Audi",
+            "VW",
+            "maps listing name",
+            "low"
+          ],
+          "basis": "web listing (census), unverified",
+          "as_of": "2026-12-08"
+        }
+      ],
+      "possible_matches": [],
+      "price_examples": [],
+      "evidence_summary": "",
+      "worth_the_drive": false,
+      "added_by": "data (places_match)",
+      "checked_at": "2026-12-08",
+      "whatsapp_basis": "phone from garage's listing (UAE mobile)",
+      "dubai_lists": false
+    },
+    {
+      "id": "raed-germany-auto-care-8221",
+      "name": "RAED GERMANY AUTO CARE",
+      "listing_name": "RAED GERMANY AUTO CARE",
+      "emirate": "Sharjah",
+      "area": "Industrial Area 7",
+      "address": "894M+JRR - Industrial Area 7 - Industrial Area - Sharjah",
+      "lat": 25.3066095,
+      "lng": 55.384515699999994,
+      "phone": "055 584 0056",
+      "whatsapp": "+971555840056",
+      "website": "",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=RAED%20GERMANY%20AUTO%20CARE&query_place_id=ChIJ-ZnRTQBdXz4RL1C9qYFDyzE",
+      "google_place_id": "ChIJ-ZnRTQBdXz4RL1C9qYFDyzE",
+      "categories": [
+        "car_repair",
+        "establishment",
+        "point_of_interest",
+        "service"
+      ],
+      "business_type": "workshop",
+      "dealer_for": [],
+      "hours": "",
+      "services": [],
+      "specialties": [],
+      "is_specialist": false,
+      "external_ratings": [],
+      "external_reviews": [],
+      "review_summary": "",
+      "reviews_analysed": 0,
+      "sources": [
+        {
+          "type": "google_places",
+          "as_of": "2026-12-08",
+          "found_via": "queue"
+        }
+      ],
+      "self_claims": [
+        {
+          "makes": [
+            "Mercedes/BMW/Audi/VW/Porsche",
+            "maps listing name",
+            "low"
+          ],
+          "basis": "web listing (census), unverified",
+          "as_of": "2026-12-08"
+        }
+      ],
+      "possible_matches": [],
+      "price_examples": [],
+      "evidence_summary": "",
+      "worth_the_drive": false,
+      "added_by": "data (places_match)",
+      "checked_at": "2026-12-08",
+      "whatsapp_basis": "phone from garage's listing (UAE mobile)",
+      "dubai_lists": false
+    },
+    {
+      "id": "kashif-shahzad-auto-maintenance-l-l-c-honda-afa4",
+      "name": "Kashif Shahzad Auto maintenance, L L C Honda",
+      "listing_name": "Kashif Shahzad Auto maintenance, L L C Honda",
+      "emirate": "Sharjah",
+      "area": "Industrial Area 6",
+      "address": "8C9H+W4X - Industrial Area 6 - Industrial Area - Sharjah",
+      "lat": 25.3199188,
+      "lng": 55.427913,
+      "phone": "055 515 6491",
+      "whatsapp": "+971555156491",
+      "website": "",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=Kashif%20Shahzad%20Auto%20maintenance%2C%20L%20L%20C%20Honda&query_place_id=ChIJB3Jf8VRfXz4RUxbqYskI0aw",
+      "google_place_id": "ChIJB3Jf8VRfXz4RUxbqYskI0aw",
+      "categories": [
+        "car_repair",
+        "establishment",
+        "point_of_interest",
+        "service"
+      ],
+      "business_type": "workshop",
+      "dealer_for": [],
+      "hours": "",
+      "services": [],
+      "specialties": [],
+      "is_specialist": false,
+      "external_ratings": [
+        {
+          "source": "Google",
+          "rating": 4.9,
+          "count": 56,
+          "url": "https://www.google.com/maps/search/?api=1&query=Kashif%20Shahzad%20Auto%20maintenance%2C%20L%20L%20C%20Honda&query_place_id=ChIJB3Jf8VRfXz4RUxbqYskI0aw",
+          "as_of": "2026-12-08"
+        }
+      ],
+      "external_reviews": [],
+      "review_summary": "",
+      "reviews_analysed": 0,
+      "sources": [
+        {
+          "type": "google_places",
+          "as_of": "2026-12-08",
+          "found_via": "queue"
+        }
+      ],
+      "self_claims": [
+        {
+          "makes": [
+            "Lexus",
+            "Land Cruiser",
+            "own site kashifauto.com \"Lexus primary specialist\""
+          ],
+          "basis": "web listing (census), unverified",
+          "as_of": "2026-12-08"
+        }
+      ],
+      "possible_matches": [],
+      "price_examples": [],
+      "evidence_summary": "",
+      "worth_the_drive": false,
+      "added_by": "data (places_match)",
+      "checked_at": "2026-12-08",
+      "whatsapp_basis": "phone from garage's listing (UAE mobile)",
+      "dubai_lists": false
+    },
+    {
+      "id": "burj-malabar-auto-maintenance-fba3",
+      "name": "Burj Malabar Auto Maintenance",
+      "listing_name": "Burj Malabar Auto Maintenance",
+      "emirate": "Sharjah",
+      "area": "Industrial Areas",
+      "address": "13 Street #44 - Industrial Areas - Industrial Area - Sharjah",
+      "lat": 25.3399216,
+      "lng": 55.4084949,
+      "phone": "055 568 0101",
+      "whatsapp": "+971555680101",
+      "website": "",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=Burj%20Malabar%20Auto%20Maintenance&query_place_id=ChIJawAAyWZZXz4R0rR1G3Yx0VQ",
+      "google_place_id": "ChIJawAAyWZZXz4R0rR1G3Yx0VQ",
+      "categories": [
+        "auto_parts_store",
+        "car_repair",
+        "chauffeur_service",
+        "establishment",
+        "point_of_interest",
+        "service"
+      ],
+      "business_type": "workshop",
+      "dealer_for": [],
+      "hours": "",
+      "services": [],
+      "specialties": [],
+      "is_specialist": false,
+      "external_ratings": [
+        {
+          "source": "Google",
+          "rating": 4,
+          "count": 372,
+          "url": "https://www.google.com/maps/search/?api=1&query=Burj%20Malabar%20Auto%20Maintenance&query_place_id=ChIJawAAyWZZXz4R0rR1G3Yx0VQ",
+          "as_of": "2026-12-08"
+        }
+      ],
+      "external_reviews": [],
+      "review_summary": "",
+      "reviews_analysed": 0,
+      "sources": [
+        {
+          "type": "google_places",
+          "as_of": "2026-12-08",
+          "found_via": "queue"
+        }
+      ],
+      "self_claims": [
+        {
+          "makes": [
+            "Lexus",
+            "reddit r/DubaiPetrolHeads 1smvfa9 LS430 owner"
+          ],
+          "basis": "web listing (census), unverified",
+          "as_of": "2026-12-08"
+        }
+      ],
+      "possible_matches": [],
+      "price_examples": [],
+      "evidence_summary": "",
+      "worth_the_drive": false,
+      "added_by": "data (places_match)",
+      "checked_at": "2026-12-08",
+      "whatsapp_basis": "phone from garage's listing (UAE mobile)",
+      "dubai_lists": false
+    },
+    {
+      "id": "anwar-al-khair-auto-workshop-b234",
+      "name": "Anwar Al Khair Auto Workshop",
+      "listing_name": "Anwar Al Khair Auto Workshop",
+      "emirate": "Sharjah",
+      "area": "Industrial Area 11",
+      "address": "Industrial Area 11 - Industrial Area - Sharjah",
+      "lat": 25.2955287,
+      "lng": 55.4314721,
+      "phone": "058 591 7883",
+      "whatsapp": "+971585917883",
+      "website": "",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=Anwar%20Al%20Khair%20Auto%20Workshop&query_place_id=ChIJD15Ko6NfXz4R7gdy6Gjq9h0",
+      "google_place_id": "ChIJD15Ko6NfXz4R7gdy6Gjq9h0",
+      "categories": [
+        "car_repair",
+        "establishment",
+        "point_of_interest",
+        "service"
+      ],
+      "business_type": "workshop",
+      "dealer_for": [],
+      "hours": "",
+      "services": [],
+      "specialties": [],
+      "is_specialist": false,
+      "external_ratings": [
+        {
+          "source": "Google",
+          "rating": 4.8,
+          "count": 88,
+          "url": "https://www.google.com/maps/search/?api=1&query=Anwar%20Al%20Khair%20Auto%20Workshop&query_place_id=ChIJD15Ko6NfXz4R7gdy6Gjq9h0",
+          "as_of": "2026-12-08"
+        }
+      ],
+      "external_reviews": [],
+      "review_summary": "",
+      "reviews_analysed": 0,
+      "sources": [
+        {
+          "type": "google_places",
+          "as_of": "2026-12-08",
+          "found_via": "queue"
+        }
+      ],
+      "self_claims": [
+        {
+          "makes": [
+            "Audi",
+            "reddit r/DubaiPetrolHeads 1uqng9e"
+          ],
+          "basis": "web listing (census), unverified",
+          "as_of": "2026-12-08"
+        }
+      ],
+      "possible_matches": [],
+      "price_examples": [],
+      "evidence_summary": "",
+      "worth_the_drive": false,
+      "added_by": "data (places_match)",
+      "checked_at": "2026-12-08",
+      "whatsapp_basis": "phone from garage's listing (UAE mobile)",
+      "dubai_lists": false
+    },
+    {
+      "id": "hans-sonny-auto-workshop-151c",
+      "name": "Hans Sonny Auto Workshop",
+      "listing_name": "Hans Sonny Auto Workshop",
+      "emirate": "Sharjah",
+      "area": "Industrial Area 4",
+      "address": "32 Street - Industrial Area 4 - Industrial Area - Sharjah",
+      "lat": 25.3306568,
+      "lng": 55.4090413,
+      "phone": "055 626 2040",
+      "whatsapp": "+971556262040",
+      "website": "",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=Hans%20Sonny%20Auto%20Workshop&query_place_id=ChIJ87oD-FtZXz4RmehO5qfpw0Y",
+      "google_place_id": "ChIJ87oD-FtZXz4RmehO5qfpw0Y",
+      "categories": [
+        "car_repair",
+        "establishment",
+        "point_of_interest",
+        "service"
+      ],
+      "business_type": "workshop",
+      "dealer_for": [],
+      "hours": "",
+      "services": [],
+      "specialties": [],
+      "is_specialist": false,
+      "external_ratings": [
+        {
+          "source": "Google",
+          "rating": 4.3,
+          "count": 65,
+          "url": "https://www.google.com/maps/search/?api=1&query=Hans%20Sonny%20Auto%20Workshop&query_place_id=ChIJ87oD-FtZXz4RmehO5qfpw0Y",
+          "as_of": "2026-12-08"
+        }
+      ],
+      "external_reviews": [],
+      "review_summary": "",
+      "reviews_analysed": 0,
+      "sources": [
+        {
+          "type": "google_places",
+          "as_of": "2026-12-08",
+          "found_via": "queue"
+        }
+      ],
+      "self_claims": [
+        {
+          "makes": [
+            "Audi",
+            "reddit r/DubaiPetrolHeads 1uqng9e"
+          ],
+          "basis": "web listing (census), unverified",
+          "as_of": "2026-12-08"
+        }
+      ],
+      "possible_matches": [],
+      "price_examples": [],
+      "evidence_summary": "",
+      "worth_the_drive": false,
+      "added_by": "data (places_match)",
+      "checked_at": "2026-12-08",
+      "whatsapp_basis": "phone from garage's listing (UAE mobile)",
+      "dubai_lists": false
+    },
+    {
+      "id": "mercedes-benz-kojak-auto-maintenance-7318",
+      "name": "Mercedes Benz - Kojak Auto Maintenance",
+      "listing_name": "Mercedes Benz - Kojak Auto Maintenance",
+      "emirate": "Sharjah",
+      "area": "Double Cola Road",
+      "address": "Double Cola Road - Industrial Area 4 - Industrial Area - Sharjah",
+      "lat": 25.325331799999997,
+      "lng": 55.404723499999996,
+      "phone": "052 924 2557",
+      "whatsapp": "+971529242557",
+      "website": "",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=Mercedes%20Benz%20-%20Kojak%20Auto%20Maintenance&query_place_id=ChIJjymXKFlZXz4RFwW6JopL-xI",
+      "google_place_id": "ChIJjymXKFlZXz4RFwW6JopL-xI",
+      "categories": [
+        "car_repair",
+        "establishment",
+        "point_of_interest",
+        "service"
+      ],
+      "business_type": "workshop",
+      "dealer_for": [],
+      "hours": "",
+      "services": [],
+      "specialties": [
+        {
+          "make": "Mercedes-Benz",
+          "models": [],
+          "level": "brand",
+          "confidence": "medium",
+          "evidence": "Its own site lists Mercedes-Benz only. One owner on r/dubaicars (Oct 2025): 'they only do Mercedes'.",
+          "mentions": 1,
+          "basis": "website+community",
+          "car_family": "german",
+          "latest_year": 2025,
+          "evidence_items": [
+            {
+              "url": "https://www.reddit.com/r/dubaicars/comments/1o4m0qj/",
+              "date": "2025-10-12",
+              "quote": "Not in Dubai but I'd go to Kojak garage Sharjah - they only do Mercedes",
+              "read": "full",
+              "read_via": "TinyFish fetch_content on www.reddit.com, 10 Dec 2026"
+            }
+          ]
+        }
+      ],
+      "is_specialist": false,
+      "external_ratings": [
+        {
+          "source": "Google",
+          "rating": 3.9,
+          "count": 100,
+          "url": "https://www.google.com/maps/search/?api=1&query=Mercedes%20Benz%20-%20Kojak%20Auto%20Maintenance&query_place_id=ChIJjymXKFlZXz4RFwW6JopL-xI",
+          "as_of": "2026-12-08"
+        }
+      ],
+      "external_reviews": [],
+      "review_summary": "",
+      "reviews_analysed": 0,
+      "sources": [
+        {
+          "type": "google_places",
+          "as_of": "2026-12-08",
+          "found_via": "queue"
+        }
+      ],
+      "self_claims": [
+        {
+          "makes": [
+            "Mercedes",
+            "own site kojak-auto-maintenance.com"
+          ],
+          "basis": "web listing (census), unverified",
+          "as_of": "2026-12-08"
+        }
+      ],
+      "possible_matches": [],
+      "price_examples": [],
+      "evidence_summary": "",
+      "worth_the_drive": false,
+      "added_by": "data (places_match)",
+      "checked_at": "2026-12-08",
+      "whatsapp_basis": "phone from garage's listing (UAE mobile)",
+      "dubai_lists": false
+    },
+    {
+      "id": "al-sayara-al-almania-auto-maint-centre-l-l-c-s-p-g-3f04",
+      "name": "AL SAYARA AL ALMANIA AUTO MAINT. CENTRE L.L.C S.P (GERMANY CAR REPAIR CENTER)",
+      "listing_name": "AL SAYARA AL ALMANIA AUTO MAINT. CENTRE L.L.C S.P (GERMANY CAR REPAIR CENTER)",
+      "emirate": "Sharjah",
+      "area": "behind OnMart Hypermarket",
+      "address": "behind OnMart Hypermarket - Industrial Area 5 - Industrial Area - Sharjah",
+      "lat": 25.3266762,
+      "lng": 55.408639199999996,
+      "phone": "050 282 6232",
+      "whatsapp": "+971502826232",
+      "website": "",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=AL%20SAYARA%20AL%20ALMANIA%20AUTO%20MAINT.%20CENTRE%20L.L.C%20S.P%20%28GERMANY%20CAR%20REPAIR%20CENTER%29&query_place_id=ChIJu2T_zapZXz4Rbmkset62u8E",
+      "google_place_id": "ChIJu2T_zapZXz4Rbmkset62u8E",
+      "categories": [
+        "car_repair",
+        "establishment",
+        "point_of_interest",
+        "service"
+      ],
+      "business_type": "workshop",
+      "dealer_for": [],
+      "hours": "",
+      "services": [],
+      "specialties": [
+        {
+          "make": "Land Rover",
+          "models": [],
+          "level": "brand",
+          "confidence": "medium",
+          "evidence": "Range Rover/Jaguar-focused workshop: own site rangerovergarage.net, Industrial Area 5 address",
+          "mentions": 0,
+          "basis": "website",
+          "car_family": "british",
+          "latest_year": 2026
+        }
+      ],
+      "is_specialist": false,
+      "external_ratings": [
+        {
+          "source": "Google",
+          "rating": 4.4,
+          "count": 234,
+          "url": "https://www.google.com/maps/search/?api=1&query=AL%20SAYARA%20AL%20ALMANIA%20AUTO%20MAINT.%20CENTRE%20L.L.C%20S.P%20%28GERMANY%20CAR%20REPAIR%20CENTER%29&query_place_id=ChIJu2T_zapZXz4Rbmkset62u8E",
+          "as_of": "2026-12-08"
+        }
+      ],
+      "external_reviews": [],
+      "review_summary": "",
+      "reviews_analysed": 0,
+      "sources": [
+        {
+          "type": "google_places",
+          "as_of": "2026-12-08",
+          "found_via": "queue"
+        }
+      ],
+      "self_claims": [
+        {
+          "makes": [
+            "Land Rover",
+            "own site rangerovergarage.net"
+          ],
+          "basis": "web listing (census), unverified",
+          "as_of": "2026-12-08"
+        }
+      ],
+      "possible_matches": [],
+      "price_examples": [],
+      "evidence_summary": "",
+      "worth_the_drive": false,
+      "added_by": "data (places_match)",
+      "checked_at": "2026-12-08",
+      "whatsapp_basis": "phone from garage's listing (UAE mobile)",
+      "dubai_lists": false
+    },
+    {
+      "id": "sultan-auto-pro-german-car-workshop-audi-volkswage-5c39",
+      "name": "Sultan Auto Pro - German car workshop Audi, Volkswagen Repair Service Center in Sharjah",
+      "listing_name": "Sultan Auto Pro - German car workshop Audi, Volkswagen Repair Service Center in Sharjah",
+      "emirate": "Sharjah",
+      "area": "Maleha St",
+      "address": "Maleha St - Industrial Areas - industrial area 11 - Sharjah",
+      "lat": 25.3149247,
+      "lng": 55.427921399999995,
+      "phone": "055 229 2077",
+      "whatsapp": "+971552292077",
+      "website": "",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=Sultan%20Auto%20Pro%20-%20German%20car%20workshop%20Audi%2C%20Volkswagen%20Repair%20Service%20Center%20in%20Sharjah&query_place_id=ChIJCaLNkPdbXz4R0xxuGnohQwM",
+      "google_place_id": "ChIJCaLNkPdbXz4R0xxuGnohQwM",
+      "categories": [
+        "car_repair",
+        "establishment",
+        "point_of_interest",
+        "service"
+      ],
+      "business_type": "workshop",
+      "dealer_for": [],
+      "hours": "",
+      "services": [],
+      "specialties": [],
+      "is_specialist": false,
+      "external_ratings": [
+        {
+          "source": "Google",
+          "rating": 4.9,
+          "count": 249,
+          "url": "https://www.google.com/maps/search/?api=1&query=Sultan%20Auto%20Pro%20-%20German%20car%20workshop%20Audi%2C%20Volkswagen%20Repair%20Service%20Center%20in%20Sharjah&query_place_id=ChIJCaLNkPdbXz4R0xxuGnohQwM",
+          "as_of": "2026-12-08"
+        }
+      ],
+      "external_reviews": [],
+      "review_summary": "",
+      "reviews_analysed": 0,
+      "sources": [
+        {
+          "type": "google_places",
+          "as_of": "2026-12-08",
+          "found_via": "queue"
+        }
+      ],
+      "self_claims": [
+        {
+          "makes": [
+            "Audi",
+            "VW",
+            "own site sultanautopro.com"
+          ],
+          "basis": "web listing (census), unverified",
+          "as_of": "2026-12-08"
+        }
+      ],
+      "possible_matches": [],
+      "price_examples": [],
+      "evidence_summary": "",
+      "worth_the_drive": false,
+      "added_by": "data (places_match)",
+      "checked_at": "2026-12-08",
+      "whatsapp_basis": "phone from garage's listing (UAE mobile)",
+      "dubai_lists": false
+    },
+    {
+      "id": "al-kawther-auto-shock-absorber-3f24",
+      "name": "Al kawther auto shock absorber / ورشة الكوثر لتصليح الجامبينات",
+      "listing_name": "Al kawther auto shock absorber / ورشة الكوثر لتصليح الجامبينات",
+      "emirate": "Sharjah",
+      "area": "Industrial Areas",
+      "address": "Dubai - Industrial Areas - Industrial Area - Sharjah",
+      "lat": 25.322917999999998,
+      "lng": 55.405364899999995,
+      "phone": "055 484 5292",
+      "whatsapp": "+971554845292",
+      "website": "",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=Al%20kawther%20auto%20shock%20absorber%20/%20%D9%88%D8%B1%D8%B4%D8%A9%20%D8%A7%D9%84%D9%83%D9%88%D8%AB%D8%B1%20%D9%84%D8%AA%D8%B5%D9%84%D9%8A%D8%AD%20%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%A8%D9%8A%D9%86%D8%A7%D8%AA&query_place_id=ChIJxbCZpldZXz4RavN2k79LnBY",
+      "google_place_id": "ChIJxbCZpldZXz4RavN2k79LnBY",
+      "categories": [
+        "auto_parts_store",
+        "car_repair",
+        "establishment",
+        "point_of_interest",
+        "service",
+        "store"
+      ],
+      "business_type": "workshop",
+      "dealer_for": [],
+      "hours": "",
+      "services": [],
+      "specialties": [],
+      "is_specialist": false,
+      "external_ratings": [
+        {
+          "source": "Google",
+          "rating": 4.5,
+          "count": 136,
+          "url": "https://www.google.com/maps/search/?api=1&query=Al%20kawther%20auto%20shock%20absorber%20/%20%D9%88%D8%B1%D8%B4%D8%A9%20%D8%A7%D9%84%D9%83%D9%88%D8%AB%D8%B1%20%D9%84%D8%AA%D8%B5%D9%84%D9%8A%D8%AD%20%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%A8%D9%8A%D9%86%D8%A7%D8%AA&query_place_id=ChIJxbCZpldZXz4RavN2k79LnBY",
+          "as_of": "2026-12-08"
+        }
+      ],
+      "external_reviews": [],
+      "review_summary": "",
+      "reviews_analysed": 0,
+      "sources": [
+        {
+          "type": "google_places",
+          "as_of": "2026-12-08",
+          "found_via": "queue"
+        }
+      ],
+      "self_claims": [
+        {
+          "makes": [
+            "Porsche",
+            "Land Rover",
+            "reddit 1to43vp owner"
+          ],
+          "basis": "web listing (census), unverified",
+          "as_of": "2026-12-08"
+        }
+      ],
+      "possible_matches": [],
+      "price_examples": [],
+      "evidence_summary": "",
+      "worth_the_drive": false,
+      "added_by": "data (places_match)",
+      "checked_at": "2026-12-08",
+      "whatsapp_basis": "phone from garage's listing (UAE mobile)",
+      "emirate_basis": "coordinates + address (Industrial Area, Sharjah); fixed 2026-12-08"
+    },
+    {
+      "id": "oryx-orama-auto-care-9cd2",
+      "name": "Oryx Orama Auto Care",
+      "listing_name": "Oryx Orama Auto Care",
+      "emirate": "Dubai",
+      "area": "Al Quoz Industrial 3",
+      "address": "6B Street - Al Qouz Ind.third - Al Quoz - Dubai",
+      "lat": 25.1253271,
+      "lng": 55.2114111,
+      "phone": "04 591 9944",
+      "whatsapp": "",
+      "website": "",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=Oryx%20Orama%20Auto%20Care&query_place_id=ChIJB-ACxYVrXz4R_ydDv3nZhNE",
+      "google_place_id": "ChIJB-ACxYVrXz4R_ydDv3nZhNE",
+      "categories": [
+        "car_repair",
+        "establishment",
+        "point_of_interest",
+        "service"
+      ],
+      "business_type": "workshop",
+      "dealer_for": [],
+      "hours": "",
+      "services": [],
+      "specialties": [],
+      "is_specialist": false,
+      "external_ratings": [
+        {
+          "source": "Google",
+          "rating": 4.9,
+          "count": 56,
+          "url": "https://www.google.com/maps/search/?api=1&query=Oryx%20Orama%20Auto%20Care&query_place_id=ChIJB-ACxYVrXz4R_ydDv3nZhNE",
+          "as_of": "2026-12-08"
+        }
+      ],
+      "external_reviews": [],
+      "review_summary": "",
+      "reviews_analysed": 0,
+      "sources": [
+        {
+          "type": "google_places",
+          "as_of": "2026-12-08",
+          "found_via": "queue"
+        }
+      ],
+      "self_claims": [
+        {
+          "makes": [
+            "Nissan Patrol"
+          ],
+          "basis": "web listing (census), unverified",
+          "as_of": "2026-12-08"
+        }
+      ],
+      "possible_matches": [],
+      "price_examples": [],
+      "evidence_summary": "",
+      "worth_the_drive": false,
+      "added_by": "data (places_match)",
+      "checked_at": "2026-12-08"
+    },
+    {
+      "id": "top-level-technical-services-6c42",
+      "name": "Top Level Technical Services",
+      "listing_name": "Top Level Technical Services",
+      "emirate": "Dubai",
+      "area": "Al Quoz Industrial 3",
+      "address": "Warehouse no 2 - 22nd St - Al Qouz Ind.third - Al Quoz - Dubai",
+      "lat": 25.1230694,
+      "lng": 55.221410999999996,
+      "phone": "055 374 7572",
+      "whatsapp": "+971553747572",
+      "website": "",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=Top%20Level%20Technical%20Services&query_place_id=ChIJQaLB0elrXz4Rtgj76rgMEvk",
+      "google_place_id": "ChIJQaLB0elrXz4Rtgj76rgMEvk",
+      "categories": [
+        "establishment",
+        "point_of_interest",
+        "service"
+      ],
+      "business_type": "workshop",
+      "dealer_for": [],
+      "hours": "",
+      "services": [],
+      "specialties": [],
+      "is_specialist": false,
+      "external_ratings": [
+        {
+          "source": "Google",
+          "rating": 5,
+          "count": 1,
+          "url": "https://www.google.com/maps/search/?api=1&query=Top%20Level%20Technical%20Services&query_place_id=ChIJQaLB0elrXz4Rtgj76rgMEvk",
+          "as_of": "2026-12-08"
+        }
+      ],
+      "external_reviews": [],
+      "review_summary": "",
+      "reviews_analysed": 0,
+      "sources": [
+        {
+          "type": "google_places",
+          "as_of": "2026-12-08",
+          "found_via": "queue"
+        }
+      ],
+      "self_claims": [
+        {
+          "makes": [
+            "BMW"
+          ],
+          "basis": "web listing (census), unverified",
+          "as_of": "2026-12-08"
+        }
+      ],
+      "possible_matches": [],
+      "price_examples": [],
+      "evidence_summary": "",
+      "worth_the_drive": false,
+      "added_by": "data (places_match)",
+      "checked_at": "2026-12-08",
+      "whatsapp_basis": "phone from garage's listing (UAE mobile)"
+    },
+    {
+      "id": "astana-specialized-service-for-mercedes-benz-sharj-94c0",
+      "name": "Astana - Specialized Service for Mercedes-Benz, Sharjah",
+      "listing_name": "Astana - Specialized Service for Mercedes-Benz, Sharjah",
+      "emirate": "Sharjah",
+      "area": "Al Sajaa",
+      "address": "Al Sajaa - Emirates Industrial City - Sharjah",
+      "lat": 25.3359179,
+      "lng": 55.6399318,
+      "phone": "06 532 0565",
+      "whatsapp": "",
+      "website": "",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=Astana%20-%20Specialized%20Service%20for%20Mercedes-Benz%2C%20Sharjah&query_place_id=ChIJj8yUSF9ZXz4RZV5CvAQgwSw",
+      "google_place_id": "ChIJj8yUSF9ZXz4RZV5CvAQgwSw",
+      "categories": [
+        "car_repair",
+        "establishment",
+        "point_of_interest",
+        "service"
+      ],
+      "business_type": "workshop",
+      "dealer_for": [],
+      "hours": "",
+      "services": [],
+      "specialties": [
+        {
+          "make": "Mercedes-Benz",
+          "models": [],
+          "level": "brand",
+          "confidence": "medium",
+          "evidence": "Owners on Reddit recommend the Sharjah (Al Sajaa) branch for Mercedes: r/DubaiPetrolHeads v56r0e (Jun 2022, \"they only work on MB cars\"); also r/dubai (2020). Mercedes-only independent (astana-benz.com).",
+          "mentions": 3,
+          "basis": "community+website",
+          "car_family": "german",
+          "latest_year": 2025,
+          "evidence_items": [
+            {
+              "url": "https://www.reddit.com/r/DubaiPetrolHeads/comments/v56r0e/",
+              "date": "2022-06-05",
+              "quote": "Astana service in sharjah, they only work on MB cars",
+              "read": "full",
+              "read_via": "TinyFish fetch_content on www.reddit.com, 10 Dec 2026"
+            },
+            {
+              "url": "https://www.reddit.com/r/DubaiPetrolHeads/comments/1mjecgf/",
+              "date": "2025-08-06",
+              "quote": "go to Astana it’s in sharjah Saja ... they only do Mercedes",
+              "read": "snippet",
+              "read_via": "search snippet only"
+            }
+          ]
+        }
+      ],
+      "is_specialist": false,
+      "external_ratings": [
+        {
+          "source": "Google",
+          "rating": 4.4,
+          "count": 230,
+          "url": "https://www.google.com/maps/search/?api=1&query=Astana%20-%20Specialized%20Service%20for%20Mercedes-Benz%2C%20Sharjah&query_place_id=ChIJj8yUSF9ZXz4RZV5CvAQgwSw",
+          "as_of": "2026-12-09"
+        }
+      ],
+      "external_reviews": [],
+      "review_summary": "",
+      "reviews_analysed": 0,
+      "sources": [
+        {
+          "type": "google_places",
+          "as_of": "2026-12-09",
+          "found_via": "queue"
+        }
+      ],
+      "self_claims": [
+        {
+          "makes": [
+            "Mercedes",
+            "reddit r/dubai hcjcgz + Mercedes-only branch page; Sharjah branch of Dubai astana-28ba"
+          ],
+          "basis": "web listing (census), unverified",
+          "as_of": "2026-12-09"
+        }
+      ],
+      "possible_matches": [],
+      "price_examples": [],
+      "evidence_summary": "",
+      "worth_the_drive": false,
+      "added_by": "data (places_match)",
+      "checked_at": "2026-12-09",
+      "dubai_lists": false
+    },
+    {
+      "id": "amir-mercedes-and-lexus-specialist-6885",
+      "name": "AMIR — Mercedes and lexus specialist",
+      "listing_name": "AMIR — Mercedes and lexus specialist",
+      "emirate": "Sharjah",
+      "area": "Industrial Areas",
+      "address": "Dubai - Industrial Areas - Industrial Area - Sharjah",
+      "lat": 25.325548800000004,
+      "lng": 55.406967599999994,
+      "phone": "055 222 6888",
+      "whatsapp": "+971552226888",
+      "website": "",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=AMIR%20%E2%80%94%20Mercedes%20and%20lexus%20specialist&query_place_id=ChIJzwVv3VlZXz4RGrQ2XPxAaWU",
+      "google_place_id": "ChIJzwVv3VlZXz4RGrQ2XPxAaWU",
+      "categories": [
+        "car_repair",
+        "establishment",
+        "point_of_interest",
+        "service"
+      ],
+      "business_type": "workshop",
+      "dealer_for": [],
+      "hours": "",
+      "services": [],
+      "specialties": [],
+      "is_specialist": false,
+      "external_ratings": [
+        {
+          "source": "Google",
+          "rating": 4.7,
+          "count": 108,
+          "url": "https://www.google.com/maps/search/?api=1&query=AMIR%20%E2%80%94%20Mercedes%20and%20lexus%20specialist&query_place_id=ChIJzwVv3VlZXz4RGrQ2XPxAaWU",
+          "as_of": "2026-12-09"
+        }
+      ],
+      "external_reviews": [],
+      "review_summary": "",
+      "reviews_analysed": 0,
+      "sources": [
+        {
+          "type": "google_places",
+          "as_of": "2026-12-09",
+          "found_via": "queue"
+        }
+      ],
+      "self_claims": [
+        {
+          "makes": [
+            "Mercedes",
+            "Lexus",
+            "listing name"
+          ],
+          "basis": "web listing (census), unverified",
+          "as_of": "2026-12-09"
+        }
+      ],
+      "possible_matches": [],
+      "price_examples": [],
+      "evidence_summary": "",
+      "worth_the_drive": false,
+      "added_by": "data (places_match)",
+      "checked_at": "2026-12-09",
+      "whatsapp_basis": "phone from garage's listing (UAE mobile)",
+      "emirate_basis": "coordinates + address (Industrial Area, Sharjah); fixed 2026-12-09"
+    },
+    {
+      "id": "alseer-auto-garage-fd82",
+      "name": "ALSEER AUTO GARAGE",
+      "listing_name": "ALSEER AUTO GARAGE",
+      "emirate": "Sharjah",
+      "area": "Industrial Area 13",
+      "address": "8C3R+CJ - Industrial Area 13 - Industrial Area - Sharjah",
+      "lat": 25.3036881,
+      "lng": 55.441535599999995,
+      "phone": "052 961 8709",
+      "whatsapp": "+971529618709",
+      "website": "",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=ALSEER%20AUTO%20GARAGE&query_place_id=ChIJFWyZpUNfXz4RsGF6DDhmPHE",
+      "google_place_id": "ChIJFWyZpUNfXz4RsGF6DDhmPHE",
+      "categories": [
+        "car_repair",
+        "establishment",
+        "point_of_interest",
+        "service"
+      ],
+      "business_type": "workshop",
+      "dealer_for": [],
+      "hours": "",
+      "services": [],
+      "specialties": [],
+      "is_specialist": false,
+      "external_ratings": [
+        {
+          "source": "Google",
+          "rating": 4.3,
+          "count": 60,
+          "url": "https://www.google.com/maps/search/?api=1&query=ALSEER%20AUTO%20GARAGE&query_place_id=ChIJFWyZpUNfXz4RsGF6DDhmPHE",
+          "as_of": "2026-12-09"
+        }
+      ],
+      "external_reviews": [],
+      "review_summary": "",
+      "reviews_analysed": 0,
+      "sources": [
+        {
+          "type": "google_places",
+          "as_of": "2026-12-09",
+          "found_via": "queue"
+        }
+      ],
+      "self_claims": [
+        {
+          "makes": [
+            "VW",
+            "instagram",
+            "phone 054 369 6252"
+          ],
+          "basis": "web listing (census), unverified",
+          "as_of": "2026-12-09"
+        }
+      ],
+      "possible_matches": [],
+      "price_examples": [],
+      "evidence_summary": "",
+      "worth_the_drive": false,
+      "added_by": "data (places_match)",
+      "checked_at": "2026-12-09",
+      "whatsapp_basis": "phone from garage's listing (UAE mobile)",
+      "dubai_lists": false
+    },
+    {
+      "id": "deiz-garage-fb2e",
+      "name": "DEIZ GARAGE",
+      "listing_name": "DEIZ GARAGE",
+      "emirate": "Dubai",
+      "area": "Deira",
+      "address": "Showroom 2, Al Roumi building - Al Ittihad Rd - Port Saeed - Deira - Dubai",
+      "lat": 25.2611879,
+      "lng": 55.3347121,
+      "phone": "055 916 0277",
+      "whatsapp": "+971559160277",
+      "website": "",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=DEIZ%20GARAGE&query_place_id=ChIJvViS321dXz4RVOCgEiE1Quo",
+      "google_place_id": "ChIJvViS321dXz4RVOCgEiE1Quo",
+      "categories": [
+        "car_repair",
+        "establishment",
+        "point_of_interest",
+        "service"
+      ],
+      "business_type": "workshop",
+      "dealer_for": [],
+      "hours": "",
+      "services": [],
+      "specialties": [],
+      "is_specialist": false,
+      "external_ratings": [
+        {
+          "source": "Google",
+          "rating": 4.8,
+          "count": 273,
+          "url": "https://www.google.com/maps/search/?api=1&query=DEIZ%20GARAGE&query_place_id=ChIJvViS321dXz4RVOCgEiE1Quo",
+          "as_of": "2026-12-09"
+        }
+      ],
+      "external_reviews": [],
+      "review_summary": "",
+      "reviews_analysed": 0,
+      "sources": [
+        {
+          "type": "google_places",
+          "as_of": "2026-12-09",
+          "found_via": "queue"
+        }
+      ],
+      "self_claims": [
+        {
+          "makes": [
+            "Porsche"
+          ],
+          "basis": "web listing (census), unverified",
+          "as_of": "2026-12-09"
+        }
+      ],
+      "possible_matches": [],
+      "price_examples": [],
+      "evidence_summary": "",
+      "worth_the_drive": false,
+      "added_by": "data (places_match)",
+      "checked_at": "2026-12-09",
+      "whatsapp_basis": "phone from garage's listing (UAE mobile)"
+    },
+    {
+      "id": "gold-service-d54a",
+      "name": "Gold service",
+      "listing_name": "Gold service",
+      "emirate": "Dubai",
+      "area": "Al Quoz Industrial 3",
+      "address": "street - 66 First Al Khail St - opposite of Dubai Driving Center - Al Qouz Ind.third - Al Quoz - Dubai",
+      "lat": 25.125585800000003,
+      "lng": 55.213584499999996,
+      "phone": "050 516 2198",
+      "whatsapp": "+971505162198",
+      "website": "",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=Gold%20service&query_place_id=ChIJ8bWqa3prXz4R9DOjayS7Pcs",
+      "google_place_id": "ChIJ8bWqa3prXz4R9DOjayS7Pcs",
+      "categories": [
+        "car_repair",
+        "establishment",
+        "point_of_interest",
+        "service"
+      ],
+      "business_type": "workshop",
+      "dealer_for": [],
+      "hours": "",
+      "services": [],
+      "specialties": [],
+      "is_specialist": false,
+      "external_ratings": [
+        {
+          "source": "Google",
+          "rating": 3,
+          "count": 2,
+          "url": "https://www.google.com/maps/search/?api=1&query=Gold%20service&query_place_id=ChIJ8bWqa3prXz4R9DOjayS7Pcs",
+          "as_of": "2026-12-09"
+        }
+      ],
+      "external_reviews": [],
+      "review_summary": "",
+      "reviews_analysed": 0,
+      "sources": [
+        {
+          "type": "google_places",
+          "as_of": "2026-12-09",
+          "found_via": "queue"
+        }
+      ],
+      "self_claims": [
+        {
+          "makes": [
+            "Mercedes"
+          ],
+          "basis": "web listing (census), unverified",
+          "as_of": "2026-12-09"
+        }
+      ],
+      "possible_matches": [],
+      "price_examples": [],
+      "evidence_summary": "",
+      "worth_the_drive": false,
+      "added_by": "data (places_match)",
+      "checked_at": "2026-12-09",
+      "whatsapp_basis": "phone from garage's listing (UAE mobile)"
+    },
+    {
+      "id": "-139c",
+      "name": "مركز نجوم بافاريا لصيانة السيارات",
+      "listing_name": "مركز نجوم بافاريا لصيانة السيارات",
+      "emirate": "Sharjah",
+      "area": "شارع غرناطه",
+      "address": "شارع غرناطه - Industrial Areas - Industrial Area - Sharjah",
+      "lat": 25.3245832,
+      "lng": 55.404018699999995,
+      "phone": "050 302 2737",
+      "whatsapp": "+971503022737",
+      "website": "",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B1%D9%83%D8%B2%20%D9%86%D8%AC%D9%88%D9%85%20%D8%A8%D8%A7%D9%81%D8%A7%D8%B1%D9%8A%D8%A7%20%D9%84%D8%B5%D9%8A%D8%A7%D9%86%D8%A9%20%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA&query_place_id=ChIJM0xV6o5ZXz4RaCFYUfnRzc4",
+      "google_place_id": "ChIJM0xV6o5ZXz4RaCFYUfnRzc4",
+      "categories": [
+        "car_repair",
+        "establishment",
+        "point_of_interest",
+        "service"
+      ],
+      "business_type": "workshop",
+      "dealer_for": [],
+      "hours": "",
+      "services": [],
+      "specialties": [],
+      "is_specialist": false,
+      "external_ratings": [
+        {
+          "source": "Google",
+          "rating": 4.6,
+          "count": 9,
+          "url": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B1%D9%83%D8%B2%20%D9%86%D8%AC%D9%88%D9%85%20%D8%A8%D8%A7%D9%81%D8%A7%D8%B1%D9%8A%D8%A7%20%D9%84%D8%B5%D9%8A%D8%A7%D9%86%D8%A9%20%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA&query_place_id=ChIJM0xV6o5ZXz4RaCFYUfnRzc4",
+          "as_of": "2026-12-10"
+        }
+      ],
+      "external_reviews": [],
+      "review_summary": "",
+      "reviews_analysed": 0,
+      "sources": [
+        {
+          "type": "google_places",
+          "as_of": "2026-12-10",
+          "found_via": "queue"
+        }
+      ],
+      "self_claims": [
+        {
+          "makes": [
+            "Mercedes",
+            "mercedesgarage.ae single-make site",
+            "055 576 5548"
+          ],
+          "basis": "web listing (census), unverified",
+          "as_of": "2026-12-10"
+        }
+      ],
+      "possible_matches": [],
+      "price_examples": [],
+      "evidence_summary": "",
+      "worth_the_drive": false,
+      "added_by": "data (places_match)",
+      "checked_at": "2026-12-10",
+      "whatsapp_basis": "phone from garage's listing (UAE mobile)",
+      "dubai_lists": false
+    },
+    {
+      "id": "tareq-al-darari-auto-maint-4541",
+      "name": "Tareq Al Darari Auto Maint",
+      "listing_name": "Tareq Al Darari Auto Maint",
+      "emirate": "Sharjah",
+      "area": "tareq al darari auto maint llc",
+      "address": "tareq al darari auto maint llc - opp. adnoc petrol station - Industrial Area 6 - Industrial Area - Sharjah",
+      "lat": 25.3274014,
+      "lng": 55.4316916,
+      "phone": "050 126 0271",
+      "whatsapp": "+971501260271",
+      "website": "",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=Tareq%20Al%20Darari%20Auto%20Maint&query_place_id=ChIJ0UmyQTFZXz4RLYg4JQJG5oA",
+      "google_place_id": "ChIJ0UmyQTFZXz4RLYg4JQJG5oA",
+      "categories": [
+        "car_dealer",
+        "car_repair",
+        "establishment",
+        "point_of_interest",
+        "service",
+        "store"
+      ],
+      "business_type": "workshop",
+      "dealer_for": [],
+      "hours": "",
+      "services": [],
+      "specialties": [],
+      "is_specialist": false,
+      "external_ratings": [
+        {
+          "source": "Google",
+          "rating": 4.4,
+          "count": 14,
+          "url": "https://www.google.com/maps/search/?api=1&query=Tareq%20Al%20Darari%20Auto%20Maint&query_place_id=ChIJ0UmyQTFZXz4RLYg4JQJG5oA",
+          "as_of": "2026-12-10"
+        }
+      ],
+      "external_reviews": [],
+      "review_summary": "",
+      "reviews_analysed": 0,
+      "sources": [
+        {
+          "type": "google_places",
+          "as_of": "2026-12-10",
+          "found_via": "queue"
+        }
+      ],
+      "self_claims": [
+        {
+          "makes": [
+            "Land Rover",
+            "Range Rover",
+            "darariautomaint.com + listings \"Range Rover specialists\""
+          ],
+          "basis": "web listing (census), unverified",
+          "as_of": "2026-12-10"
+        }
+      ],
+      "possible_matches": [],
+      "price_examples": [],
+      "evidence_summary": "",
+      "worth_the_drive": false,
+      "added_by": "data (places_match)",
+      "checked_at": "2026-12-10",
+      "whatsapp_basis": "phone from garage's listing (UAE mobile)",
+      "dubai_lists": false
+    },
+    {
+      "id": "al-jasser-al-thahabi-auto-maintenance-lexus-for-sp-40f5",
+      "name": "Al Jasser Al Thahabi Auto Maintenance lexus for special work",
+      "listing_name": "Al Jasser Al Thahabi Auto Maintenance lexus for special work",
+      "emirate": "Sharjah",
+      "area": "Industrial Area 10",
+      "address": "8C4F+5H8 - Industrial Area 10 - Area 10 - Sharjah",
+      "lat": 25.3053846,
+      "lng": 55.423934599999995,
+      "phone": "056 829 2280",
+      "whatsapp": "+971568292280",
+      "website": "",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=Al%20Jasser%20Al%20Thahabi%20Auto%20Maintenance%20lexus%20for%20special%20work&query_place_id=ChIJXQl0HgBfXz4R8-3QG4LBR5M",
+      "google_place_id": "ChIJXQl0HgBfXz4R8-3QG4LBR5M",
+      "categories": [
+        "car_repair",
+        "establishment",
+        "point_of_interest",
+        "service"
+      ],
+      "business_type": "workshop",
+      "dealer_for": [],
+      "hours": "",
+      "services": [],
+      "specialties": [],
+      "is_specialist": false,
+      "external_ratings": [
+        {
+          "source": "Google",
+          "rating": 4.6,
+          "count": 26,
+          "url": "https://www.google.com/maps/search/?api=1&query=Al%20Jasser%20Al%20Thahabi%20Auto%20Maintenance%20lexus%20for%20special%20work&query_place_id=ChIJXQl0HgBfXz4R8-3QG4LBR5M",
+          "as_of": "2026-12-10"
+        }
+      ],
+      "external_reviews": [],
+      "review_summary": "",
+      "reviews_analysed": 0,
+      "sources": [
+        {
+          "type": "google_places",
+          "as_of": "2026-12-10",
+          "found_via": "queue"
+        }
+      ],
+      "self_claims": [
+        {
+          "makes": [
+            "Lexus",
+            "listing name",
+            "low"
+          ],
+          "basis": "web listing (census), unverified",
+          "as_of": "2026-12-10"
+        }
+      ],
+      "possible_matches": [],
+      "price_examples": [],
+      "evidence_summary": "",
+      "worth_the_drive": false,
+      "added_by": "data (places_match)",
+      "checked_at": "2026-12-10",
+      "whatsapp_basis": "phone from garage's listing (UAE mobile)",
+      "dubai_lists": false
+    },
+    {
+      "id": "magic-mirror-auto-repair-workshop-fce2",
+      "name": "Magic Mirror Auto Repair Workshop",
+      "listing_name": "Magic Mirror Auto Repair Workshop",
+      "emirate": "Dubai",
+      "area": "Al Quoz Industrial 3",
+      "address": "49 4th St - Al Qouz Ind.third - Al Quoz - Dubai",
+      "lat": 25.129420600000003,
+      "lng": 55.214168199999996,
+      "phone": "055 564 4281",
+      "whatsapp": "+971555644281",
+      "website": "",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=Magic%20Mirror%20Auto%20Repair%20Workshop&query_place_id=ChIJByKe8u5rXz4RhM4o4tDimkk",
+      "google_place_id": "ChIJByKe8u5rXz4RhM4o4tDimkk",
+      "categories": [
+        "car_repair",
+        "car_wash",
+        "establishment",
+        "point_of_interest",
+        "service"
+      ],
+      "business_type": "workshop",
+      "dealer_for": [],
+      "hours": "",
+      "services": [],
+      "specialties": [],
+      "is_specialist": false,
+      "external_ratings": [
+        {
+          "source": "Google",
+          "rating": 4.8,
+          "count": 48,
+          "url": "https://www.google.com/maps/search/?api=1&query=Magic%20Mirror%20Auto%20Repair%20Workshop&query_place_id=ChIJByKe8u5rXz4RhM4o4tDimkk",
+          "as_of": "2026-12-10"
+        }
+      ],
+      "external_reviews": [],
+      "review_summary": "",
+      "reviews_analysed": 0,
+      "sources": [
+        {
+          "type": "google_places",
+          "as_of": "2026-12-10",
+          "found_via": "queue"
+        }
+      ],
+      "self_claims": [
+        {
+          "makes": [
+            "Alfa Romeo",
+            "magicmirrorautos.com",
+            "Giulia page"
+          ],
+          "basis": "web listing (census), unverified",
+          "as_of": "2026-12-10"
+        }
+      ],
+      "possible_matches": [],
+      "price_examples": [],
+      "evidence_summary": "",
+      "worth_the_drive": false,
+      "added_by": "data (places_match)",
+      "checked_at": "2026-12-10",
       "whatsapp_basis": "phone from garage's listing (UAE mobile)"
     }
   ],

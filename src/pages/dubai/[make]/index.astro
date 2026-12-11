@@ -3,6 +3,7 @@ import ListPage from "../../../components/ListPage.astro";
 import PRICE_TABLES from "../../../content/price-tables.json";
 import { GUIDES, guideFor } from "../../../lib/guides.js";
 import { CATALOG } from "../../../lib/catalog.js";
+import { sharjahFor } from "../../../lib/sharjah.js";
 import { BRANDS, commonProblems, intro, isIndexable, splitBrand, dealerPrices, DEALER_NOTES, brandAnswer } from "../../../lib/data.js";
 export function getStaticPaths() {
   return BRANDS.map((b) => ({ params: { make: b.slug }, props: { b } }));
@@ -17,6 +18,8 @@ const modelChips = [...b.models].sort((x, y) => y.evidenceCount - x.evidenceCoun
   .map((m) => ({ model: m.model, url: `/dubai/${b.slug}/${m.slug}/`,
     codes: [...new Set(CATALOG.filter((c) => c.make === b.make && c.code && !c.classic && lc(c.model) === lc(m.model)).map((c) => c.code))].slice(0, 3).join("/") }));
 const related = [
+  // Omar 10 Dec: link a Sharjah page only where it exists (3+ evidenced Sharjah garages).
+  ...(sharjahFor(b.slug) ? [{ name: `${b.make} garages in Sharjah`, url: `/sharjah/${b.slug}/` }] : []),
   ...GUIDES.filter((x) => x.make === b.slug && x.live).map((x) => ({ name: x.model ? `${(b.models.find((m) => m.slug === x.model) || { model: x.model }).model} costs` : `${b.make} costs`, url: x.url })),
   ...b.models.map((m) => ({ name: `${b.make} ${m.model}`, url: `/dubai/${b.slug}/${m.slug}/` })),
   ...BRANDS.filter((x) => x.slug !== b.slug).slice(0, 8).map((x) => ({ name: `${x.make} specialists`, url: `/dubai/${x.slug}/` })),

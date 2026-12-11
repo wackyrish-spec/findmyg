@@ -105,6 +105,8 @@ function norm(g) {
       cardEvidence: cardEvidence(s.evidence),
       mentions: s.mentions || 0,
       basis: s.basis || "",
+      // Year of the newest owner evidence read in full (Daniel 10 Dec: snippets don't count); null when none is recorded.
+      readYear: Array.isArray(s.evidence_items) ? Math.max(0, ...s.evidence_items.filter((i) => i && i.read === "full").map((i) => Number(String(i.date || "").slice(0, 4)) || 0)) || 0 : null,
     }))
     .sort((a, b) => b.conf - a.conf || b.mentions - a.mentions);
   const real = (s) => /reviews|community|founder/.test(s.basis) && s.conf >= 2;
