@@ -17,7 +17,7 @@ review_by: 31 Dec 2026 (the dealer prices are a Q4 2026 promo that ends then)
 <div class="tbl gtbl sabox"><table class="sad"><thead><tr><th></th><th>958, 2011 to 2017</th><th>9Y0, 2018 on</th></tr></thead><tbody>
 <tr><td>Dealer minor service</td><td>from AED 1,590</td><td>from AED 1,960</td></tr>
 <tr><td>Dealer oil service</td><td>from AED 1,098</td><td>from AED 1,220</td></tr>
-<tr><td>Independent specialist, minor service</td><td>AED 814 to 1,575, depending on engine (Cayenne, S/GTS, Turbo)</td><td>same garages, same range</td></tr>
+<tr><td>Independent specialist, minor service</td><td colspan="2">AED 814 to 1,575 for both generations, depending on engine (Cayenne, S/GTS, Turbo)</td></tr>
 </tbody></table><div class="sam">
 <div class="samc"><b>Dealer minor service</b><span>958 · from AED 1,590</span><span>9Y0 · from AED 1,960</span></div>
 <div class="samc"><b>Dealer oil service</b><span>958 · from AED 1,098</span><span>9Y0 · from AED 1,220</span></div>
