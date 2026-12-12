@@ -16,6 +16,8 @@ review_by: 31 Dec 2026 (the dealer prices are a Q4 2026 promo that ends then)
 
 **Got a dealer quote?** [Check it here](/check-a-quote/) against what independents publish and what other owners paid.
 
+Looking for a garage? See the [Porsche specialists in Dubai](/dubai/porsche/).
+
 ## Minor service
 
 | Garage | Model | Price (AED) | Source |

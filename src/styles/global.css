@@ -625,3 +625,4 @@ footer .flinks .linkbtn{color:inherit;font-size:inherit}
 /* Cayenne guide short-answer box (Yuki 11 Dec): table from 600px, stacked cards below. */
 .sabox .sam{display:none}
 @media (max-width:599px){.sabox .sad{display:none}.sabox .sam{display:block}.sabox .samc{border:1px solid var(--line,#e5e5e5);border-radius:10px;padding:6px 10px;margin:0 0 6px;line-height:1.35}.sabox .samc b{display:block;font-size:14px}.sabox .samc span{display:inline-block;font-size:14px;margin-right:10px}}
+.costline{margin:12px 0 0;font-size:15px;line-height:1.5}

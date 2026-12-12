@@ -10,7 +10,7 @@ import { DATA_UPDATED, fmtDate, basisCounts } from "../lib/data.js";
 const {
   title, description, h1, lead, introText = null, garages, make = null, model = null,
   noindex, crumbs = [], related = [], pathKey, ogImage, makeFilter = [], dvi = [], dviNote = null, modelChips = [], problems = [], owners = null, faq = [], answer = null,
-  priceTable = null, notes = null, evidNotes = null, outside = [], others = [], othersLabel = "Also in Dubai, no reviews for your car yet", dealers = [], dealerPrices = [], dealerNote = null, updated = null,
+  priceTable = null, notes = null, evidNotes = null, outside = [], others = [], othersLabel = "Also in Dubai, no reviews for your car yet", dealers = [], dealerPrices = [], dealerNote = null, updated = null, costLinks = null,
 } = Astro.props;
 // A page can pass its own data date (Sharjah: the newest check of its garages); else the site-wide one.
 const UPD = updated && updated > DATA_UPDATED ? updated : DATA_UPDATED;
@@ -64,6 +64,7 @@ const faqLd = faq.length ? { "@context": "https://schema.org", "@type": "FAQPage
           {modelChips.map((c) => <a class="pill" href={c.url} data-pickmodel={c.model} data-make={make}>{c.model}{c.codes && <span class="muted"> {c.codes}</span>}</a>)}
         </nav>
       )}
+      {costLinks && <p class="costline"><b>{costLinks.label}</b> {costLinks.links.map((l, i) => <>{i > 0 && " · "}<a href={l.url} data-track="costline">{l.name}</a></>)}</p>}
       <div class="resort" id="resort" hidden></div>
     </div></div>
     {/* Daniel 3 Dec: says how splitBrand() orders the list (badge tier, then owner discussions, then review mentions). Yuki: wording + 16px top margin. */}

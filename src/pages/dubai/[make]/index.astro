@@ -17,10 +17,22 @@ const lc = (x) => String(x || "").toLowerCase();
 const modelChips = [...b.models].sort((x, y) => y.evidenceCount - x.evidenceCount || y.garages.length - x.garages.length).slice(0, 12)
   .map((m) => ({ model: m.model, url: `/dubai/${b.slug}/${m.slug}/`,
     codes: [...new Set(CATALOG.filter((c) => c.make === b.make && c.code && !c.classic && lc(c.model) === lc(m.model)).map((c) => c.code))].slice(0, 3).join("/") }));
+// A guide's model name: the hub model where one exists, else its slug in title case (Macan has no hub page; was "macan costs").
+const tc = (slug) => String(slug).split("-").map((w) => w.charAt(0).toUpperCase() + w.slice(1)).join(" ");
+const modelName = (slug) => (b.models.find((m) => m.slug === slug) || { model: tc(slug) }).model;
+const live = GUIDES.filter((x) => x.make === b.slug && x.live && !x.service && !x.hub);
+// Karim 12 Dec (Porsche only for now): the cost guides in one line above the first card.
+const COSTLINE = new Set(["porsche"]);
+const costLinks = COSTLINE.has(b.slug) && live.length ? {
+  label: `${b.make} service costs in Dubai:`,
+  links: [...live.filter((x) => !x.model).map((x) => ({ name: `all ${b.make} models`, url: x.url })),
+    ...live.filter((x) => x.model).map((x) => ({ name: modelName(x.model), url: x.url })),
+    { name: "dealer vs independent price index", url: "/dubai/service-price-index/" }],
+} : null;
 const related = [
   // Omar 10 Dec: link a Sharjah page only where it exists (3+ evidenced Sharjah garages).
   ...(sharjahFor(b.slug) ? [{ name: `${b.make} garages in Sharjah`, url: `/sharjah/${b.slug}/` }] : []),
-  ...GUIDES.filter((x) => x.make === b.slug && x.live).map((x) => ({ name: x.model ? `${(b.models.find((m) => m.slug === x.model) || { model: x.model }).model} costs` : `${b.make} costs`, url: x.url })),
+  ...GUIDES.filter((x) => x.make === b.slug && x.live).map((x) => ({ name: x.model ? `${modelName(x.model)} costs` : `${b.make} costs`, url: x.url })),
   ...b.models.map((m) => ({ name: `${b.make} ${m.model}`, url: `/dubai/${b.slug}/${m.slug}/` })),
   ...BRANDS.filter((x) => x.slug !== b.slug).slice(0, 8).map((x) => ({ name: `${x.make} specialists`, url: `/dubai/${x.slug}/` })),
 ];
@@ -43,6 +55,7 @@ const related = [
   dealerNote={DEALER_NOTES[b.slug]}
   make={b.make}
   modelChips={modelChips}
+  costLinks={costLinks}
   problems={commonProblems(b.garages, b.make)}
   ogImage={`/og/dubai/${b.slug}.png`}
   noindex={!isIndexable(key, b.evidenceCount)}
