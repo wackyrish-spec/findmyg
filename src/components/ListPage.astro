@@ -64,7 +64,6 @@ const faqLd = faq.length ? { "@context": "https://schema.org", "@type": "FAQPage
           {modelChips.map((c) => <a class="pill" href={c.url} data-pickmodel={c.model} data-make={make}>{c.model}{c.codes && <span class="muted"> {c.codes}</span>}</a>)}
         </nav>
       )}
-      {costLinks && <p class="costline"><b>{costLinks.label}</b> {costLinks.links.map((l, i) => <>{i > 0 && " · "}<a href={l.url} data-track="costline">{l.name}</a></>)}</p>}
       <div class="resort" id="resort" hidden></div>
     </div></div>
     {/* Daniel 3 Dec: says how splitBrand() orders the list (badge tier, then owner discussions, then review mentions). Yuki: wording + 16px top margin. */}
@@ -85,6 +84,8 @@ const faqLd = faq.length ? { "@context": "https://schema.org", "@type": "FAQPage
             {priceTable.notes?.map((n) => <p class="muted" style="font-size:13px;margin:8px 0 0">{n}</p>)}
             <p class="muted" style="font-size:13px;margin:8px 0 0">{priceTable.caveat} <a href="/check-a-quote/">Check a quote</a></p>
             <p class="muted" style="font-size:12px;margin:8px 0 0">Sources: {priceTable.sources.map((x, k) => <>{k > 0 && " · "}<a href={x.url} target="_blank" rel="noopener nofollow">{x.label}</a></>)}</p>
+            {/* Karim 12 Dec, moved here by Daniel (cards stay above 640px on phones): the brand's cost guides next to its price table. */}
+            {costLinks && <p class="costline"><b>{costLinks.label}</b> {costLinks.links.map((l, i) => <>{i > 0 && " · "}<a href={l.url} data-track="costline">{l.name}</a></>)}</p>}
           </section>
         )}
       </>)}
