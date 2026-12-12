@@ -74,6 +74,10 @@ const faqLd = faq.length ? { "@context": "https://schema.org", "@type": "FAQPage
       {garages.map((g, i) => <>
         <GarageCard g={g} make={make} model={model} note={notes?.[g.slug]} evid={evidNotes?.[g.slug]} />
         {/* Daniel 3 Dec: the price table sits after the 3rd card (or after the last if fewer); site.js keeps it there after a re-sort. */}
+        {/* Daniel 12 Dec: when the dealer table expires, the costs line stays on its own in the same spot. */}
+        {!priceTable && costLinks && i === Math.min(2, garages.length - 1) && (
+          <section class="card panel ptbl" id="prices"><p class="costline" style="margin:0"><b>{costLinks.label}</b> {costLinks.links.map((l, k) => <>{k > 0 && " · "}<a href={l.url} data-track="costline">{l.name}</a></>)}</p></section>
+        )}
         {priceTable && i === Math.min(2, garages.length - 1) && (
           <section class="card panel ptbl" id="prices">
             <h2>{priceTable.heading}</h2>
