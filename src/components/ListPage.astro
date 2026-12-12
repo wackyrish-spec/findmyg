@@ -10,7 +10,7 @@ import { DATA_UPDATED, fmtDate, basisCounts } from "../lib/data.js";
 const {
   title, description, h1, lead, introText = null, garages, make = null, model = null,
   noindex, crumbs = [], related = [], pathKey, ogImage, makeFilter = [], dvi = [], dviNote = null, modelChips = [], problems = [], owners = null, faq = [], answer = null,
-  priceTable = null, notes = null, evidNotes = null, outside = [], others = [], othersLabel = "Also in Dubai, no reviews for your car yet", dealers = [], dealerPrices = [], dealerNote = null, updated = null,
+  priceTable = null, notes = null, evidNotes = null, outside = [], others = [], othersLabel = "Also in Dubai, no reviews for your car yet", dealers = [], dealerPrices = [], dealerNote = null, updated = null, costLinks = null,
 } = Astro.props;
 // A page can pass its own data date (Sharjah: the newest check of its garages); else the site-wide one.
 const UPD = updated && updated > DATA_UPDATED ? updated : DATA_UPDATED;
@@ -74,6 +74,10 @@ const faqLd = faq.length ? { "@context": "https://schema.org", "@type": "FAQPage
       {garages.map((g, i) => <>
         <GarageCard g={g} make={make} model={model} note={notes?.[g.slug]} evid={evidNotes?.[g.slug]} />
         {/* Daniel 3 Dec: the price table sits after the 3rd card (or after the last if fewer); site.js keeps it there after a re-sort. */}
+        {/* Daniel 12 Dec: when the dealer table expires, the costs line stays on its own in the same spot. */}
+        {!priceTable && costLinks && i === Math.min(2, garages.length - 1) && (
+          <section class="card panel ptbl" id="prices"><p class="costline" style="margin:0"><b>{costLinks.label}</b> {costLinks.links.map((l, k) => <>{k > 0 && " · "}<a href={l.url} data-track="costline">{l.name}</a></>)}</p></section>
+        )}
         {priceTable && i === Math.min(2, garages.length - 1) && (
           <section class="card panel ptbl" id="prices">
             <h2>{priceTable.heading}</h2>
@@ -84,6 +88,8 @@ const faqLd = faq.length ? { "@context": "https://schema.org", "@type": "FAQPage
             {priceTable.notes?.map((n) => <p class="muted" style="font-size:13px;margin:8px 0 0">{n}</p>)}
             <p class="muted" style="font-size:13px;margin:8px 0 0">{priceTable.caveat} <a href="/check-a-quote/">Check a quote</a></p>
             <p class="muted" style="font-size:12px;margin:8px 0 0">Sources: {priceTable.sources.map((x, k) => <>{k > 0 && " · "}<a href={x.url} target="_blank" rel="noopener nofollow">{x.label}</a></>)}</p>
+            {/* Karim 12 Dec, moved here by Daniel (cards stay above 640px on phones): the brand's cost guides next to its price table. */}
+            {costLinks && <p class="costline"><b>{costLinks.label}</b> {costLinks.links.map((l, i) => <>{i > 0 && " · "}<a href={l.url} data-track="costline">{l.name}</a></>)}</p>}
           </section>
         )}
       </>)}

@@ -35,7 +35,7 @@ const fmt = (d) => new Date(d).toLocaleDateString("en-GB", { day: "numeric", mon
     <h2 id="kf-h">Key facts</h2>
     <ul>
       {facts.map((f) => (
-        <li>{f.text}{f.src && <span class="kf-src"> Source: {f.url ? <a href={f.url} rel={f.url.startsWith("/") ? undefined : "nofollow noopener"}>{f.src}</a> : f.src}.</span>}</li>
+        <li>{f.text}{f.link && <> <a href={f.link.url} data-track="kflink">{f.link.label}</a></>}{f.src && <span class="kf-src"> Source: {f.url ? <a href={f.url} rel={f.url.startsWith("/") ? undefined : "nofollow noopener"}>{f.src}</a> : f.src}.</span>}</li>
       ))}
     </ul>
     {cta && <p class="kf-cta"><a href={cta.href} data-track="quote">{cta.label} ›</a></p>}
