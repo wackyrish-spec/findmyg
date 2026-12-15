@@ -2,17 +2,17 @@
 slug: bmw-service-cost
 url: /dubai/bmw/service-cost/
 title: "BMW service cost in Dubai: independent garage prices"
-description: "BMW minor service, front brake pads and AC re-gas in Dubai: what independent garages publish, from AED 249. BMW dealers don't publish prices. Sources and dates shown."
+description: "BMW minor and major service, front brake pads and AC re-gas in Dubai: what independent garages publish, from AED 249. BMW dealers don't publish prices. Sources and dates shown."
 h1: "BMW service cost in Dubai: what independent garages charge"
-status: approved by Marketer and SEO (Rapido rows added and checked against CSV, 17 Nov 2026)
-data_source: data/price-benchmarks.csv (BMW rows as of 10 Nov 2026)
+status: approved by Marketer and SEO (Rapido rows 17 Nov; JAD, Britfix X5, Service Drive and Gomaa rows added 15 Dec 2026)
+data_source: data/price-benchmarks.csv (BMW rows as of 10 Nov to 11 Dec 2026)
 links_to: /dubai/bmw/, /dubai/problem/ac-not-cold/, /check-a-quote/
 schema: Article + FAQPage (3 FAQs below); no Review/AggregateRating markup
-updated: "2026-11-17"
+updated: "2026-12-15"
 review_by: 28 Feb 2027, or sooner if Data finds a dealer price (then switch the title to "dealer vs independent")
 ---
 
-**Short answer:** independent garages in Dubai publish a BMW minor service (oil, filter and checks) at about AED 250 to 890, depending on the garage, the engine and what's included. One garage also publishes a major service at AED 1,470 to 1,733 (4-cylinder) and AED 2,100 to 2,310 (6-cylinder), including VAT. Front brake pads, fitted, run about AED 200 to 715 per axle, and an AC re-gas about AED 150 to 700. BMW dealers in the UAE don't publish service prices, so the only way to compare with the dealer is to get their quote in writing and set it next to these.
+**Short answer:** independent garages in Dubai publish a BMW minor service (oil, filter and checks) at about AED 250 to 1,800, depending on the garage, the engine and what's included; the top of that range is one garage's X5 / X6 price. A major service is published at about AED 1,300 to 2,550 including VAT, and what's in it varies a lot between garages. Front brake pads, fitted, run about AED 200 to 715 per axle, and an AC re-gas about AED 150 to 700. BMW dealers in the UAE don't publish service prices, so the only way to compare with the dealer is to get their quote in writing and set it next to these.
 
 **Got a dealer quote?** [Check it here](/check-a-quote/) against what independents publish and what other owners paid.
 
@@ -23,13 +23,28 @@ review_by: 28 Feb 2027, or sooner if Data finds a dealer price (then switch the 
 | iTyreCare, Al Quoz | BMW Longlife oil, oil filter, fluid top-ups, service reset | from 249, VAT not stated | [Garage's own page](https://www.ityrecare.com/bmw-repair-dubai) |
 | Golden Horse, Al Quoz 3 | Engine oil and filters | from 300, VAT not stated | [Garage's own page](https://golden-horse.ae/services/bmw/bmw-oil-change/) |
 | AMF Auto Services (BMWGarage.ae), Al Quoz 4 | Oil and filter service, engines up to 5 litres | 473 to 578, incl. VAT | [Garage's own price page](https://bmwgarage.ae/bmw-maintenance-cost-uae/) |
-| AMF Auto Services (BMWGarage.ae) | 520i minor service | from 749, VAT not stated | [Garage's own price page](https://bmwgarage.ae/bmw-maintenance-cost-uae/) |
 | Rapido Garage | 320i / 330i (4-cylinder) minor service | 683 to 840, incl. VAT | [Garage's own price list](https://rapidogarage.com/rapido-garage-detailed-price-list/) |
 | Rapido Garage | 540i / X5 40i (6-cylinder) minor service | 740 to 893, incl. VAT | [Garage's own price list](https://rapidogarage.com/rapido-garage-detailed-price-list/) |
+| AMF Auto Services (BMWGarage.ae) | 520i minor service | from 749, VAT not stated | [Garage's own price page](https://bmwgarage.ae/bmw-maintenance-cost-uae/) |
+| Britfix, Al Quoz 4 | X5 (6-cylinder or V8) minor service, genuine BMW filters | 750 to 950, VAT not stated | [Garage's own page](https://britfix.ae/brands/bmw/major-service) |
+| JAD Garage | X5 / X6 minor service: oil, filter, inspection | 1,200 to 1,800, VAT not stated | [Garage's own page](https://jadgarage.com/blog/bmw-service-cost-in-dubai-condition-based-servicing-explained) |
 
-*Prices checked 10 to 13 Nov 2026. "From" is the garage's starting price.*
+*Prices checked 10 Nov to 3 Dec 2026. "From" is the garage's starting price.*
 
 **Why the spread is so wide:** an oil change and a proper minor service aren't the same job. The cheaper prices are usually oil and filter only. A full minor service on a BMW should also reset the service indicator (CBS) with BMW software and include a scan for stored faults. Ask which oil is used (it should meet BMW Longlife spec), which filters are included, and whether VAT is included.
+
+## Major service
+
+| Garage | What's included | Price (AED) | Source |
+|---|---|---|---|
+| Service Drive | Any BMW: inspection and diagnosis, oil and filter, fluids, battery and electrical check, transmission check | 1,299 to 1,899, incl. VAT | [Garage's own page](https://servicedrive.ae/services/repairs-and-servicing/major-service) |
+| Rapido Garage | 320i / 330i (4-cylinder) major service, all filters | 1,470 to 1,733, incl. VAT | [Garage's own price list](https://rapidogarage.com/rapido-garage-detailed-price-list/) |
+| Rapido Garage | 540i / X5 40i (6-cylinder) major service, all filters | 2,100 to 2,310, incl. VAT | [Garage's own price list](https://rapidogarage.com/rapido-garage-detailed-price-list/) |
+| Gomaa Garage | Any BMW: original oil; oil, air and AC filters; spark plugs, drive belt, rear brake pads and sensor, disc skimming, coolant, AC gas refill, throttle and injector cleaning, diagnosis, reset, wash | 2,549, incl. VAT | [Garage's own page](https://gomaagarage.ae/offers/major-service-package) |
+
+*Prices checked 13 Nov to 11 Dec 2026.*
+
+A "major service" means different things at different garages. The higher prices usually include spark plugs, brake parts or a coolant change, so compare the item lists, not just the totals.
 
 ## Front brake pads (per axle, fitted)
 
@@ -68,7 +83,7 @@ See the [BMW garages owners trust](/dubai/bmw/), or [check a quote you've been g
 ## FAQ
 
 **How much is a BMW service in Dubai?**
-Independent garages publish a BMW minor service at about AED 250 to 890, depending on the garage and what's included (garage price pages, Nov 2026). BMW dealers in the UAE don't publish service prices.
+Independent garages publish a BMW minor service at about AED 250 to 1,800, depending on the garage, the model and what's included, and a major service at about AED 1,300 to 2,550 including VAT (garage price pages, Nov to Dec 2026). BMW dealers in the UAE don't publish service prices.
 
 **How much do BMW brake pads cost in Dubai?**
 Front pads, fitted, are published at about AED 200 to 715 per axle at independent garages, depending on the model and whether genuine or aftermarket pads are used. Discs and wear sensors are usually extra.
