@@ -175,8 +175,8 @@
         "text": "{answer}"
       },
       {
-        "text": "BMW minor service at independents: about AED 250 to 890, depending on the garage and engine.",
-        "src": "garages' own price lists, 10 to 25 Nov",
+        "text": "BMW minor service at independents: about AED 250 to 1,800, depending on the garage and model.",
+        "src": "garages' own price lists, 10 Nov to 3 Dec",
         "url": "/dubai/bmw/service-cost/"
       },
       {
@@ -191,13 +191,12 @@
   "/dubai/bmw/service-cost/": {
     "facts": [
       {
-        "text": "BMW minor service (oil, filter, checks) at Dubai independents: about AED 250 to 890.",
-        "src": "garages' own price lists, checked Nov 2026"
+        "text": "BMW minor service (oil, filter, checks) at Dubai independents: about AED 250 to 1,800.",
+        "src": "garages' own price lists, checked Nov to Dec 2026"
       },
       {
-        "text": "Major service: AED 1,470 to 1,733 (4-cylinder) and AED 2,100 to 2,310 (6-cylinder) including VAT, at the one garage that publishes it.",
-        "src": "Rapido Garage website, 13 Nov",
-        "url": "https://rapidogarage.com/"
+        "text": "Major service: about AED 1,300 to 2,550 including VAT, at the three garages that publish it.",
+        "src": "Service Drive, Rapido Garage and Gomaa Garage price lists, 13 Nov to 11 Dec"
       },
       {
         "text": "BMW dealers in Dubai don't publish service prices."
