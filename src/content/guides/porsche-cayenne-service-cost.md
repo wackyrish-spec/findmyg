@@ -2,13 +2,13 @@
 slug: porsche-cayenne-service-cost
 url: /dubai/porsche/cayenne/service-cost/
 title: "Porsche Cayenne maintenance cost in Dubai: 958 and 9Y0"
-description: "Porsche Cayenne maintenance cost in Dubai for the 958 and 9Y0: dealer minor service from AED 1,590, independents from AED 814. Sources and dates shown."
+description: "Porsche Cayenne maintenance cost in Dubai for the 958 and 9Y0: dealer minor service from AED 1,590, independents from AED 998. Sources and dates shown."
 h1: "Porsche Cayenne maintenance cost in Dubai: dealer vs independent"
 status: approved by PM 2026-11-25
-data_source: data/price-benchmarks.csv (rows as of 6 Nov to 10 Dec 2026)
+data_source: data/price-benchmarks.csv (rows as of 6 Nov to 17 Dec 2026)
 links_to: /dubai/porsche/cayenne/, /dubai/porsche/cayenne/issues/, /check-a-quote/
 schema: Article + FAQPage (4 FAQs below); no Review/AggregateRating markup on this page
-updated: "2026-12-11"
+updated: "2026-12-17"
 review_by: 31 Dec 2026 (the dealer prices are a Q4 2026 promo that ends then)
 ---
 
@@ -17,15 +17,15 @@ review_by: 31 Dec 2026 (the dealer prices are a Q4 2026 promo that ends then)
 <div class="tbl gtbl sabox"><table class="sad"><thead><tr><th></th><th>958, 2011 to 2017</th><th>9Y0, 2018 on</th></tr></thead><tbody>
 <tr><td>Dealer minor service</td><td>from AED 1,590</td><td>from AED 1,960</td></tr>
 <tr><td>Dealer oil service</td><td>from AED 1,098</td><td>from AED 1,220</td></tr>
-<tr><td>Independent specialist, minor service</td><td colspan="2">AED 814 to 1,575 for both generations, depending on engine (Cayenne, S/GTS, Turbo)</td></tr>
+<tr><td>Independent specialist, minor service</td><td colspan="2">AED 998 to 1,670 for both generations, depending on engine (Cayenne, S/GTS, Turbo)</td></tr>
 </tbody></table><div class="sam">
 <div class="samc"><b>Dealer minor service</b><span>958 · from AED 1,590</span><span>9Y0 · from AED 1,960</span></div>
 <div class="samc"><b>Dealer oil service</b><span>958 · from AED 1,098</span><span>9Y0 · from AED 1,220</span></div>
-<div class="samc"><b>Independent specialist, minor service</b><span>AED 814 to 1,575 for both generations, depending on engine (Cayenne, S/GTS, Turbo)</span></div>
+<div class="samc"><b>Independent specialist, minor service</b><span>AED 998 to 1,670 for both generations, depending on engine (Cayenne, S/GTS, Turbo)</span></div>
 </div></div>
 <p class="tmore">Paid something different? <a href="#paid">Add it</a>.</p>
 
-The dealer prices are Q4 2026 promo starting prices, including VAT, and the promo ends 31 Dec 2026. Independent prices are the garages' own published menus, and most don't state VAT. Independent menus aren't split by generation. A major service, priced for any Porsche, runs AED 799 to 4,009 at independents. The dealer doesn't publish one.
+The dealer prices are Q4 2026 promo starting prices, including VAT, and the promo ends 31 Dec 2026. Independent prices are the garages' own published menus, and some don't state VAT. Independent menus aren't split by generation. A major service, priced for any Porsche, runs AED 799 to 4,009 at independents. The dealer doesn't publish one.
 
 How often you'll pay this depends on your car's service interval: check the service booklet or the indicator on the dash, and ask what's due at your mileage.
 
@@ -35,12 +35,12 @@ How often you'll pay this depends on your car's service interval: check the serv
 
 | Job | Dealer, 958 (2011 to 2017) | Dealer, 9Y0 (2018 on) | Independent |
 |---|---|---|---|
-| Minor service | from AED 1,590 | from AED 1,960 | AED 814 to 1,575 (one garage lists 699 for any Porsche) |
+| Minor service | from AED 1,590 | from AED 1,960 | AED 998 to 1,670 (one garage lists 699 for any Porsche) |
 | Oil service | from AED 1,098 | from AED 1,220 | AED 210, likely labour only, oil extra (one garage) |
 | Brakes | from AED 1,738 (contents not stated) | from AED 2,182 (contents not stated) | Cayenne front pads AED 800 to 1,400 per axle (Britfix) |
 | Major service | not published | not published | AED 799 to 4,009 (prices listed for any Porsche) |
 
-*Dealer prices are starting prices including VAT, from the dealer's Q4 2026 promo, which ends 31 Dec 2026. Independent prices are published by the garages, and most don't state VAT. Each row's sources are in the sections below.*
+*Dealer prices are starting prices including VAT, from the dealer's Q4 2026 promo, which ends 31 Dec 2026. Independent prices are published by the garages, and some don't state VAT. Each row's sources are in the sections below.*
 
 Out of warranty, you usually don't have to pay dealer prices. Here's what the published numbers say, where they came from, and what to check before you book.
 
@@ -52,11 +52,11 @@ A minor service here means engine oil, oil filter and the basic checks. Some pac
 |---|---|---|---|
 | Porsche Service Centre, Al Quoz (dealer) | 958 (2011–17) | 1,590 starting price, incl. VAT | [Dealer Q4 2026 service promo](https://dealer.porsche.com/ae/dubai/en-GB/Service-Promo-Q4_2026) |
 | Porsche Service Centre, Al Quoz (dealer) | 9Y0 (2018 on) | 1,960 starting price, incl. VAT | [Dealer Q4 2026 service promo](https://dealer.porsche.com/ae/dubai/en-GB/Service-Promo-Q4_2026) |
-| Deutsche Technik (independent) | Cayenne / S, GTS / Turbo | 814 / 1,067 / 1,144, VAT not stated | [Garage's own price list](https://dtservicecentre.com/porsche-service-cost-dubai/) |
 | AMF Auto Services, PorscheGarage.ae (independent) | Cayenne GTS | 998 to 1,575, incl. VAT | [Garage's own price list](https://porschegarage.ae/cayenne/gts/) |
+| Deutsche Technik (independent) | Cayenne / S, GTS / Turbo | 1,030 / 1,125 to 1,345 / 1,670, incl. VAT | [Garage's own price list](https://dtservicecentre.com/porsche-service-cost-dubai/) |
 | PRO.CTO (independent) | Any Porsche | from 699, oil + filter + checks | [Garage's own price list](https://procto.ae/porsche-price.html) |
 
-*Prices were checked on 6 to 8 Nov 2026. "From" means a starting price. Dealer figures are a promotion that ends 31 Dec 2026.*
+*Prices were checked on 6 Nov to 17 Dec 2026. "From" means a starting price. Dealer figures are a promotion that ends 31 Dec 2026.*
 
 **What moves the price:** the engine (a V6 Cayenne takes less oil than a Turbo), genuine Porsche parts versus OE-equivalent, which filters are included, and whether the garage uses Porsche diagnostics (PIWIS) to reset the service indicator and read stored faults. A cheap price that skips the scan isn't a bargain on a Cayenne.
 
@@ -97,7 +97,7 @@ See the [Cayenne garages owners trust](/dubai/porsche/cayenne/), the [common Cay
 ## FAQ
 
 **How much does it cost to maintain a Porsche Cayenne in Dubai?**
-Per routine visit, the Porsche dealer's Q4 2026 promo lists a minor service from AED 1,590 for the 958 (2011 to 2017) and from AED 1,960 for the 9Y0 (2018 on), including VAT. Independent Cayenne specialists publish the same job at AED 814 to 1,575. How often you pay it depends on your car's service interval.
+Per routine visit, the Porsche dealer's Q4 2026 promo lists a minor service from AED 1,590 for the 958 (2011 to 2017) and from AED 1,960 for the 9Y0 (2018 on), including VAT. Independent Cayenne specialists publish the same job at AED 998 to 1,670. How often you pay it depends on your car's service interval.
 
 **How often does a Cayenne need servicing?**
 It's set per car by Porsche: follow the service booklet or the service indicator, and ask the garage what's due at your mileage. Don't pay for a full major service when only part of it is due.
@@ -106,4 +106,4 @@ It's set per car by Porsche: follow the service booklet or the service indicator
 The dealer doesn't publish a major-service price. Independents publish a Porsche major service at AED 799 to 4,009, depending on what's included (spark plugs, belts, brake fluid, filters). Ask for the list in writing and compare like for like.
 
 **Is it cheaper to maintain a Cayenne at an independent garage?**
-For routine servicing, published prices say yes: the lowest independent Cayenne minor service (AED 814) is about half the dealer's 958 starting price (AED 1,590). If the car is under warranty or Porsche Approved, check your terms before using an independent.
+For routine servicing, published prices say yes: the lowest independent Cayenne minor service (AED 998) is under two-thirds of the dealer's 958 starting price (AED 1,590). If the car is under warranty or Porsche Approved, check your terms before using an independent.

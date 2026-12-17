@@ -74,10 +74,10 @@ These are independents that Dubai owners name for VW and Golf work. We list a ga
 [See all VW Golf GTI specialists](/dubai/volkswagen/golf-gti/)
 
 ## What a GTI service costs at an independent
-This is a published menu price from a Dubai independent. VAT is not stated, and garages define their services differently, so compare what's included. We don't have a sourced VW dealer price for the GTI yet. Dealer prices will be added once we have one.
-From Deutsche Technik's published Golf GTI menu ([price list](https://dtservicecentre.com/volkswagen-service-prices/), checked 18 Nov 2026):
-- **Minor service:** AED 726.
-- **Major ("B") service, which includes gearbox oil:** AED 2,959.
+This is a published menu price from a Dubai independent, including VAT. Garages define their services differently, so compare what's included. We don't have a sourced VW dealer price for the GTI yet. Dealer prices will be added once we have one.
+From Deutsche Technik's published Golf GTI menu ([price list](https://dtservicecentre.com/volkswagen-service-prices/), checked 17 Dec 2026):
+- **Minor service:** AED 915.
+- **Major ("B") service, which includes gearbox oil:** AED 3,730.
 
 ## What to ask the garage
 1. "Is it the mechatronic unit, or would a DSG fluid service and adaptation fix it?" Ask before agreeing to a new unit.

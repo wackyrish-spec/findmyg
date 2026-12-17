@@ -5,8 +5,8 @@ title: "Mercedes service cost in Dubai: independent garage prices"
 description: "Mercedes C-Class maintenance cost in Dubai: Service A AED 400 to 1,247, Service B from AED 1,470 at independents. E, S and G-Class too, all sourced."
 h1: "Mercedes maintenance cost in Dubai: what independent garages charge"
 status: approved by PM 2026-11-26
-data_source: data/price-benchmarks.csv (Mercedes-Benz rows as of 7 to 17 Nov 2026)
-updated: "2026-11-26"
+data_source: data/price-benchmarks.csv (Mercedes-Benz rows as of 7 Nov to 17 Dec 2026)
+updated: "2026-12-17"
 links_to: /dubai/mercedes-benz/, /dubai/problem/ac-not-cold/, /check-a-quote/
 schema: Article + FAQPage (3 FAQs below); no Review/AggregateRating markup
 review_by: 28 Feb 2027, or sooner if Data finds a dealer price (then switch the title to "dealer vs independent")
@@ -22,12 +22,12 @@ These are the prices Dubai independents publish for C-Class servicing and common
 
 | Job | Independent price (AED) | Who publishes it |
 |---|---|---|
-| Service A (minor) | 400 to 1,247 | DME (C-Class) 400; Deutsche Technik (4-cylinder, e.g. C200) 638; Rapido (C200) 683 to 840; SilberArrows (A/C/CLA/CLE) 1,247 |
-| Service B (major) | 1,470 to 2,552 | Rapido (C200) 1,470 to 1,733; Deutsche Technik (4-cylinder, e.g. C200) 2,552 |
+| Service A (minor) | 400 to 1,247 | DME (C-Class) 400; Rapido (C200) 683 to 840; Deutsche Technik (4-cylinder, e.g. C200) 855; SilberArrows (A/C/CLA/CLE) 1,247 |
+| Service B (major) | 1,470 to 3,765 | Rapido (C200) 1,470 to 1,733; Deutsche Technik (4-cylinder, e.g. C200) 3,220 to 3,765 |
 | Front brake pads, per axle | 400 to 650 | Britfix (C- and E-Class) |
 | AC re-gas | from 150 (R134a) or 550 (R1234yf) | iTyreCare (any Mercedes) |
 
-*Sources: [DME](https://www.dmeauto.ae/mercedes-service-cost/), checked 10 Nov 2026; [Deutsche Technik](https://dtservicecentre.com/mercedes-service-price), checked 17 Nov 2026; [Rapido](https://rapidogarage.com/rapido-garage-detailed-price-list/), checked 13 Nov 2026; [SilberArrows](https://mercedes-benz.silberarrows.com/service-pricing), checked 7 Nov 2026; [Britfix](https://britfix.ae/services/brake-pads), checked 10 Nov 2026; [iTyreCare](https://www.ityrecare.com/mercedes-repair-dubai), checked 10 Nov 2026. Rapido and SilberArrows publish prices excluding VAT, and we've added 5%. The others don't state VAT. Rapido also lists C200 front brakes at AED 1,838 to 2,310, but doesn't break down what's included, so ask before you compare it with a pads-only price.*
+*Sources: [DME](https://www.dmeauto.ae/mercedes-service-cost/), checked 10 Nov 2026; [Deutsche Technik](https://dtservicecentre.com/mercedes-service/), checked 17 Dec 2026; [Rapido](https://rapidogarage.com/rapido-garage-detailed-price-list/), checked 13 Nov 2026; [SilberArrows](https://mercedes-benz.silberarrows.com/service-pricing), checked 7 Nov 2026; [Britfix](https://britfix.ae/services/brake-pads), checked 10 Nov 2026; [iTyreCare](https://www.ityrecare.com/mercedes-repair-dubai), checked 10 Nov 2026. Rapido and SilberArrows publish prices excluding VAT, and we've added 5%. Deutsche Technik's prices include VAT. The others don't state VAT. Rapido also lists C200 front brakes at AED 1,838 to 2,310, but doesn't break down what's included, so ask before you compare it with a pads-only price.*
 
 One owner reported paying about AED 1,600 for a same-day major service on a 2019 C300 at SilberArrows (see [What owners paid](#what-owners-paid) below).
 
