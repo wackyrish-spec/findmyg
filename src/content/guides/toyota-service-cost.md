@@ -2,17 +2,17 @@
 slug: toyota-service-cost
 url: /dubai/toyota/service-cost/
 title: "Land Cruiser service cost in Dubai: dealer vs independent"
-description: "Toyota Land Cruiser and Prado service, AC re-gas and brake pads in Dubai: what 5 independent garages publish, from about AED 250. Sources and dates shown."
+description: "Toyota Land Cruiser and Prado service, AC re-gas and brake pads in Dubai: what 8 independent garages publish, from about AED 250. Sources and dates shown."
 h1: "Land Cruiser and Prado service cost in Dubai: dealer vs independent"
 status: approved by PM Daniel (prices checked against CSV, 3 Dec 2026)
-updated: 2026-12-08
-data_source: data/price-benchmarks.csv (Toyota rows, as of 10 Nov to 2 Dec 2026)
+updated: 2026-12-17
+data_source: data/price-benchmarks.csv (Toyota rows, as of 10 Nov to 16 Dec 2026)
 links_to: /dubai/toyota/, /dubai/toyota/land-cruiser/, /dubai/toyota/prado/, /dubai/problem/ac-not-cold/, /check-a-quote/
 schema: Article + FAQPage (3 FAQs below); no Review/AggregateRating markup
 review_by: 31 Mar 2027, or sooner if the dealer offer changes
 ---
 
-**Short answer:** independent garages in Dubai publish a Toyota minor service at about AED 250 to 400, and AED 450 to 800 for a 300-series Land Cruiser at the one garage that prices it separately. A major service runs from about AED 350 to 1,700, with the Land Cruiser at the top of that range. An AC re-gas is about AED 150 to 800, depending on the gas your car uses and whether a leak test is included. Al-Futtaim publishes an out-of-warranty offer; see below.
+**Short answer:** independent garages in Dubai publish a Toyota minor service at about AED 250 to 400, and AED 450 to 800 for a 300-series Land Cruiser at the one garage that prices it separately. A major service runs from about AED 350 to 1,700 at most garages, and one garage's Land Cruiser and Prado tier runs AED 1,500 to 4,000. An AC re-gas is about AED 150 to 800, depending on the gas your car uses and whether a leak test is included. Al-Futtaim publishes an out-of-warranty offer; see below.
 
 **Got a dealer quote?** [Check it here](/check-a-quote/) against what independents publish and what other owners paid.
 
@@ -39,6 +39,11 @@ review_by: 31 Mar 2027, or sooner if the dealer offer changes
 | Britfix | Prado | 700 to 1,150, VAT not stated | [Garage's own page](https://britfix.ae/brands/toyota/major-service) |
 | Britfix | Land Cruiser 300-series | 750 to 1,200, VAT not stated | [Garage's own page](https://britfix.ae/brands/toyota/major-service) |
 | Britfix | Land Cruiser, generation not stated | 1,200 to 1,700, VAT not stated | [Garage's own page](https://britfix.ae/brands/toyota) |
+| Service Drive | Inspection and diagnosis, oil and filter, fluids, battery and electrics check | 1,049 to 1,449, incl. VAT | [Garage's own page](https://servicedrive.ae/services/repairs-and-servicing/major-service) |
+| Gomaa Garage | Original oil, oil, air and AC filters, spark plugs, drive belt, rear brake pads | 1,599, incl. VAT | [Garage's own page](https://gomaagarage.ae/offers/major-service-package) |
+| Good Speed Auto Garage | Land Cruiser and Prado tier (SUV/4x4) | 1,500 to 4,000, VAT not stated | [Garage's own page](https://goodspeed.ae/services/major-service) |
+
+*Major service prices checked 12 Nov to 16 Dec 2026.*
 
 On a Land Cruiser or Prado that goes into the desert, ask whether the major service covers the air filter, differential and transfer-case oils, and a check of the underbody. Those are where off-road use shows.
 
