@@ -12,7 +12,7 @@ schema: Article + FAQPage (3 FAQs below); no Review/AggregateRating markup
 review_by: 31 Dec 2026 (dealer prices are a Q4 2026 promo that ends then)
 ---
 
-**Short answer:** in November 2026 the Porsche dealer in Al Quoz advertises a minor service at starting prices of AED 1,535 to 2,265 including VAT, depending on the model. Independent Porsche specialists in Dubai publish the same job at about AED 855 to 2,065 including VAT, depending on the model and engine. For the base models, the independent price works out at about 55% to 75% of the dealer's starting price.
+**Short answer:** in December 2026 the Porsche dealer in Al Quoz advertises a minor service at starting prices of AED 1,535 to 2,265 including VAT, depending on the model. Independent Porsche specialists in Dubai publish the same job at about AED 855 to 2,065 including VAT, depending on the model and engine. For the base models, the independent price works out at about 55% to 75% of the dealer's starting price.
 
 **Got a dealer quote?** [Check it here](/check-a-quote/) against what independents publish and what other owners paid.
 
@@ -29,7 +29,7 @@ Out of warranty, a Porsche owner has a choice. Here are the published numbers, b
 | 911 (992) | 2,265 | 1,645 (911 to GTS) to 2,065 (Turbo / GT3) |
 | Boxster / Cayman | not in the promo | 1,200 to 1,385 |
 
-Sources: [dealer Q4 2026 service promo](https://dealer.porsche.com/ae/dubai/en-GB/Service-Promo-Q4_2026) and [Deutsche Technik's price list](https://dtservicecentre.com/porsche-service-cost-dubai/), checked 6 Nov and 17 Dec 2026. Deutsche Technik's prices include VAT, and its model groups don't split by generation.
+Sources: [dealer Q4 2026 service promo](https://dealer.porsche.com/ae/dubai/en-GB/Service-Promo-Q4_2026) and [Deutsche Technik's price list](https://dtservicecentre.com/porsche-service-cost-dubai/), both checked 17 Dec 2026. Deutsche Technik's prices include VAT, and its model groups don't split by generation.
 
 **Other independents:** AMF Auto Services (PorscheGarage.ae) publishes Porsche minor services at AED 840 to 1,575 including VAT ([price list](https://porschegarage.ae/)), and PRO.CTO lists a package (oil, filter and checks) from AED 699 ([price list](https://procto.ae/porsche-price.html)), both as of 6 Nov 2026.
 
