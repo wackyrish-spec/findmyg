@@ -12,7 +12,7 @@ schema: Article + FAQPage (3 FAQs below); no Review/AggregateRating markup
 review_by: 31 Dec 2026 (the dealer prices are a Q4 2026 promo that ends then)
 ---
 
-**Short answer:** in November 2026 the Porsche dealer in Dubai advertises a Macan (95B) minor service from AED 1,535 including VAT, as part of a Q4 promo. Independent Porsche specialists publish a Macan minor service at about AED 800 to 1,365, depending on the garage and the engine. A major service at an independent runs from about AED 3,150 to 9,500.
+**Short answer:** in December 2026 the Porsche dealer in Dubai advertises a Macan (95B) minor service from AED 1,535 including VAT, as part of a Q4 promo. Independent Porsche specialists publish a Macan minor service at about AED 800 to 1,365, depending on the garage and the engine. A major service at an independent runs from about AED 3,150 to 9,500.
 
 **Got a dealer quote?** [Check it here](/check-a-quote/) against what independents publish and what other owners paid.
 
@@ -28,7 +28,7 @@ Looking for a garage? See the [Porsche specialists in Dubai](/dubai/porsche/).
 | Deutsche Technik | Macan S, Macan Turbo | 1,125 to 1,335, incl. VAT | [Garage's own price menu](https://dtservicecentre.com/porsche-service-cost-dubai/) |
 | **Porsche dealer (Porsche Service Centre)** | **Macan (95B), starting price, Q4 2026 promo** | **1,535, incl. VAT** | [Dealer's promo page](https://dealer.porsche.com/ae/dubai/en-GB/Service-Promo-Q4_2026) |
 
-*Independent prices checked 8 Nov to 17 Dec 2026; dealer promo checked 6 Nov 2026. JAD's page is titled as a 2024 guide, so its prices may be older than the check date.*
+*Independent prices checked 8 Nov to 17 Dec 2026; dealer promo checked 17 Dec 2026. JAD's page is titled as a 2024 guide, so its prices may be older than the check date.*
 
 The same dealer promo lists a Macan oil service from AED 1,055 and brake work from AED 1,873, both including VAT. The brake price doesn't say what's included, so ask before comparing.
 

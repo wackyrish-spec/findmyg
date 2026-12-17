@@ -2,17 +2,17 @@
 slug: lexus-service-cost
 url: /dubai/lexus/service-cost/
 title: "Lexus service cost in Dubai: dealer vs independent"
-description: "Lexus oil service, minor and major service, brakes and AC in Dubai: what 4 independent garages publish, from about AED 150. Sources and dates shown."
+description: "Lexus oil service, minor and major service, brakes and AC in Dubai: what 7 independent garages publish, from about AED 150. Sources and dates shown."
 h1: "Lexus service cost in Dubai: dealer vs independent"
 status: approved by PM Daniel (prices checked against CSV, 3 Dec 2026)
-updated: 2026-12-08
-data_source: data/price-benchmarks.csv (Lexus rows, as of 12 to 27 Nov 2026)
+updated: 2026-12-17
+data_source: data/price-benchmarks.csv (Lexus rows, as of 12 Nov to 11 Dec 2026)
 links_to: /dubai/lexus/, /dubai/lexus/lx/, /dubai/problem/ac-not-cold/, /check-a-quote/
 schema: Article + FAQPage (3 FAQs below); no Review/AggregateRating markup
 review_by: 31 Mar 2027, or sooner if the dealer offer changes
 ---
 
-**Short answer:** independent garages in Dubai publish a Lexus minor service at about AED 350 to 450, and an oil and filter service at AED 150 to 650. A major service runs from about AED 750 to 1,800, and up to AED 2,000 for an LX 570. Brake pads and an AC re-gas are about AED 190 to 350. Al-Futtaim publishes an out-of-warranty offer; see below.
+**Short answer:** independent garages in Dubai publish a Lexus minor service at about AED 249 to 450, and an oil and filter service at AED 150 to 650. A major service runs from about AED 349 to 2,299, depending on the garage and what's included. Brake pads and an AC re-gas are about AED 190 to 350. Al-Futtaim publishes an out-of-warranty offer; see below.
 
 **Got a dealer quote?** [Check it here](/check-a-quote/) against what independents publish and what other owners paid.
 
@@ -24,18 +24,24 @@ review_by: 31 Mar 2027, or sooner if the dealer offer changes
 | Golden Horse, Al Quoz 3 | LS, ES, RX, NX, GX, LX, UX: engine oil and filter | 300, VAT not stated | [Garage's own page](https://golden-horse.ae/services/lexus/lexus-oil-change/) |
 | Active Auto Workshop | Oil and filter change to spec, plus agreed checks | from 350, VAT not stated | [Garage's own page](https://activeauto.me/brands/lexus) |
 | Station One Autos | Oil and filter service | 350 to 650, VAT not stated | [Garage's own page](https://stationoneautos.com/brands/lexus-repair-dubai/) |
+| iTyreCare | Minor service | from 249, VAT not stated | [Garage's own page](https://ityrecare.com/lexus-service-dubai) |
 | Britfix | Minor service, model not stated | 450, VAT not stated | [Garage's own page](https://britfix.ae/brands/lexus) |
 
-*Prices checked 12 to 27 Nov 2026. "From" is the garage's starting price.*
+*Prices checked 12 Nov to 10 Dec 2026. "From" is the garage's starting price.*
 
 ## Major service
 
 | Garage | Model or what's included | Price (AED) | Source |
 |---|---|---|---|
+| iTyreCare | Major service | from 349, VAT not stated | [Garage's own page](https://ityrecare.com/lexus-service-dubai) |
 | Britfix | Major service, model not stated | 750, VAT not stated | [Garage's own page](https://britfix.ae/brands/lexus) |
 | Station One Autos | 40,000 km service: gearbox fluid, brake fluid, air filter, spark plugs, multi-point inspection | 800 to 1,800, VAT not stated | [Garage's own page](https://stationoneautos.com/brands/lexus-repair-dubai/) |
 | Britfix | LX 570 / LX 600 | 950, VAT not stated | [Garage's own page](https://britfix.ae/brands/lexus) |
 | Britfix | LX 570, second listing on the same page | 1,500 to 2,000, VAT not stated | [Garage's own page](https://britfix.ae/brands/lexus) |
+| Service Drive | Inspection and diagnosis, oil and filter, fluids, battery and electrics check | 1,049 to 1,449, incl. VAT | [Garage's own page](https://servicedrive.ae/services/repairs-and-servicing/major-service) |
+| Gomaa Garage | Original oil, oil, air and AC filters, spark plugs, drive belt, rear brake pads | 2,299, incl. VAT | [Garage's own page](https://gomaagarage.ae/offers/major-service-package) |
+
+*Major service prices checked 12 Nov to 11 Dec 2026.*
 
 Station One's list is a good checklist for any quote: gearbox fluid, brake fluid, air filter and spark plugs are the items a cheap "major" usually leaves out.
 
@@ -62,7 +68,7 @@ See the [Lexus garages owners trust](/dubai/lexus/). If you've had your Lexus se
 ## FAQ
 
 **How much is a Lexus service in Dubai?**
-Independent garages publish a Lexus minor service at about AED 350 to 450, and an oil and filter service at AED 150 to 650 (garage price pages, Nov 2026). Al-Futtaim Lexus's out-of-warranty offer lists a minor service at AED 576 for SUVs and a major service at AED 3,149, including VAT.
+Independent garages publish a Lexus minor service at about AED 249 to 450, an oil and filter service at AED 150 to 650, and a major service at about AED 349 to 2,299 (garage price pages, Nov to Dec 2026). Al-Futtaim Lexus's out-of-warranty offer lists a minor service at AED 576 for SUVs and a major service at AED 3,149, including VAT.
 
 **How much is a Lexus LX 570 major service in Dubai?**
 Britfix lists an LX 570 major service at AED 950 in one listing and AED 1,500 to 2,000 in another on the same page, VAT not stated. Ask what each includes.
