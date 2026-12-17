@@ -13,7 +13,7 @@ links_to: the 10 cost guides, /dubai/porsche/#prices, /check-a-quote/
 review_by: 31 Dec 2026 (Porsche dealer promo ends), then monthly as "January 2027"
 ---
 
-**In short (December 2026):** where a Dubai dealer's service price is public, independent garages publish the same job for much less. The Porsche dealer's Q4 2026 promo lists a minor service from AED 1,535 (Macan) to AED 2,265 (911), while one independent Porsche specialist publishes it at AED 855 and AED 1,645, including VAT. For a 2024 Land Rover Defender, an owner was quoted about AED 4,000 by the dealer for a minor service, against an independent menu of AED 814 to 1,145. Toyota and Lexus dealers publish fixed-price offers for older cars: there, the minor service is close to independent prices, and the gap is in the major service (Lexus SUV AED 3,149 at the dealer vs AED 750 to 2,000 at independents). Most other dealers in the UAE don't publish service prices, so for other makes we show what independent garages publish (a minor service from about AED 250 to AED 2,360, depending on the make, the engine and what's included) and leave the dealer side blank rather than estimate it. Every figure links to its source and shows the date we checked it.
+**In short (December 2026):** where a Dubai dealer's service price is public, independent garages publish the same job for much less. The Porsche dealer's Q4 2026 promo lists a minor service from AED 1,535 (Macan) to AED 2,265 (911), while one independent Porsche specialist publishes it at AED 855 and AED 1,645, including VAT. For a 2024 Land Rover Defender, an owner was quoted about AED 4,000 by the dealer for a minor service, against an independent menu of AED 814 to 1,145. Toyota and Lexus dealers publish fixed-price offers for older cars: there, the minor service is close to independent prices, and the bigger gap is in the major service (Lexus SUV AED 3,149 at the dealer vs AED 349 to 2,299 at independents). Most other dealers in the UAE don't publish service prices, so for other makes we show what independent garages publish (a minor service from about AED 250 to AED 2,360, depending on the make, the engine and what's included) and leave the dealer side blank rather than estimate it. Every figure links to its source and shows the date we checked it.
 
 **Got a dealer quote?** [Check it here](/check-a-quote/) against these prices.
 
@@ -46,20 +46,20 @@ The same dealer promo lists an oil service from AED 1,055 (Macan) to AED 1,485 (
 | Job | Toyota dealer offer, SUVs incl. Land Cruiser and Prado (2022 and older), incl. VAT | Independent garages |
 |---|---|---|
 | Minor service (oil, filter, health check) | 471 | 249 to 800: iTyreCare from 249, Station One 250, Britfix 400 (any Toyota) and 450 to 800 (Land Cruiser 300) |
-| Major service | 2,099 (includes AC check and gas top-up, wheel alignment and a full system scan) | 349 to 1,700: iTyreCare from 349, Station One 650, Britfix 700 to 1,150 (Prado) and 750 to 1,700 (Land Cruiser) |
+| Major service | 2,099 (includes AC check and gas top-up, wheel alignment and a full system scan) | 349 to 4,000: iTyreCare from 349, Station One 650, Britfix 700 to 1,150 (Prado) and 750 to 1,700 (Land Cruiser), Service Drive 1,049 to 1,449, Gomaa 1,599 incl. VAT, Good Speed 1,500 to 4,000 (Land Cruiser and Prado tier) |
 
-*Dealer: [Al-Futtaim Toyota "Welcome Back" offer](https://www.toyota.ae/en/offers/aftersales/welcome-back-offer/), published at AED 449 and 1,999 excluding VAT, checked 4 Dec 2026; for 2022 and older models only. Independent: garages' own pages, checked 10 Nov to 2 Dec 2026; see the [Land Cruiser and Prado cost guide](/dubai/toyota/service-cost/) for every source.*
+*Dealer: [Al-Futtaim Toyota "Welcome Back" offer](https://www.toyota.ae/en/offers/aftersales/welcome-back-offer/), published at AED 449 and 1,999 excluding VAT, checked 4 Dec 2026; for 2022 and older models only. Independent: garages' own pages, checked 10 Nov to 16 Dec 2026; see the [Land Cruiser and Prado cost guide](/dubai/toyota/service-cost/) for every source.*
 
-On a minor service, the dealer's offer sits inside the independent range. The gap is in the major service, though the dealer's package includes extras (alignment, AC top-up) that independent menus usually price separately, so compare the itemised lists.
+On a minor service, the dealer's offer sits inside the independent range. Most independent major services are published below the dealer's 2,099 (349 to 1,700), though one garage's Land Cruiser and Prado tier runs 1,500 to 4,000, and the dealer package includes alignment and AC top-up that independent menus usually price separately, so compare the itemised lists.
 
 ### Lexus SUVs: dealer offer vs independent prices (AED)
 
 | Job | Lexus dealer offer, SUVs, out of warranty, incl. VAT | Independent garages |
 |---|---|---|
-| Minor service | 576 (sedans 471) | 350 to 450: Active Auto from 350, Britfix 450 |
-| Major service | 3,149 (includes AC check and gas top-up, wheel alignment and a full system scan) | 750 to 2,000: Britfix 750, Station One 800 to 1,800, Britfix LX 570 up to 2,000 |
+| Minor service | 576 (sedans 471) | 249 to 450: iTyreCare from 249, Active Auto from 350, Britfix 450 |
+| Major service | 3,149 (includes AC check and gas top-up, wheel alignment and a full system scan) | 349 to 2,299: iTyreCare from 349, Britfix 750, Station One 800 to 1,800, Service Drive 1,049 to 1,449, Britfix LX 570 up to 2,000, Gomaa 2,299 incl. VAT |
 
-*Dealer: [Al-Futtaim Lexus "Welcome Back" offer](https://www.lexus.ae/en/offers/aftersales/welcome-back-offer/), published excluding VAT (we added 5%), checked 4 Dec 2026; cars under warranty don't qualify. Independent: garages' own pages, checked 12 to 27 Nov 2026; see the [Lexus cost guide](/dubai/lexus/service-cost/) for every source.*
+*Dealer: [Al-Futtaim Lexus "Welcome Back" offer](https://www.lexus.ae/en/offers/aftersales/welcome-back-offer/), published excluding VAT (we added 5%), checked 4 Dec 2026; cars under warranty don't qualify. Independent: garages' own pages, checked 12 Nov to 11 Dec 2026; see the [Lexus cost guide](/dubai/lexus/service-cost/) for every source.*
 
 ## Independent prices (dealer price not yet published)
 
