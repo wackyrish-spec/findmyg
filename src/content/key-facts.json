@@ -6,8 +6,8 @@
         "text": "{answer}"
       },
       {
-        "text": "Macan minor service: AED 638 at an independent specialist (VAT not stated) against AED 1,535 at the dealer (including VAT).",
-        "src": "Deutsche Technik price list, 8 Nov; Porsche Centre Q4 2026 promo, 6 Nov",
+        "text": "Macan minor service: AED 855 at an independent specialist against AED 1,535 at the dealer, both including VAT.",
+        "src": "Deutsche Technik price list, 17 Dec; Porsche Centre Q4 2026 promo, 6 Nov",
         "url": "https://dealer.porsche.com/ae/dubai/en-GB/Service-Promo-Q4_2026",
         "link": {
           "label": "Compare prices ›",
@@ -15,7 +15,7 @@
         }
       },
       {
-        "text": "Cayenne minor service: from AED 814 at an independent against AED 1,590 (958) or AED 1,960 (9Y0) at the dealer.",
+        "text": "Cayenne minor service: from AED 1,030 at an independent against AED 1,590 (958) or AED 1,960 (9Y0) at the dealer, all including VAT.",
         "src": "Deutsche Technik price list; Porsche Centre Q4 2026 promo",
         "url": "https://dtservicecentre.com/porsche-service-cost-dubai/"
       },
@@ -33,8 +33,8 @@
         "url": "https://dealer.porsche.com/ae/dubai/en-GB/Service-Promo-Q4_2026"
       },
       {
-        "text": "Independent specialists publish the same job at about AED 640 to 1,500, about 40% to 70% of the dealer's starting price.",
-        "src": "Deutsche Technik price list, checked 8 Nov",
+        "text": "Independent specialists publish the same job at about AED 855 to 2,065 including VAT; for the base models that is about 55% to 75% of the dealer's starting price.",
+        "src": "Deutsche Technik price list, checked 17 Dec",
         "url": "https://dtservicecentre.com/porsche-service-cost-dubai/"
       },
       {
@@ -52,8 +52,8 @@
         "url": "https://dealer.porsche.com/ae/dubai/en-GB/Service-Promo-Q4_2026"
       },
       {
-        "text": "Independent Cayenne minor service: from AED 814 (parts included) up to about AED 1,575.",
-        "src": "Deutsche Technik price list, 8 Nov",
+        "text": "Independent Cayenne minor service: from AED 998 (parts included) up to AED 1,670, including VAT.",
+        "src": "Deutsche Technik price list, 17 Dec",
         "url": "https://dtservicecentre.com/porsche-service-cost-dubai/"
       },
       {
@@ -69,8 +69,8 @@
         "text": "{answer}"
       },
       {
-        "text": "Cayenne minor service: from AED 814 at an independent (VAT not stated) against AED 1,590 (958) or AED 1,960 (9Y0) at the dealer, including VAT.",
-        "src": "Deutsche Technik price list, 8 Nov; Porsche Centre Q4 2026 promo, 6 Nov",
+        "text": "Cayenne minor service: from AED 1,030 at an independent against AED 1,590 (958) or AED 1,960 (9Y0) at the dealer, all including VAT.",
+        "src": "Deutsche Technik price list, 17 Dec; Porsche Centre Q4 2026 promo, 6 Nov",
         "url": "https://dtservicecentre.com/porsche-service-cost-dubai/"
       },
       {
@@ -86,8 +86,8 @@
         "text": "{answer}"
       },
       {
-        "text": "911 (992) minor service: AED 1,299 (911 to GTS) or AED 1,499 (Turbo, GT3) at an independent, VAT not stated.",
-        "src": "Deutsche Technik price list, 8 Nov",
+        "text": "911 (992) minor service: AED 1,645 (911 to GTS) or AED 2,065 (Turbo, GT3) at an independent, including VAT.",
+        "src": "Deutsche Technik price list, 17 Dec",
         "url": "https://dtservicecentre.com/porsche-service-cost-dubai/"
       },
       {
@@ -104,9 +104,9 @@
         "src": "garages' own price lists, 7 to 25 Nov"
       },
       {
-        "text": "C-Class Service A: AED 400 to 840 at three independents, and AED 1,247 including VAT at SilberArrows.",
+        "text": "C-Class Service A: AED 400 to 855 at three independents, and AED 1,247 including VAT at SilberArrows.",
         "src": "DME, Deutsche Technik, Rapido Garage and SilberArrows websites",
-        "url": "https://dtservicecentre.com/mercedes-service-price"
+        "url": "https://dtservicecentre.com/mercedes-service/"
       },
       {
         "text": "Mercedes dealers in Dubai don't publish service prices."
@@ -149,9 +149,9 @@
         "url": "https://mercedes-benz.silberarrows.com/service-pricing"
       },
       {
-        "text": "V8 G500 and AMG G63 minor service: AED 979 and AED 1,144 at Deutsche Technik, VAT not stated.",
-        "src": "Deutsche Technik price list, 17 Nov",
-        "url": "https://dtservicecentre.com/mercedes-service-price"
+        "text": "V8 G500 and AMG G63 minor service: AED 1,335 and AED 1,670 at Deutsche Technik, including VAT.",
+        "src": "Deutsche Technik price list, 17 Dec",
+        "url": "https://dtservicecentre.com/mercedes-service/"
       }
     ]
   },
@@ -273,8 +273,8 @@
         "text": "Years to check first: Mk6 built before May 2012 (timing chain tensioner), early DSG cars from about 2007 to 2009 (mechatronic unit), and Mk8 from 2020 to 2021 (infotainment software)."
       },
       {
-        "text": "GTI minor service: AED 726. Major service: AED 2,959. Both VAT not stated.",
-        "src": "Deutsche Technik price list, 18 Nov",
+        "text": "GTI minor service: AED 915. Major service: AED 3,730. Both including VAT.",
+        "src": "Deutsche Technik price list, 17 Dec",
         "url": "https://dtservicecentre.com/volkswagen-service-prices/"
       }
     ]
@@ -377,12 +377,12 @@
   "/dubai/volkswagen/service-cost/": {
     "facts": [
       {
-        "text": "Volkswagen minor service at Dubai independents: about AED 250 to 640 for a Golf, Polo, Jetta, Passat or Tiguan, and AED 814 to 979 for a Touareg.",
+        "text": "Volkswagen minor service at Dubai independents: about AED 250 to 855 for a Golf, Polo, Jetta, Passat or Tiguan, and AED 1,030 to 1,335 for a Touareg.",
         "src": "garages' own price lists, Nov 2026"
       },
       {
-        "text": "Golf GTI or Golf R minor service: AED 726 at the one garage that prices by model.",
-        "src": "Deutsche Technik price list, 18 Nov",
+        "text": "Golf GTI or Golf R minor service: AED 915 including VAT at the one garage that prices by model.",
+        "src": "Deutsche Technik price list, 17 Dec",
         "url": "https://dtservicecentre.com/volkswagen-service-prices/"
       },
       {

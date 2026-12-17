@@ -5,14 +5,14 @@ title: "Audi service cost in Dubai: independent garage prices"
 description: "Audi minor service, major service and AC re-gas in Dubai: what 7 independent garages publish, from about AED 260. Audi dealers don't publish prices. Sources and dates shown."
 h1: "Audi service cost in Dubai: what independent garages charge"
 status: approved by PM Daniel (prices checked against CSV, 3 Dec 2026)
-updated: 2026-12-03
-data_source: data/price-benchmarks.csv (Audi rows, as of 11 Nov to 1 Dec 2026)
+updated: 2026-12-17
+data_source: data/price-benchmarks.csv (Audi rows, as of 11 Nov to 17 Dec 2026)
 links_to: /dubai/audi/, /dubai/problem/ac-not-cold/, /check-a-quote/
 schema: Article + FAQPage (3 FAQs below); no Review/AggregateRating markup
 review_by: 31 Mar 2027, or sooner if Data finds an Audi dealer price (then switch the title to "dealer vs independent")
 ---
 
-**Short answer:** independent garages in Dubai publish an Audi minor service (oil, filter and checks) at about AED 260 to 1,400, depending on the garage, the engine and whether genuine parts are used. A major service runs from about AED 370 to AED 2,552, depending on what's included (the top price includes gearbox oil). An AC re-gas is about AED 240 to 370. Audi dealers in the UAE don't publish service prices, so the only way to compare is to get their quote in writing and set it next to these.
+**Short answer:** independent garages in Dubai publish an Audi minor service (oil, filter and checks) at about AED 260 to 1,400, depending on the garage, the engine and whether genuine parts are used. A major service runs from about AED 370 to AED 3,220, depending on what's included (the top price includes gearbox oil). An AC re-gas is about AED 240 to 370. Audi dealers in the UAE don't publish service prices, so the only way to compare is to get their quote in writing and set it next to these.
 
 
 ## Minor service (oil, filter, checks)
@@ -23,7 +23,7 @@ review_by: 31 Mar 2027, or sooner if Data finds an Audi dealer price (then switc
 | Active Auto Workshop | Oil and filter change to spec, plus agreed checks | from 350, VAT not stated | [Garage's own page](https://activeauto.me/brands/audi) |
 | Britfix, Al Quoz 4 | Minor service | 500, VAT not stated | [Garage's own page](https://britfix.ae/brands/audi) |
 | PRO.CTO | Oil and filter replacement, inspections, tyre rotation, diagnostics (2 hours' labour) | 599, VAT not stated | [Garage's own price page](https://procto.ae/audi-price.html) |
-| Deutsche Technik | A1 1.2 T up to RS3 | 638 to 891, VAT not stated | [Garage's own price page](https://dtservicecentre.com/audi-service-price/) |
+| Deutsche Technik | A1 1.2 TFSI up to RS3 | 805 to 1,125, incl. VAT | [Garage's own price page](https://dtservicecentre.com/audi-service-price/) |
 | Rapido Garage | A4 40 TFSI, Q5 40 (4-cylinder) | 683 to 840, incl. VAT | [Garage's own price list](https://rapidogarage.com/rapido-garage-detailed-price-list/) |
 | Rapido Garage | A6 3.0, Q7 3.0 (6-cylinder) | 740 to 893, incl. VAT | [Garage's own price list](https://rapidogarage.com/rapido-garage-detailed-price-list/) |
 | Carzilla Auto Service | Minor service with genuine parts | 800 to 1,400, VAT not stated | [Garage's own page](https://carzillauae.com/audi-repair-dubai/) |
@@ -42,7 +42,7 @@ review_by: 31 Mar 2027, or sooner if Data finds an Audi dealer price (then switc
 | PRO.CTO | Minor items plus wipers, air and AC filters, belt and hose checks (3 hours' labour) | 899, VAT not stated | [Garage's own price page](https://procto.ae/audi-price.html) |
 | Rapido Garage | A4 40 TFSI, Q5 40 (4-cylinder): all filters, fluids and plugs | 1,470 to 1,733, incl. VAT | [Garage's own price list](https://rapidogarage.com/rapido-garage-detailed-price-list/) |
 | Rapido Garage | A6 3.0, Q7 3.0 (6-cylinder): all filters, fluids and plugs | 2,100 to 2,310, incl. VAT | [Garage's own price list](https://rapidogarage.com/rapido-garage-detailed-price-list/) |
-| Deutsche Technik | A1 1.2 T, major (B) service including gearbox oil | 2,552, VAT not stated | [Garage's own price page](https://dtservicecentre.com/audi-service-price/) |
+| Deutsche Technik | A1 1.2 TFSI, major (B) service including gearbox oil | 3,220, incl. VAT | [Garage's own price page](https://dtservicecentre.com/audi-service-price/) |
 
 A "major service" means different things at different garages. The lower prices cover filters and checks. The higher ones add spark plugs, brake fluid and, at Deutsche Technik, gearbox oil. On an Audi with an S tronic (DSG) gearbox, ask whether the gearbox oil change is included, because it's a separate job at most garages.
 
@@ -77,7 +77,7 @@ See the [Audi garages owners trust](/dubai/audi/), or [check a quote you've been
 Independent garages publish an Audi minor service at about AED 260 to 1,400, depending on the garage, the engine and whether genuine parts are used (garage price pages, Nov 2026). Audi dealers in the UAE don't publish service prices.
 
 **How much is an Audi major service in Dubai?**
-Published prices run from about AED 370 to 2,552. The cheaper ones cover filters and checks; Rapido's AED 1,470 to 2,310 includes plugs and fluids, and Deutsche Technik's AED 2,552 for an A1 includes gearbox oil.
+Published prices run from about AED 370 to 3,220. The cheaper ones cover filters and checks; Rapido's AED 1,470 to 2,310 includes plugs and fluids, and Deutsche Technik's AED 3,220 for an A1 includes gearbox oil.
 
 **Does servicing at an independent void my Audi warranty in the UAE?**
 It depends on your warranty terms, so check them, or ask the dealer in writing, before using an independent while the car is under warranty. Out of warranty, it's your choice.

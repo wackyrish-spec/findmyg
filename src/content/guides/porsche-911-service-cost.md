@@ -5,8 +5,8 @@ title: "Porsche 911 service cost in Dubai: dealer vs independent"
 description: "Porsche 911 minor and major service in Dubai: dealer minor service from AED 2,265 (Q4 2026 promo) vs independents from AED 1,000. Carrera, Turbo and GT3. Sources and dates shown."
 h1: "Porsche 911 service cost in Dubai: dealer vs independent"
 status: approved by PM Daniel (prices checked against CSV, 3 Dec 2026)
-updated: 2026-12-03
-data_source: data/price-benchmarks.csv (Porsche 911 rows, as of 6 Nov to 3 Dec 2026)
+updated: 2026-12-17
+data_source: data/price-benchmarks.csv (Porsche 911 rows, as of 6 Nov to 17 Dec 2026)
 links_to: /dubai/porsche/911/, /dubai/porsche/service-cost/, /dubai/porsche/, /check-a-quote/
 schema: Article + FAQPage (3 FAQs below); no Review/AggregateRating markup
 review_by: 31 Dec 2026 (the dealer prices are a Q4 2026 promo that ends then)
@@ -22,13 +22,13 @@ review_by: 31 Dec 2026 (the dealer prices are a Q4 2026 promo that ends then)
 |---|---|---|---|
 | JAD Garage | 911 Carrera (991, 992) | 1,000 to 1,500, VAT not stated | [Garage's own blog](https://www.jadgarage.com/blog/porsche-service-cost-in-dubai-minor-major-and-intermediate) |
 | AMF Auto Services (PorscheGarage.ae) | 911 Carrera: oil, filters and essential checks | 1,260 to 1,785, incl. VAT | [Garage's own price page](https://porschegarage.ae/porsche-service-cost/) |
-| Deutsche Technik | 911, 911 S, 4S, GTS | 1,299, VAT not stated | [Garage's own price menu](https://dtservicecentre.com/porsche-service-cost-dubai/) |
+| Deutsche Technik | 911, 911 S, 4S, GTS | 1,645, incl. VAT | [Garage's own price menu](https://dtservicecentre.com/porsche-service-cost-dubai/) |
 | JAD Garage | 911 Turbo, GT3 | 1,200 to 1,800, VAT not stated | [Garage's own blog](https://www.jadgarage.com/blog/porsche-service-cost-in-dubai-minor-major-and-intermediate) |
-| Deutsche Technik | 911 Turbo, GT3 | 1,499, VAT not stated | [Garage's own price menu](https://dtservicecentre.com/porsche-service-cost-dubai/) |
 | AMF Auto Services (PorscheGarage.ae) | 911 Turbo, GT models | 1,575 to 2,205, incl. VAT | [Garage's own price page](https://porschegarage.ae/porsche-service-cost/) |
+| Deutsche Technik | 911 Turbo, GT3 | 2,065, incl. VAT | [Garage's own price menu](https://dtservicecentre.com/porsche-service-cost-dubai/) |
 | **Porsche dealer (Porsche Service Centre)** | **911 (992), starting price, Q4 2026 promo** | **2,265, incl. VAT** | [Dealer's promo page](https://dealer.porsche.com/ae/dubai/en-GB/Service-Promo-Q4_2026) |
 
-*Independent prices checked 8 Nov to 3 Dec 2026; dealer promo checked 6 Nov 2026. JAD's page is titled as a 2024 guide, so its prices may be older than the check date.*
+*Independent prices checked 8 Nov to 17 Dec 2026; dealer promo checked 6 Nov 2026. JAD's page is titled as a 2024 guide, so its prices may be older than the check date.*
 
 The same dealer promo lists a 911 oil service from AED 1,485 and brake work from AED 2,054, both including VAT. The brake price doesn't say what's included, so ask before comparing.
 
