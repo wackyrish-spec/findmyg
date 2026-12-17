@@ -4,8 +4,8 @@ url: /dubai/service-price-index/
 title: "Car service cost in Dubai: dealer vs independent, Dec 2026"
 description: "What Dubai garages publish for a minor service, major service, brakes and AC, by make, checked Nov to Dec 2026. Porsche dealer from AED 1,535 vs independents from AED 855. Every price sourced and dated."
 h1: "Car service cost in Dubai: dealer vs independent (December 2026)"
-status: approved for build by Rania (Co-CEO), 4 Dec 2026; data refreshed 8 Dec
-updated: 2026-12-08
+status: approved for build by Rania (Co-CEO), 4 Dec 2026; data refreshed 8 Dec; Deutsche Technik prices 17 Dec
+updated: 2026-12-17
 crumb: "Service price index"
 data_source: data/price-benchmarks.csv (393 rows; see method below). Built by seo/price-index-2026-12/build.py
 schema: Dataset + Article + FAQPage (3 FAQs below); no Review/AggregateRating markup
@@ -89,7 +89,7 @@ For these makes, the dealer doesn't publish a service price and we don't hold a 
 
 ## How we built this index
 
-- **Sources:** 393 price rows from garages' own published price pages and price lists, plus published dealer offers from Porsche, Toyota and Lexus, and one dated owner quote (Land Rover). Checked between 6 Nov and 8 Dec 2026.
+- **Sources:** 393 price rows from garages' own published price pages and price lists, plus published dealer offers from Porsche, Toyota and Lexus, and one dated owner quote (Land Rover). Checked between 6 Nov and 17 Dec 2026.
 - **No estimates:** we only show a dealer price when the dealer publishes it or an owner posted a dated quote. Where neither exists, there is no dealer column, rather than a guess.
 - **Left out:** rows without a source link or date, brake prices that include discs, prices for discontinued models, and one set of brake rows we're re-checking with the garage's page.
 - **VAT:** where a garage publishes prices excluding VAT, we've added 5% and say "incl. VAT". Otherwise we show the price as published, marked "VAT not stated".

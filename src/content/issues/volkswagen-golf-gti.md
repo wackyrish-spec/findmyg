@@ -3,7 +3,7 @@ make: Volkswagen
 model: Golf GTI
 title: "VW Golf GTI common problems by generation (Mk5 to Mk8)"
 description: "Golf GTI common problems, Mk5 to Mk8: DSG, timing chain, water pump, coil packs and Mk8 software. Which years need most checking, and Dubai GTI garages."
-updated: "2026-11-24"
+updated: "2026-12-17"
 author: "KnowsMyCar editorial"
 status: published
 approved_by: "PM 2026-11-24"
