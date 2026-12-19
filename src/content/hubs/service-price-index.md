@@ -41,9 +41,9 @@ The same dealer promo lists an oil service from AED 1,055 (Macan) to AED 1,485 (
 
 *Dealer: one owner's quote, posted on [r/DubaiPetrolHeads](https://www.reddit.com/r/DubaiPetrolHeads/comments/1vg37sc/land_rover_defender_p300_2024_major_service/) in August 2026. It's a single quote, so treat it as a marker, not a price list. Independent: [A2B Garage Land Rover menu](https://a2b-garage.com/servicing/servicing-by-make/land-rover-servicing), checked 14 Nov 2026. A2B's menu doesn't say which Defender generation it covers, so ask for a quote for your exact model.*
 
-### Toyota Land Cruiser and Prado: dealer offer vs independent prices (AED)
+### Toyota Land Cruiser and Prado: dealer offer (SUVs, 2022 and older) vs independent prices (AED)
 
-| Job | Toyota dealer offer, SUVs incl. Land Cruiser and Prado (2022 and older), incl. VAT | Independent garages |
+| Job | Dealer offer, incl. VAT | Independent garages |
 |---|---|---|
 | Minor service (oil, filter, health check) | 471 | 249 to 800: iTyreCare from 249, Station One 250, Britfix 400 (any Toyota) and 450 to 800 (Land Cruiser 300) |
 | Major service | 2,099 (includes AC check and gas top-up, wheel alignment and a full system scan) | 349 to 4,000: iTyreCare from 349, Station One 650, Britfix 700 to 1,150 (Prado) and 750 to 1,700 (Land Cruiser), Service Drive 1,049 to 1,449, Gomaa 1,599 incl. VAT, Good Speed 1,500 to 4,000 (Land Cruiser and Prado tier) |
@@ -52,9 +52,9 @@ The same dealer promo lists an oil service from AED 1,055 (Macan) to AED 1,485 (
 
 On a minor service, the dealer's offer sits inside the independent range. Most independent major services are published below the dealer's 2,099 (349 to 1,700), though one garage's Land Cruiser and Prado tier runs 1,500 to 4,000, and the dealer package includes alignment and AC top-up that independent menus usually price separately, so compare the itemised lists.
 
-### Lexus SUVs: dealer offer vs independent prices (AED)
+### Lexus SUVs: dealer offer (out of warranty) vs independent prices (AED)
 
-| Job | Lexus dealer offer, SUVs, out of warranty, incl. VAT | Independent garages |
+| Job | Dealer offer, incl. VAT | Independent garages |
 |---|---|---|
 | Minor service | 576 (sedans 471) | 249 to 450: iTyreCare from 249, Active Auto from 350, Britfix 450 |
 | Major service | 3,149 (includes AC check and gas top-up, wheel alignment and a full system scan) | 349 to 2,299: iTyreCare from 349, Britfix 750, Station One 800 to 1,800, Service Drive 1,049 to 1,449, Britfix LX 570 up to 2,000, Gomaa 2,299 incl. VAT |
