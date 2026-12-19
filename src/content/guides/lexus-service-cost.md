@@ -21,10 +21,10 @@ review_by: 31 Mar 2027, or sooner if the dealer offer changes
 | Garage | Model or what's included | Price (AED) | Source |
 |---|---|---|---|
 | Britfix, Al Quoz 4 | Engine oil change only | 150, VAT not stated | [Garage's own page](https://britfix.ae/brands/lexus) |
+| iTyreCare | Minor service | from 249, VAT not stated | [Garage's own page](https://ityrecare.com/lexus-service-dubai) |
 | Golden Horse, Al Quoz 3 | LS, ES, RX, NX, GX, LX, UX: engine oil and filter | 300, VAT not stated | [Garage's own page](https://golden-horse.ae/services/lexus/lexus-oil-change/) |
 | Active Auto Workshop | Oil and filter change to spec, plus agreed checks | from 350, VAT not stated | [Garage's own page](https://activeauto.me/brands/lexus) |
 | Station One Autos | Oil and filter service | 350 to 650, VAT not stated | [Garage's own page](https://stationoneautos.com/brands/lexus-repair-dubai/) |
-| iTyreCare | Minor service | from 249, VAT not stated | [Garage's own page](https://ityrecare.com/lexus-service-dubai) |
 | Britfix | Minor service, model not stated | 450, VAT not stated | [Garage's own page](https://britfix.ae/brands/lexus) |
 
 *Prices checked 12 Nov to 10 Dec 2026. "From" is the garage's starting price.*
