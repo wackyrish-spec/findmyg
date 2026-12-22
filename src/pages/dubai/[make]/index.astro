@@ -1,4 +1,5 @@
 ---
+import PAGE_ANSWERS from "../../../content/page-answers.json";
 import ListPage from "../../../components/ListPage.astro";
 import PRICE_TABLES from "../../../content/price-tables.json";
 import { GUIDES, guideFor } from "../../../lib/guides.js";
@@ -43,6 +44,7 @@ const related = [
   description={it?.description || `Independent ${b.make} specialists in Dubai, ranked by how many owners vouch for them, with the evidence for each.`}
   h1={it?.h1 || `${b.make} specialists in Dubai`}
   lead={`Independent garages that work on ${b.make}, ranked by evidence from owner reviews.`}
+  answerBox={PAGE_ANSWERS[`/dubai/${b.slug}/`]}
   answer={brandAnswer(b, L.ranked, (guideFor(b.slug) || GUIDES.find((g) => g.make === b.slug))?.fm.price_fact)}
   introText={it?.text}
   faq={it?.faq || []}

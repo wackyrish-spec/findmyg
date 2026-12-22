@@ -739,3 +739,24 @@ export function basisCounts(garages) {
     threads: garages.reduce((n, g) => n + (Number(g.community_mentions?.threads_positive) || 0), 0),
   };
 }
+
+/* ---------- answer boxes (Karim Bet 1, Daniel 22 Dec): counts come from the same data as the evidence line ---------- */
+// Positive owner discussions, the "Owners recommend it in N" number on the garage page.
+export const recommendCount = (g) => (g.isDealer ? 0 : Math.min(Number(g.community_mentions?.threads_positive) || 0, communityThreads(g).filter((t) => t.pos).length));
+// Tokens: {reddit}, {reviews}, {m:Make}; each may end in :slug to read another garage. A literal count left in the text fails the build.
+export function fillAnswer(text, slug) {
+  const out = String(text || "").replace(/\{(reddit|reviews|m:[^}:]+)(?::([a-z0-9-]+))?\}/g, (_, k, s2) => {
+    const g = BY_SLUG[s2 || slug];
+    if (!g) throw new Error(`answer token {${k}}: unknown garage ${s2 || slug}`);
+    const n = g.reviews_analysed || 0;
+    if (k === "reddit") return String(recommendCount(g));
+    if (k === "reviews") { if (!n) throw new Error(`answer token {reviews}: ${g.slug} has no reviews read`); return String(n); }
+    const make = k.slice(2), sp = (g.specs || []).find((s) => s.make === make);
+    const v = sp ? Math.min(Number(sp.mentions) || 0, n) : (g.review_makes?.[make] ?? null);
+    if (v == null) throw new Error(`answer token {${k}}: ${g.slug} has no ${make} mention count`);
+    return String(v);
+  });
+  const lit = out.match(/\b\d+ (Reddit|owner|forum) discussions|\bof the \d+ (Google )?reviews we read|\bthe \d+ reviews we read/);
+  if (lit && text.includes(lit[0])) throw new Error(`answer for ${slug}: literal count "${lit[0]}", use a {token}`);
+  return out;
+}

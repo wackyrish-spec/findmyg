@@ -26,14 +26,55 @@
   },
   "werks-motorsport-web": {
     "title": "Werks Motorsport reviews: Golf R and VW owners, Motor City",
-    "description": "Werks Motorsport, Dubai Motor City: recommended in 9 Reddit threads by Golf R owners, and 25 of 60 reviews we read mention VW. Owners praise its honesty."
+    "description": "Werks Motorsport, Dubai Motor City: recommended in 9 Reddit threads by Golf R owners, and 25 of 60 reviews we read mention VW. Owners praise its honesty.",
+    "answer": "Werks Motorsport in Dubai Motor City is a Volkswagen and Audi specialist recommended for the Golf R and GTI in {reddit} Reddit discussions (2023–2026); {m:Volkswagen} of the {reviews} reviews we read mention a VW and {m:Audi} an Audi. It doesn't publish service prices; checked 8 November 2026."
   },
   "titan-performance-uae-9db1": {
     "title": "Titan Performance UAE reviews: Land Cruiser, Ras Al Khor",
-    "description": "Titan Performance UAE in Ras Al Khor: 2 Reddit discussions recommend it for the Land Cruiser, and 8 of 60 reviews we read mention Toyota. See the evidence."
+    "description": "Titan Performance UAE in Ras Al Khor: 2 Reddit discussions recommend it for the Land Cruiser, and 8 of 60 reviews we read mention Toyota. See the evidence.",
+    "answer": "Titan Performance in Ras Al Khor works on Toyota off-roaders: {reddit} Reddit discussions (2025–2026) suggest it for maintaining and modifying a Land Cruiser or Prado. It doesn't publish service prices; checked 6 November 2026."
   },
   "challenger-y63-garage-45b5": {
     "title": "Challenger Y63 Garage reviews: Nissan owners, Ras Al Khor",
     "description": "Challenger Y63 Garage in Ras Al Khor, Dubai: 18 of 60 reviews we read mention Nissan. Owners praise its fast turnaround, honesty and knowledgeable staff."
+  },
+  "al-taeif-honda-garage-fef2": {
+    "answer": "Al Taeif Honda Garage in Al Qusais works mainly on Honda: {m:Honda} of the {reviews} Google reviews we read mention a Honda, with praise for knowledgeable staff, fair prices and honesty. It doesn't publish service prices, and we found no owner-forum discussions yet; checked 6 November 2026."
+  },
+  "mag-auto-services-web": {
+    "answer": "MAG Auto Services in Umm Ramool is recommended by Land Cruiser and Prado owners in {reddit} Reddit discussions (2026), and 19 of the 25 reviewers who mentioned price call it fair. It doesn't publish service prices; checked 8 November 2026."
+  },
+  "silberarrows-7699": {
+    "answer": "SilberArrows in Al Quoz is an independent Mercedes-Benz specialist: {m:Mercedes-Benz} of the {reviews} reviews we read mention a Mercedes, and {reddit} Reddit discussions recommend it. Its price list has a minor service at AED 1,247 including VAT for the C, E and GLC classes and AED 1,361 for the S-Class and GLE; checked 7 to 8 November 2026."
+  },
+  "tensai-tuning-7113": {
+    "answer": "Tensai Tuning in Dubai Investments Park is a Japanese-performance garage: the reviews we read mention mostly Subaru and Nissan, and a 2026 Reddit thread suggests it for JDM cars such as the Skyline. It doesn't publish service prices; checked 8 November 2026."
+  },
+  "amg-royal-wing-garage-fb2a": {
+    "answer": "AMG Royal Wing Garage in Ras Al Khor works mainly on Mercedes-Benz ({m:Mercedes-Benz} of the {reviews} reviews we read), with praise for fair prices, fast turnaround and honesty, and bodywork is a common job. It doesn't publish service prices, and we found no owner-forum discussions yet; checked 8 November 2026."
+  },
+  "procto-be9f": {
+    "answer": "PRO.CTO in Al Quoz works mostly on Audi ({m:Audi} of the {reviews} reviews we read), with praise for knowledgeable staff and fast turnaround. Its website lists an Audi minor service at AED 599 and a major at AED 899, and a VW minor at AED 399 (VAT not stated); checked 24 November 2026."
+  },
+  "rk-custom-952e": {
+    "answer": "RK Custom in Ras Al Khor works on Nissan and Toyota 4x4s ({m:Nissan} and {m:Toyota} of the {reviews} reviews we read), with praise for knowledgeable staff and good communication. It doesn't publish service prices, and we found no owner-forum discussions yet; checked 6 November 2026."
+  },
+  "sss-garage-c333": {
+    "answer": "SSS Garage in Al Qusais is a Jeep specialist: {m:Jeep} of the {reviews} Google reviews we read mention a Jeep, mostly the Wrangler, with praise for knowledgeable staff, fast turnaround and fair prices. It doesn't publish service prices; checked 6 November 2026."
+  },
+  "station-one-autos-b408": {
+    "answer": "Station One Autos in Al Quoz is a multi-make garage: the {reviews} reviews we read mention mostly BMW, with praise for honesty and fast turnaround, though no owner forum recommends it yet. Its website lists a Range Rover minor service at AED 799 and a Toyota minor at AED 250 (VAT not stated); checked 10 to 27 November 2026."
+  },
+  "vaahan-garage-jeep-dodge-ram-chrysler-specialists-4f32": {
+    "answer": "Vaahan Garage in Al Ttay is a Jeep, Dodge and Chrysler specialist: {m:Dodge} of the {reviews} reviews we read mention a Dodge and {m:Jeep} a Jeep, and {reddit} Reddit discussions (latest 2026) recommend it, including for the Wrangler. It doesn't publish service prices; checked 6 November 2026."
+  },
+  "octane-car-service-web": {
+    "answer": "Octane Car Service in Ras Al Khor is a BMW specialist recommended in {reddit} Reddit discussions (2020–2026), for the 5 Series, 7 Series and X models among others, and {m:BMW} of the {reviews} reviews we read mention a BMW. It doesn't publish service prices; checked 10 November 2026."
+  },
+  "project-11-independent-porsche-specialists-2ca2": {
+    "answer": "Project 11 in Al Quoz is an independent Porsche specialist recommended in {reddit} Reddit discussions (2023–2026), often for the Cayenne and Macan and for pre-purchase inspections; {m:Porsche} of the {reviews} reviews we read mention a Porsche. One owner reported paying about AED 900 for a 911 inspection (Reddit, September 2023); checked 6 November 2026."
+  },
+  "pgr-web": {
+    "answer": "PGR in Dubai Investment Park 2 is a Volkswagen specialist recommended for the Golf R and GTI in {reddit} Reddit discussions (2023–2026), and {m:Volkswagen} of the {reviews} reviews we read mention a VW. It doesn't publish service prices; checked 11 November 2026."
   }
 }

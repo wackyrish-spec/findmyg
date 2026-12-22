@@ -1,4 +1,5 @@
 ---
+import PAGE_ANSWERS from "../../../../content/page-answers.json";
 import ListPage from "../../../../components/ListPage.astro";
 import { guideFor } from "../../../../lib/guides.js";
 import { BRANDS, intro, modelIndexable, splitBrand, dealerPrices, DEALER_NOTES, dealerVsIndie, modelOwners, commonProblems, modelAnswer } from "../../../../lib/data.js";
@@ -19,6 +20,7 @@ const L = splitBrand([...m.garages, ...rest], b.make, m.model);
   description={it?.description || `Where to fix a ${b.make} ${m.model} in Dubai: independent garages that owners recommend for the ${m.model}, with the evidence for each.`}
   h1={it?.h1 || `${b.make} ${m.model} specialists in Dubai`}
   lead={`Garages owners recommend for the ${m.model} come first, followed by other ${b.make} specialists with review evidence.`}
+  answerBox={PAGE_ANSWERS[`/dubai/${b.slug}/${m.slug}/`]}
   answer={modelAnswer(b, m, L.ranked, guideFor(b.slug, m.slug)?.fm.price_fact)}
   introText={it?.text}
   faq={it?.faq || []}

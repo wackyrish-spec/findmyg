@@ -5,7 +5,7 @@
   "private": true,
   "scripts": {
     "dev": "astro dev",
-    "build": "astro build && node scripts/check-html.mjs && node scripts/check-cards.mjs",
+    "build": "astro build && node scripts/check-html.mjs && node scripts/check-cards.mjs && node scripts/check-answers.mjs",
     "preview": "astro preview",
     "lastmod": "node scripts/lastmod-map.mjs"
   },
