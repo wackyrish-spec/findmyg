@@ -40,6 +40,11 @@ ${models.map(({ b, m }) => line(`${m.model.startsWith(b.make) ? m.model : `${b.m
 ## Service cost guides
 ${GUIDES.filter((g) => g.live).map((g) => line(g.fm.h1 || g.fm.title, g.url, "sourced, dated prices")).join("\n")}
 
+## Open data
+${line("Dubai Service Price Index", "/dubai/service-price-index/", "dealer vs independent service prices, sourced and dated")}
+${line("Price index data (CSV)", "/dubai/service-price-index/prices.csv", "CC BY 4.0, one row per published price, with source URL and date")}
+${line("Price index data (JSON)", "/dubai/service-price-index/prices.json", "same data, JSON")}
+
 ## Known issues by model
 ${issues.map((i) => line(i.name, i.url)).join("\n")}
 

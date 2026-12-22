@@ -90,6 +90,14 @@ For these makes, the dealer doesn't publish a service price and we don't hold a 
 
 **Why the ranges are wide:** the low end is usually an oil and filter with a quick check, sometimes labour only. The high end usually includes genuine parts, spark plugs, all filters and fluids, and on some menus the gearbox oil. Compare like with like by asking for an itemised quote.
 
+## Download the data
+
+Every garage and dealer price behind this index, one row per published price, with the source link and the date we checked it: [CSV](/dubai/service-price-index/prices.csv) · [JSON](/dubai/service-price-index/prices.json). Owner quotes from forums and third-party estimates are left out of the download.
+
+**Licence.** The KnowsMyCar Dubai Service Price Index is published under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). You can copy, share and build on it, including commercially, if you credit "KnowsMyCar Dubai Service Price Index" with a link to this page. Each price comes from the garage's or dealer's own published price list, linked in the `url` column. Those pages and their content belong to their owners and are not covered by this licence.
+
+*Prices are as each garage or dealer published them on the date shown in `as_of`. They are not quotes or offers from KnowsMyCar or the garage, and the price you're charged will depend on your car, its condition, parts and VAT. Always confirm with the garage first. Listing a garage here is not a recommendation or endorsement, and KnowsMyCar isn't paid by any garage or dealer. Spotted a wrong or out-of-date price, or want yours removed? Email [reply@knowsmycar.com](mailto:reply@knowsmycar.com) and we'll fix it within 7 days.*
+
 ## How we built this index
 
 - **Sources:** 464 price rows from garages' own published price pages and price lists, plus published dealer offers from Porsche, Toyota and Lexus, and one dated owner quote (Land Rover). Checked between 6 Nov and 17 Dec 2026.
