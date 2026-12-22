@@ -7,8 +7,8 @@ export const SITE = {
   operator: import.meta.env.PUBLIC_OPERATOR_NAME || "KnowsMyCar",
   legalUpdated: "6 November 2026",
   emailHello: import.meta.env.PUBLIC_EMAIL_HELLO || "hello@knowsmycar.com",
-  emailReply: import.meta.env.PUBLIC_EMAIL_REPLY || "reply@knowsmycar.com",
-  emailPrivacy: import.meta.env.PUBLIC_EMAIL_PRIVACY || "privacy@knowsmycar.com",
+  emailReply: import.meta.env.PUBLIC_EMAIL_REPLY || "hello@knowsmycar.com",
+  emailPrivacy: import.meta.env.PUBLIC_EMAIL_PRIVACY || "hello@knowsmycar.com",
   // Indexing went on 2026-11-10. Only the production build (main) is indexable; branch previews stay noindex.
   // PUBLIC_INDEXING=off in Cloudflare closes the whole site again; =on forces it open.
   indexing: import.meta.env.PUBLIC_INDEXING === "on" || (import.meta.env.PUBLIC_INDEXING !== "off" && (process.env.CF_PAGES_BRANCH || "main") === "main"),

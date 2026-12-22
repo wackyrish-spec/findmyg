@@ -4,7 +4,7 @@
 import { readFileSync } from "node:fs";
 
 export const LICENCE_LINE = (ym) => `KnowsMyCar Dubai Service Price Index, ${ym}. Licence: CC BY 4.0 (creativecommons.org/licenses/by/4.0). Credit: "KnowsMyCar Dubai Service Price Index" with a link to knowsmycar.com/dubai/service-price-index/. Prices as published by each garage or dealer on the as_of date; not quotes. Source pages remain their owners' property.`;
-export const DISCLAIMER = "Prices are as each garage or dealer published them on the date shown in as_of. They are not quotes or offers from KnowsMyCar or the garage, and the price you're charged will depend on your car, its condition, parts and VAT. Always confirm with the garage first. Listing a garage here is not a recommendation or endorsement, and KnowsMyCar isn't paid by any garage or dealer. Spotted a wrong or out-of-date price, or want yours removed? Email reply@knowsmycar.com and we'll fix it within 7 days.";
+export const DISCLAIMER = "Prices are as each garage or dealer published them on the date shown in as_of. They are not quotes or offers from KnowsMyCar or the garage, and the price you're charged will depend on your car, its condition, parts and VAT. Always confirm with the garage first. Listing a garage here is not a recommendation or endorsement, and KnowsMyCar isn't paid by any garage or dealer. Spotted a wrong or out-of-date price, or want yours removed? Email hello@knowsmycar.com and we'll fix it within 7 days.";
 export const COLUMNS = ["garage_id", "garage", "business_type", "make", "model", "job", "aed_low", "aed_high", "vat", "source", "url", "as_of", "includes"];
 
 function parse(text) {
