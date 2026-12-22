@@ -92,15 +92,17 @@ For these makes, the dealer doesn't publish a service price and we don't hold a 
 
 ## Download the data
 
-Every garage and dealer price behind this index, one row per published price, with the source link and the date we checked it: [CSV](/dubai/service-price-index/prices.csv) · [JSON](/dubai/service-price-index/prices.json). Owner quotes from forums and third-party estimates are left out of the download.
+Every garage and dealer price behind this index: 456 published prices, one row each, with the source link and the date we checked it. Owner quotes from forums and third-party estimates are left out.
+
+<p class="dlbtns"><a class="btn outline" href="/dubai/service-price-index/prices.csv" download>Download CSV</a> <a class="btn outline" href="/dubai/service-price-index/prices.json" download>Download JSON</a></p>
 
 **Licence.** The KnowsMyCar Dubai Service Price Index is published under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). You can copy, share and build on it, including commercially, if you credit "KnowsMyCar Dubai Service Price Index" with a link to this page. Each price comes from the garage's or dealer's own published price list, linked in the `url` column. Those pages and their content belong to their owners and are not covered by this licence.
 
-*Prices are as each garage or dealer published them on the date shown in `as_of`. They are not quotes or offers from KnowsMyCar or the garage, and the price you're charged will depend on your car, its condition, parts and VAT. Always confirm with the garage first. Listing a garage here is not a recommendation or endorsement, and KnowsMyCar isn't paid by any garage or dealer. Spotted a wrong or out-of-date price, or want yours removed? Email [reply@knowsmycar.com](mailto:reply@knowsmycar.com) and we'll fix it within 7 days.*
+<p class="muted">Prices are as each garage or dealer published them on the date shown in <code>as_of</code>. They are not quotes or offers from KnowsMyCar or the garage, and the price you're charged will depend on your car, its condition, parts and VAT. Always confirm with the garage first. Listing a garage here is not a recommendation or endorsement, and KnowsMyCar isn't paid by any garage or dealer. Spotted a wrong or out-of-date price, or want yours removed? Email <a href="mailto:reply@knowsmycar.com">reply@knowsmycar.com</a> and we'll fix it within 7 days.</p>
 
 ## How we built this index
 
-- **Sources:** 464 price rows from garages' own published price pages and price lists, plus published dealer offers from Porsche, Toyota and Lexus, and one dated owner quote (Land Rover). Checked between 6 Nov and 17 Dec 2026.
+- **Sources:** 456 published prices (download below) from garages' own published price pages and price lists, plus published dealer offers from Porsche, Toyota and Lexus, and one dated owner quote (Land Rover). Checked between 6 Nov and 17 Dec 2026.
 - **No estimates:** we only show a dealer price when the dealer publishes it or an owner posted a dated quote. Where neither exists, there is no dealer column, rather than a guess.
 - **Left out:** rows without a source link or date, brake prices that include discs or don't say which axle, single prices without a range counted as both low and high, prices for discontinued models, and one set of brake rows we're re-checking with the garage's page.
 - **VAT:** where a garage publishes prices excluding VAT, we've added 5% and say "incl. VAT". Otherwise we show the price as published, marked "VAT not stated".
