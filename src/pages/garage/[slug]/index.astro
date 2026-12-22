@@ -7,7 +7,7 @@ import GSEO from "../../../content/garage-seo.json";
 import { SITE } from "../../../lib/site.js";
 import { isIndexableUrl } from "../../../lib/indexable.js";
 import GarageKeyFacts from "../../../components/GarageKeyFacts.astro";
-import { foundingModel, communityThreads, sourceKind, groupReports, ALL_GARAGES, garageIndexable, slugify, DATA_UPDATED, benchmarks, BENCH_SRC, aedRange, structLine, stripAside } from "../../../lib/data.js";
+import { foundingModel, communityThreads, sourceKind, groupReports, ALL_GARAGES, garageIndexable, slugify, DATA_UPDATED, benchmarks, BENCH_SRC, aedRange, structLine, stripAside, fillAnswer } from "../../../lib/data.js";
 export function getStaticPaths() {
   return ALL_GARAGES.map((g) => ({ params: { slug: g.slug }, props: { g } }));
 }
@@ -122,7 +122,7 @@ const desc1 = g.isDealer
 // Karim 9 Dec: the template meta starts with "<Name> in <area>, Dubai:" when that keeps it within 160 characters.
 const desc0a = desc0 && areaOK && `${tName} in ${areaT}, Dubai: ${desc0}`.length <= 160 ? `${tName} in ${areaT}, Dubai: ${desc0}` : desc0;
 // Karim 22 Dec (Bet 1, seo/garage-answers/): optional 2-sentence answer box under the H1; also the meta when no description override.
-const answerBox = typeof ovSeo.answer === "string" ? ovSeo.answer.trim() : "";
+const answerBox = typeof ovSeo.answer === "string" ? fillAnswer(ovSeo.answer.trim(), g.slug) : "";
 const desc = ovSeo.description || answerBox || desc0a || desc1;
 // "More for your {Make}": brand, model, service-cost and issues pages, only when indexable (same list as the sitemap).
 const moreLinks = g.isDealer ? [] : realSpecs.flatMap((sp) => {
