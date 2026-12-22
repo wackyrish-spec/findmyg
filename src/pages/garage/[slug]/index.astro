@@ -121,7 +121,9 @@ const desc1 = g.isDealer
   : `${tName}, an independent garage in ${placeT}. Reviews, contact details and directions.`;
 // Karim 9 Dec: the template meta starts with "<Name> in <area>, Dubai:" when that keeps it within 160 characters.
 const desc0a = desc0 && areaOK && `${tName} in ${areaT}, Dubai: ${desc0}`.length <= 160 ? `${tName} in ${areaT}, Dubai: ${desc0}` : desc0;
-const desc = ovSeo.description || desc0a || desc1;
+// Karim 22 Dec (Bet 1, seo/garage-answers/): optional 2-sentence answer box under the H1; also the meta when no description override.
+const answerBox = typeof ovSeo.answer === "string" ? ovSeo.answer.trim() : "";
+const desc = ovSeo.description || answerBox || desc0a || desc1;
 // "More for your {Make}": brand, model, service-cost and issues pages, only when indexable (same list as the sitemap).
 const moreLinks = g.isDealer ? [] : realSpecs.flatMap((sp) => {
   const b = `/dubai/${sp.makeSlug}/`;
@@ -204,6 +206,7 @@ const kfDate = g.checked_at || g.google?.asOf || DATA_UPDATED;
         {g.isDealer ? <span class="dealer">Main dealer</span> : g.business_type && g.business_type !== "workshop" && <span class="biztag">Also sells parts</span>}
       </div>
       <h1 class={g.name.length > 40 ? "long" : undefined}>{g.name}</h1>
+      {answerBox && <p class="answer">{answerBox}</p>}
       {evidenced && !g.isDealer && (why1 || threadsN >= 2) && (
         <p class="whyline">{threadsN >= 2 && <>Owners recommend it{realSpecs[0] ? <> for {realSpecs[0].models[0] ? "the " : ""}<b>{realSpecs[0].models[0] || realSpecs[0].make}</b></> : ""} in <b>{threadsN}</b> {srcKind}. </>}{why1 && (/^\d+ of \d+/.test(why1) ? <><b>{why1.match(/^\d+ of \d+/)[0]}</b>{why1.replace(/^\d+ of \d+/, "")}.</> : <>{why1}.</>)} <a href="#evidence">How we know</a><span class="setlink"> · <button class="linkbtn" type="button" data-setcar>Set your car to check the match</button></span></p>
       )}

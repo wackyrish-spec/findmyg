@@ -9,7 +9,7 @@ import { SITE } from "../lib/site.js";
 import { DATA_UPDATED, fmtDate, basisCounts } from "../lib/data.js";
 const {
   title, description, h1, lead, introText = null, garages, make = null, model = null,
-  noindex, crumbs = [], related = [], pathKey, ogImage, makeFilter = [], dvi = [], dviNote = null, modelChips = [], problems = [], owners = null, faq = [], answer = null,
+  noindex, crumbs = [], related = [], pathKey, ogImage, makeFilter = [], dvi = [], dviNote = null, modelChips = [], problems = [], owners = null, faq = [], answer = null, answerBox = null,
   priceTable = null, notes = null, evidNotes = null, outside = [], others = [], othersLabel = "Also in Dubai, no reviews for your car yet", dealers = [], dealerPrices = [], dealerNote = null, updated = null, costLinks = null,
 } = Astro.props;
 // A page can pass its own data date (Sharjah: the newest check of its garages); else the site-wide one.
@@ -49,8 +49,9 @@ const faqLd = faq.length ? { "@context": "https://schema.org", "@type": "FAQPage
   <div class="wrap">
     <div class="rhead"><div>
       <h1>{h1}</h1>
+      {answerBox && <p class="answer">{answerBox}</p>}
       {!kfMoves && (R > 0 || UPD) && <p class="basis">{R > 0 && <>We read <b>{R.toLocaleString("en-US")}</b> reviews{T > 0 && <> and <b>{T}</b> Reddit and forum discussions</>} to find these. </>}{UPD && <>Updated <time datetime={UPD}>{fmtDate(UPD)}</time>.</>}</p>}
-      {!kfMoves && <p class="answer">{ans1}</p>}
+      {!kfMoves && !answerBox && <p class="answer">{ans1}</p>}
       <KeyFacts updated={UPD} answer={ans1} reviews={R} threads={T} auto={autoKF} absorb={kfMoves} quote={make ? { make, model } : null} />
       <div class="ctrls">
         <button class="pill ctl" type="button" data-setcar><span data-carset>Set your car</span></button>
