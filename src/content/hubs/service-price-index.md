@@ -98,7 +98,7 @@ Every garage and dealer price behind this index: 456 published prices, one row e
 
 **Licence.** The KnowsMyCar Dubai Service Price Index is published under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). You can copy, share and build on it, including commercially, if you credit "KnowsMyCar Dubai Service Price Index" with a link to this page. Each price comes from the garage's or dealer's own published price list, linked in the `url` column. Those pages and their content belong to their owners and are not covered by this licence.
 
-<p class="muted">Prices are as each garage or dealer published them on the date shown in <code>as_of</code>. They are not quotes or offers from KnowsMyCar or the garage, and the price you're charged will depend on your car, its condition, parts and VAT. Always confirm with the garage first. Listing a garage here is not a recommendation or endorsement, and KnowsMyCar isn't paid by any garage or dealer. Spotted a wrong or out-of-date price, or want yours removed? Email <a href="mailto:reply@knowsmycar.com">reply@knowsmycar.com</a> and we'll fix it within 7 days.</p>
+<p class="muted">Prices are as each garage or dealer published them on the date shown in <code>as_of</code>. They are not quotes or offers from KnowsMyCar or the garage, and the price you're charged will depend on your car, its condition, parts and VAT. Always confirm with the garage first. Listing a garage here is not a recommendation or endorsement, and KnowsMyCar isn't paid by any garage or dealer. Spotted a wrong or out-of-date price, or want yours removed? Email <a href="mailto:hello@knowsmycar.com">hello@knowsmycar.com</a> and we'll fix it within 7 days.</p>
 
 ## How we built this index
 
