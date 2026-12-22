@@ -61,7 +61,11 @@ const article = { "@context": "https://schema.org", "@type": "Article", headline
   publisher: { "@type": "Organization", "@id": "https://knowsmycar.com/#org", name: "KnowsMyCar" } };
 // Price index (8 Dec): Dataset markup next to Article, per Karim's copy.
 const dataLd = g.hub ? [{ "@context": "https://schema.org", "@type": "Dataset", name: fm.h1 || fm.title, description: fm.description, url: pageUrl,
-  dateModified: g.updated, creator: { "@type": "Organization", name: "KnowsMyCar" }, spatialCoverage: "Dubai, United Arab Emirates", temporalCoverage: "2026-11/2026-12" }] : [];
+  dateModified: g.updated, creator: { "@type": "Organization", name: "KnowsMyCar" }, spatialCoverage: "Dubai, United Arab Emirates", temporalCoverage: "2026-11/2026-12",
+  // Open dataset (22 Dec, Hannah's licence note): CC BY 4.0, CSV + JSON downloads.
+  ...(g.url === "/dubai/service-price-index/" ? { license: "https://creativecommons.org/licenses/by/4.0/", isAccessibleForFree: true,
+    distribution: [{ "@type": "DataDownload", encodingFormat: "text/csv", contentUrl: "https://knowsmycar.com/dubai/service-price-index/prices.csv" },
+                   { "@type": "DataDownload", encodingFormat: "application/json", contentUrl: "https://knowsmycar.com/dubai/service-price-index/prices.json" }] } : {}) }] : [];
 const faqLd = g.faq.length ? [{ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: g.faq.map((x) => ({ "@type": "Question", name: x.q, acceptedAnswer: { "@type": "Answer", text: x.a } })) }] : [];
 // Cross-links: a model guide links its brand guide and vice versa.
 const siblings = g.service ? [] : GUIDES.filter((x) => x !== g && x.make === g.make && x.live);
