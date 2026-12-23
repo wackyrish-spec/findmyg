@@ -5402,7 +5402,16 @@
           "source": "garage's own price list",
           "url": "https://mercedes-benz.silberarrows.com/service-pricing",
           "as_of": "2026-11-07",
-          "note": "starting price ('from')"
+          "note": "starting price ('from')",
+          "price_history": [
+            {
+              "date": "2026-12-22",
+              "value": 1247,
+              "vat": "published excl. VAT; 5% added",
+              "change": "none"
+            }
+          ],
+          "last_checked": "2026-12-22"
         },
         {
           "job": "minor_service",
@@ -5417,7 +5426,16 @@
           "source": "garage's own price list",
           "url": "https://mercedes-benz.silberarrows.com/service-pricing",
           "as_of": "2026-11-07",
-          "note": "starting price ('from')"
+          "note": "starting price ('from')",
+          "price_history": [
+            {
+              "date": "2026-12-22",
+              "value": 1247,
+              "vat": "published excl. VAT; 5% added",
+              "change": "none"
+            }
+          ],
+          "last_checked": "2026-12-22"
         },
         {
           "job": "minor_service",
@@ -5432,7 +5450,16 @@
           "source": "garage's own price list",
           "url": "https://mercedes-benz.silberarrows.com/service-pricing",
           "as_of": "2026-11-07",
-          "note": "starting price ('from')"
+          "note": "starting price ('from')",
+          "price_history": [
+            {
+              "date": "2026-12-22",
+              "value": 1361,
+              "vat": "published excl. VAT; 5% added",
+              "change": "none"
+            }
+          ],
+          "last_checked": "2026-12-22"
         },
         {
           "job": "minor_service",
@@ -5447,7 +5474,16 @@
           "source": "garage's own price list",
           "url": "https://mercedes-benz.silberarrows.com/service-pricing",
           "as_of": "2026-11-07",
-          "note": "starting price ('from')"
+          "note": "starting price ('from')",
+          "price_history": [
+            {
+              "date": "2026-12-22",
+              "value": 1764,
+              "vat": "published excl. VAT; 5% added",
+              "change": "none"
+            }
+          ],
+          "last_checked": "2026-12-22"
         },
         {
           "job": "minor_service",
@@ -5462,7 +5498,16 @@
           "source": "garage's own price list",
           "url": "https://mercedes-benz.silberarrows.com/service-pricing",
           "as_of": "2026-11-07",
-          "note": "starting price ('from')"
+          "note": "starting price ('from')",
+          "price_history": [
+            {
+              "date": "2026-12-22",
+              "value": 1247,
+              "vat": "published excl. VAT; 5% added",
+              "change": "none"
+            }
+          ],
+          "last_checked": "2026-12-22"
         },
         {
           "job": "minor_service",
@@ -5477,6 +5522,105 @@
           "source": "garage's own price list",
           "url": "https://mercedes-benz.silberarrows.com/service-pricing",
           "as_of": "2026-11-07",
+          "note": "starting price ('from')",
+          "price_history": [
+            {
+              "date": "2026-12-22",
+              "value": 1361,
+              "vat": "published excl. VAT; 5% added",
+              "change": "none"
+            }
+          ],
+          "last_checked": "2026-12-22"
+        },
+        {
+          "job": "major_service",
+          "make": "Mercedes-Benz",
+          "model": "A / C / CLA / CLE",
+          "aed_low": 1701,
+          "aed_high": 1701,
+          "aed_original": 1620,
+          "vat": "published excl. VAT; 5% added",
+          "includes_parts": true,
+          "includes": "Service B per Daimler schedule, parts + labour",
+          "source": "garage's own price list",
+          "url": "https://mercedes-benz.silberarrows.com/service-pricing",
+          "as_of": "2026-12-22",
+          "note": "starting price ('from')"
+        },
+        {
+          "job": "major_service",
+          "make": "Mercedes-Benz",
+          "model": "E / CLS",
+          "aed_low": 1890,
+          "aed_high": 1890,
+          "aed_original": 1800,
+          "vat": "published excl. VAT; 5% added",
+          "includes_parts": true,
+          "includes": "Service B per Daimler schedule, parts + labour",
+          "source": "garage's own price list",
+          "url": "https://mercedes-benz.silberarrows.com/service-pricing",
+          "as_of": "2026-12-22",
+          "note": "starting price ('from')"
+        },
+        {
+          "job": "major_service",
+          "make": "Mercedes-Benz",
+          "model": "S / CL",
+          "aed_low": 2041,
+          "aed_high": 2041,
+          "aed_original": 1944,
+          "vat": "published excl. VAT; 5% added",
+          "includes_parts": true,
+          "includes": "Service B per Daimler schedule, parts + labour",
+          "source": "garage's own price list",
+          "url": "https://mercedes-benz.silberarrows.com/service-pricing",
+          "as_of": "2026-12-22",
+          "note": "starting price ('from')"
+        },
+        {
+          "job": "major_service",
+          "make": "Mercedes-Benz",
+          "model": "G-Class",
+          "aed_low": 2772,
+          "aed_high": 2772,
+          "aed_original": 2640,
+          "vat": "published excl. VAT; 5% added",
+          "includes_parts": true,
+          "includes": "Service B per Daimler schedule, parts + labour",
+          "source": "garage's own price list",
+          "url": "https://mercedes-benz.silberarrows.com/service-pricing",
+          "as_of": "2026-12-22",
+          "note": "starting price ('from')"
+        },
+        {
+          "job": "major_service",
+          "make": "Mercedes-Benz",
+          "model": "GLA / GLB / GLC",
+          "aed_low": 1701,
+          "aed_high": 1701,
+          "aed_original": 1620,
+          "vat": "published excl. VAT; 5% added",
+          "includes_parts": true,
+          "includes": "Service B per Daimler schedule, parts + labour",
+          "source": "garage's own price list",
+          "url": "https://mercedes-benz.silberarrows.com/service-pricing",
+          "as_of": "2026-12-22",
+          "note": "starting price ('from')"
+        },
+        {
+          "job": "major_service",
+          "make": "Mercedes-Benz",
+          "model": "ML / GLE / GL / GLS",
+          "aed_low": 2041,
+          "aed_high": 2041,
+          "aed_original": 1944,
+          "vat": "published excl. VAT; 5% added",
+          "includes_parts": true,
+          "includes": "Service B per Daimler schedule, parts + labour",
+          "source": "garage's own price list",
+          "url": "https://mercedes-benz.silberarrows.com/service-pricing",
+          "as_of": "2026-12-22",
           "note": "starting price ('from')"
         }
       ],
@@ -63293,7 +63437,16 @@
           "source": "garage's own website",
           "url": "https://britfix.ae/brands/mercedes-benz",
           "as_of": "2026-12-03",
-          "note": "'from' range"
+          "note": "'from' range",
+          "price_history": [
+            {
+              "date": "2026-12-22",
+              "value": 1500,
+              "vat": "VAT not stated",
+              "change": "none"
+            }
+          ],
+          "last_checked": "2026-12-22"
         },
         {
           "job": "major_service",
@@ -63307,7 +63460,16 @@
           "source": "garage's own website",
           "url": "https://britfix.ae/brands/mercedes-benz",
           "as_of": "2026-12-03",
-          "note": "'from' range"
+          "note": "'from' range",
+          "price_history": [
+            {
+              "date": "2026-12-22",
+              "value": 3500,
+              "vat": "VAT not stated",
+              "change": "none"
+            }
+          ],
+          "last_checked": "2026-12-22"
         },
         {
           "job": "major_service",
@@ -63321,7 +63483,16 @@
           "source": "garage's own website",
           "url": "https://britfix.ae/brands/mercedes-benz",
           "as_of": "2026-12-03",
-          "note": "'from' range"
+          "note": "'from' range",
+          "price_history": [
+            {
+              "date": "2026-12-22",
+              "value": 2800,
+              "vat": "VAT not stated",
+              "change": "none"
+            }
+          ],
+          "last_checked": "2026-12-22"
         },
         {
           "job": "major_service",
@@ -63335,7 +63506,16 @@
           "source": "garage's own website",
           "url": "https://britfix.ae/brands/mercedes-benz",
           "as_of": "2026-12-03",
-          "note": "'from' range"
+          "note": "'from' range",
+          "price_history": [
+            {
+              "date": "2026-12-22",
+              "value": 2000,
+              "vat": "VAT not stated",
+              "change": "none"
+            }
+          ],
+          "last_checked": "2026-12-22"
         },
         {
           "job": "minor_service",
@@ -63574,6 +63754,48 @@
           "url": "https://britfix.ae/brands/volkswagen/minor-service",
           "as_of": "2026-12-17",
           "note": "per-model table range ('from' / 'up to')"
+        },
+        {
+          "job": "major_service",
+          "make": "Mercedes-Benz",
+          "model": "E-Class (W213)",
+          "aed_low": 1100,
+          "aed_high": 1100,
+          "vat": "VAT not stated",
+          "includes_parts": null,
+          "includes": "major service",
+          "source": "garage's own website",
+          "url": "https://britfix.ae/brands/mercedes-benz",
+          "as_of": "2026-12-22",
+          "note": "starting price ('from'); indicative"
+        },
+        {
+          "job": "major_service",
+          "make": "Mercedes-Benz",
+          "model": "GLE (W167)",
+          "aed_low": 1200,
+          "aed_high": 1200,
+          "vat": "VAT not stated",
+          "includes_parts": null,
+          "includes": "major service",
+          "source": "garage's own website",
+          "url": "https://britfix.ae/brands/mercedes-benz",
+          "as_of": "2026-12-22",
+          "note": "starting price ('from'); indicative"
+        },
+        {
+          "job": "major_service",
+          "make": "Mercedes-Benz",
+          "model": "S-Class (W222/W223)",
+          "aed_low": 1300,
+          "aed_high": 1300,
+          "vat": "VAT not stated",
+          "includes_parts": null,
+          "includes": "major service",
+          "source": "garage's own website",
+          "url": "https://britfix.ae/brands/mercedes-benz",
+          "as_of": "2026-12-22",
+          "note": "starting price ('from'); indicative"
         }
       ],
       "evidence_summary": "Its own website quotes work on BMW, Land Rover, Porsche, Mercedes-Benz (not owner evidence).",
@@ -70138,8 +70360,8 @@
         }
       ],
       "external_reviews": [],
-      "review_summary": "",
-      "reviews_analysed": 0,
+      "review_summary": "Google rating 4.3 from 2079 reviews. In the 10 most relevant reviews we read, customers mostly bring Nissan and Volkswagen; praise centres on honesty, clear explanations, knowledgeable staff.",
+      "reviews_analysed": 10,
       "sources": [
         {
           "type": "google_places",
@@ -70153,7 +70375,60 @@
       "evidence_summary": "",
       "worth_the_drive": false,
       "added_by": "data (places_match)",
-      "checked_at": "2026-11-16"
+      "checked_at": "2026-12-22",
+      "model_mentions": {
+        "source": "Google reviews read",
+        "reviews_read": 10,
+        "as_of": "2026-12-22",
+        "counts": {
+          "Nissan": {
+            "Patrol": 1
+          },
+          "Volkswagen": {
+            "Teramont": 1
+          }
+        }
+      },
+      "review_themes": {
+        "source": "Google reviews read",
+        "reviews_read": 10,
+        "low_rated_read": 4,
+        "as_of": "2026-12-22",
+        "praise_counts": {
+          "honest": 3,
+          "explains": 1,
+          "knows_its_stuff": 1
+        },
+        "complaint_counts": {
+          "overcharged": 1,
+          "poor_communication": 3,
+          "slow": 1,
+          "upsell": 1
+        },
+        "complaint_counts_public": false,
+        "note": "Counts of reviews mentioning each theme (praise from 4-5 star, complaints from 1-2 star). complaint_counts are internal only: never shown on the site."
+      },
+      "problem_counts": {
+        "source": "Google reviews read",
+        "reviews_read": 10,
+        "as_of": "2026-12-22",
+        "counts": {
+          "suspension": 1,
+          "service": 2,
+          "gearbox": 1,
+          "steering": 1
+        }
+      },
+      "price_signal": {
+        "reviews_read": 10,
+        "price_mentions": 3,
+        "fair": 0,
+        "expensive": 1,
+        "cheap": 0,
+        "as_of": "2026-12-22",
+        "jobs": []
+      },
+      "reviews_source": "SerpApi google_maps_reviews (first page)"
     },
     {
       "id": "al-gouth-auto-repairing-garage-ebee",
@@ -70531,8 +70806,8 @@
         }
       ],
       "external_reviews": [],
-      "review_summary": "",
-      "reviews_analysed": 0,
+      "review_summary": "Google rating 4 from 101 reviews. In the 10 most relevant reviews we read, customers mostly bring Nissan; praise centres on knowledgeable staff, speed, honesty.",
+      "reviews_analysed": 10,
       "sources": [
         {
           "type": "google_places",
@@ -70554,8 +70829,64 @@
       "evidence_summary": "",
       "worth_the_drive": false,
       "added_by": "data (places_match)",
-      "checked_at": "2026-11-18",
-      "whatsapp_basis": "phone from garage's listing (UAE mobile)"
+      "checked_at": "2026-12-22",
+      "whatsapp_basis": "phone from garage's listing (UAE mobile)",
+      "model_mentions": {
+        "source": "Google reviews read",
+        "reviews_read": 10,
+        "as_of": "2026-12-22",
+        "counts": {
+          "Nissan": {
+            "Patrol": 1
+          }
+        }
+      },
+      "review_themes": {
+        "source": "Google reviews read",
+        "reviews_read": 10,
+        "low_rated_read": 2,
+        "as_of": "2026-12-22",
+        "praise_counts": {
+          "knows_its_stuff": 5,
+          "fair_price": 1,
+          "fast": 3,
+          "honest": 2,
+          "explains": 1
+        },
+        "complaint_counts": {
+          "slow": 1,
+          "poor_communication": 1
+        },
+        "complaint_counts_public": false,
+        "note": "Counts of reviews mentioning each theme (praise from 4-5 star, complaints from 1-2 star). complaint_counts are internal only: never shown on the site."
+      },
+      "problem_counts": {
+        "source": "Google reviews read",
+        "reviews_read": 10,
+        "as_of": "2026-12-22",
+        "counts": {
+          "suspension": 5,
+          "gearbox": 1,
+          "service": 1
+        }
+      },
+      "price_signal": {
+        "reviews_read": 10,
+        "price_mentions": 4,
+        "fair": 1,
+        "expensive": 0,
+        "cheap": 0,
+        "as_of": "2026-12-22",
+        "jobs": []
+      },
+      "reviews_source": "SerpApi google_maps_reviews (first page)",
+      "make_review_search": {
+        "make": "Nissan",
+        "matching_positive_reviews": 1,
+        "method": "Google review search for 'Patrol' (first page)",
+        "as_of": "2026-12-22",
+        "note": "Separate from reviews_analysed: a keyword search, so not a share of all reviews."
+      }
     },
     {
       "id": "german-auto-repair-dubai-brake-pads-replacement-ac-2ccc",
@@ -70593,8 +70924,8 @@
         }
       ],
       "external_reviews": [],
-      "review_summary": "",
-      "reviews_analysed": 0,
+      "review_summary": "Google rating 5 from 5 reviews. In the 5 most relevant reviews we read, customers mostly bring Porsche and MINI; praise centres on honesty, knowledgeable staff, speed.",
+      "reviews_analysed": 5,
       "sources": [
         {
           "type": "google_places",
@@ -70616,8 +70947,66 @@
       "evidence_summary": "",
       "worth_the_drive": false,
       "added_by": "data (places_match)",
-      "checked_at": "2026-11-18",
-      "whatsapp_basis": "phone from garage's listing (UAE mobile)"
+      "checked_at": "2026-12-22",
+      "whatsapp_basis": "phone from garage's listing (UAE mobile)",
+      "model_mentions": {
+        "source": "Google reviews read",
+        "reviews_read": 5,
+        "as_of": "2026-12-22",
+        "counts": {
+          "Porsche": {
+            "Macan": 1,
+            "Cayman": 1
+          },
+          "MINI": {
+            "Cooper": 2
+          }
+        }
+      },
+      "review_themes": {
+        "source": "Google reviews read",
+        "reviews_read": 5,
+        "low_rated_read": 0,
+        "as_of": "2026-12-22",
+        "praise_counts": {
+          "knows_its_stuff": 1,
+          "fast": 1,
+          "honest": 2,
+          "communicates": 1,
+          "fair_price": 1,
+          "explains": 1
+        },
+        "complaint_counts": {},
+        "complaint_counts_public": false,
+        "note": "Counts of reviews mentioning each theme (praise from 4-5 star, complaints from 1-2 star). complaint_counts are internal only: never shown on the site."
+      },
+      "problem_counts": {
+        "source": "Google reviews read",
+        "reviews_read": 5,
+        "as_of": "2026-12-22",
+        "counts": {
+          "suspension": 2,
+          "oil_leak": 1,
+          "service": 1
+        }
+      },
+      "price_signal": {
+        "reviews_read": 5,
+        "price_mentions": 2,
+        "fair": 1,
+        "expensive": 0,
+        "cheap": 0,
+        "as_of": "2026-12-22",
+        "jobs": []
+      },
+      "reviews_source": "SerpApi google_maps_reviews (first page)",
+      "make_review_search": {
+        "make": "Audi",
+        "matching_positive_reviews": 0,
+        "method": "Google review search for 'Audi' (first page)",
+        "as_of": "2026-12-22",
+        "note": "Separate from reviews_analysed: a keyword search, so not a share of all reviews."
+      }
     },
     {
       "id": "bosch-car-service-top-technology-cars-llc-8183",
@@ -70761,8 +71150,8 @@
         }
       ],
       "external_reviews": [],
-      "review_summary": "",
-      "reviews_analysed": 0,
+      "review_summary": "Google rating 4.5 from 456 reviews. In the 10 most relevant reviews we read, customers mostly bring Toyota; praise centres on fair prices, honesty, clear explanations.",
+      "reviews_analysed": 10,
       "sources": [
         {
           "type": "google_places",
@@ -70784,7 +71173,54 @@
       "evidence_summary": "",
       "worth_the_drive": false,
       "added_by": "data (places_match)",
-      "checked_at": "2026-11-18"
+      "checked_at": "2026-12-22",
+      "model_mentions": {
+        "source": "Google reviews read",
+        "reviews_read": 10,
+        "as_of": "2026-12-22",
+        "counts": {
+          "Toyota": {
+            "Corolla": 1
+          }
+        }
+      },
+      "review_themes": {
+        "source": "Google reviews read",
+        "reviews_read": 10,
+        "low_rated_read": 1,
+        "as_of": "2026-12-22",
+        "praise_counts": {
+          "fair_price": 4,
+          "communicates": 1,
+          "explains": 2,
+          "fast": 2,
+          "honest": 3,
+          "knows_its_stuff": 2
+        },
+        "complaint_counts": {},
+        "complaint_counts_public": false,
+        "note": "Counts of reviews mentioning each theme (praise from 4-5 star, complaints from 1-2 star). complaint_counts are internal only: never shown on the site."
+      },
+      "problem_counts": {
+        "source": "Google reviews read",
+        "reviews_read": 10,
+        "as_of": "2026-12-22",
+        "counts": {
+          "bodywork": 1,
+          "brakes": 1,
+          "overheating": 1
+        }
+      },
+      "price_signal": {
+        "reviews_read": 10,
+        "price_mentions": 4,
+        "fair": 4,
+        "expensive": 0,
+        "cheap": 0,
+        "as_of": "2026-12-22",
+        "jobs": []
+      },
+      "reviews_source": "SerpApi google_maps_reviews (first page)"
     },
     {
       "id": "al-kaser-autos-garage-car-workshop-9d86",
@@ -70824,8 +71260,8 @@
         }
       ],
       "external_reviews": [],
-      "review_summary": "",
-      "reviews_analysed": 0,
+      "review_summary": "Google rating 4.4 from 19 reviews. In the 10 most relevant reviews we read, customers bring a mix of makes; praise centres on communication, knowledgeable staff.",
+      "reviews_analysed": 10,
       "sources": [
         {
           "type": "google_places",
@@ -70847,8 +71283,52 @@
       "evidence_summary": "",
       "worth_the_drive": false,
       "added_by": "data (places_match)",
-      "checked_at": "2026-11-18",
-      "whatsapp_basis": "phone from garage's listing (UAE mobile)"
+      "checked_at": "2026-12-22",
+      "whatsapp_basis": "phone from garage's listing (UAE mobile)",
+      "model_mentions": {
+        "source": "Google reviews read",
+        "reviews_read": 10,
+        "as_of": "2026-12-22",
+        "counts": {}
+      },
+      "review_themes": {
+        "source": "Google reviews read",
+        "reviews_read": 10,
+        "low_rated_read": 2,
+        "as_of": "2026-12-22",
+        "praise_counts": {
+          "communicates": 1,
+          "knows_its_stuff": 1
+        },
+        "complaint_counts": {},
+        "complaint_counts_public": false,
+        "note": "Counts of reviews mentioning each theme (praise from 4-5 star, complaints from 1-2 star). complaint_counts are internal only: never shown on the site."
+      },
+      "problem_counts": {
+        "source": "Google reviews read",
+        "reviews_read": 10,
+        "as_of": "2026-12-22",
+        "counts": {
+          "oil_leak": 1
+        }
+      },
+      "price_signal": {
+        "reviews_read": 10,
+        "price_mentions": 1,
+        "fair": 0,
+        "expensive": 0,
+        "cheap": 0,
+        "as_of": "2026-12-22",
+        "jobs": []
+      },
+      "reviews_source": "SerpApi google_maps_reviews (first page)",
+      "make_review_search": {
+        "make": "Porsche",
+        "matching_positive_reviews": 0,
+        "method": "Google review search for 'Porsche' (first page)",
+        "as_of": "2026-12-22",
+        "note": "Separate from reviews_analysed: a keyword search, so not a share of all reviews."
+      }
     },
     {
       "id": "underground-performance-6b5b",
@@ -70995,8 +71475,8 @@
         }
       ],
       "external_reviews": [],
-      "review_summary": "",
-      "reviews_analysed": 0,
+      "review_summary": "Google rating 4.7 from 112 reviews. In the 10 most relevant reviews we read, customers mostly bring Land Rover and Mercedes-Benz; praise centres on speed, honesty, communication.",
+      "reviews_analysed": 10,
       "sources": [
         {
           "type": "google_places",
@@ -71018,8 +71498,52 @@
       "evidence_summary": "",
       "worth_the_drive": false,
       "added_by": "data (places_match)",
-      "checked_at": "2026-11-19",
-      "whatsapp_basis": "phone from garage's listing (UAE mobile)"
+      "checked_at": "2026-12-22",
+      "whatsapp_basis": "phone from garage's listing (UAE mobile)",
+      "model_mentions": {
+        "source": "Google reviews read",
+        "reviews_read": 10,
+        "as_of": "2026-12-22",
+        "counts": {
+          "Land Rover": {
+            "Range Rover": 1
+          }
+        }
+      },
+      "review_themes": {
+        "source": "Google reviews read",
+        "reviews_read": 10,
+        "low_rated_read": 1,
+        "as_of": "2026-12-22",
+        "praise_counts": {
+          "fast": 2,
+          "honest": 1,
+          "communicates": 1
+        },
+        "complaint_counts": {},
+        "complaint_counts_public": false,
+        "note": "Counts of reviews mentioning each theme (praise from 4-5 star, complaints from 1-2 star). complaint_counts are internal only: never shown on the site."
+      },
+      "problem_counts": {
+        "source": "Google reviews read",
+        "reviews_read": 10,
+        "as_of": "2026-12-22",
+        "counts": {
+          "bodywork": 1,
+          "pre_purchase": 1,
+          "overheating": 1
+        }
+      },
+      "price_signal": {
+        "reviews_read": 10,
+        "price_mentions": 0,
+        "fair": 0,
+        "expensive": 0,
+        "cheap": 0,
+        "as_of": "2026-12-22",
+        "jobs": []
+      },
+      "reviews_source": "SerpApi google_maps_reviews (first page)"
     },
     {
       "id": "abe-automotive-based-experts-8c47",
@@ -78683,19 +79207,19 @@
       "evidence_summary": "",
       "worth_the_drive": false,
       "added_by": "data (places_match)",
-      "checked_at": "2026-12-19",
+      "checked_at": "2026-12-22",
       "whatsapp_basis": "phone from garage's listing (UAE mobile)",
       "model_mentions": {
         "source": "Google reviews read",
         "reviews_read": 0,
-        "as_of": "2026-12-19",
+        "as_of": "2026-12-22",
         "counts": {}
       },
       "review_themes": {
         "source": "Google reviews read",
         "reviews_read": 0,
         "low_rated_read": 0,
-        "as_of": "2026-12-19",
+        "as_of": "2026-12-22",
         "praise_counts": {},
         "complaint_counts": {},
         "complaint_counts_public": false,
@@ -78704,7 +79228,7 @@
       "problem_counts": {
         "source": "Google reviews read",
         "reviews_read": 0,
-        "as_of": "2026-12-19",
+        "as_of": "2026-12-22",
         "counts": {}
       },
       "price_signal": {
@@ -78713,7 +79237,7 @@
         "fair": 0,
         "expensive": 0,
         "cheap": 0,
-        "as_of": "2026-12-19",
+        "as_of": "2026-12-22",
         "jobs": []
       },
       "reviews_source": "SerpApi google_maps_reviews (first page)",
@@ -78721,7 +79245,7 @@
         "make": "Land Rover",
         "matching_positive_reviews": 0,
         "method": "Google review search for 'Range Rover' (first page)",
-        "as_of": "2026-12-19",
+        "as_of": "2026-12-22",
         "note": "Separate from reviews_analysed: a keyword search, so not a share of all reviews."
       }
     },
@@ -78859,7 +79383,7 @@
       "lng": 55.3478114,
       "phone": "052 576 9107",
       "whatsapp": "+971525769107",
-      "website": "",
+      "website": "https://brightsauto.com/",
       "maps_url": "https://www.google.com/maps/search/?api=1&query=Brights%20Auto%20Mechanical%20Repair%20Co.%20L.L.C&query_place_id=ChIJx0ZM7E1nXz4R_ju4d8p6x1s",
       "google_place_id": "ChIJx0ZM7E1nXz4R_ju4d8p6x1s",
       "categories": [
@@ -78956,7 +79480,10 @@
         "method": "Google review search for 'BMW' (first page)",
         "as_of": "2026-12-01",
         "note": "Separate from reviews_analysed: a keyword search, so not a share of all reviews."
-      }
+      },
+      "bosch_partner": true,
+      "bosch_partner_basis": "https://brightsauto.com/german-cars-repair-service",
+      "website_note": "Own website brightsauto.com (phone matches listing) states Bosch authorised Car Service Centre in Dubai (page text seen in search result, 2026-12-22)."
     },
     {
       "id": "caracaltech-motors-llc-014c",
@@ -84903,15 +85430,113 @@
           ],
           "basis": "web listing (census), unverified",
           "as_of": "2026-12-18"
+        },
+        {
+          "make": "Alfa Romeo",
+          "models": [],
+          "url": "https://autobaydubai.com/alfa-romeo-packages/",
+          "note": "Garage's own website claims this make; not owner evidence"
         }
       ],
       "possible_matches": [],
-      "price_examples": [],
+      "price_examples": [
+        {
+          "job": "minor_service",
+          "make": "Alfa Romeo",
+          "model": "4-cylinder",
+          "aed_low": 1075,
+          "aed_high": 1075,
+          "aed_original": 1024,
+          "vat": "published excl. VAT; 5% added",
+          "includes_parts": true,
+          "includes": "oil + filter, AC/air filter clean, inspection, wash",
+          "source": "garage's own website",
+          "url": "https://autobaydubai.com/alfa-romeo-packages/",
+          "as_of": "2026-12-22",
+          "note": ""
+        },
+        {
+          "job": "minor_service",
+          "make": "Alfa Romeo",
+          "model": "V6",
+          "aed_low": 1260,
+          "aed_high": 1260,
+          "aed_original": 1200,
+          "vat": "published excl. VAT; 5% added",
+          "includes_parts": true,
+          "includes": "oil + filter, AC/air filter clean, inspection, wash",
+          "source": "garage's own website",
+          "url": "https://autobaydubai.com/alfa-romeo-packages/",
+          "as_of": "2026-12-22",
+          "note": ""
+        },
+        {
+          "job": "minor_service",
+          "make": "Alfa Romeo",
+          "model": "V8",
+          "aed_low": 1449,
+          "aed_high": 1449,
+          "aed_original": 1380,
+          "vat": "published excl. VAT; 5% added",
+          "includes_parts": true,
+          "includes": "oil + filter, AC/air filter clean, inspection, wash",
+          "source": "garage's own website",
+          "url": "https://autobaydubai.com/alfa-romeo-packages/",
+          "as_of": "2026-12-22",
+          "note": ""
+        },
+        {
+          "job": "major_service",
+          "make": "Alfa Romeo",
+          "model": "4-cylinder",
+          "aed_low": 4158,
+          "aed_high": 4158,
+          "aed_original": 3960,
+          "vat": "published excl. VAT; 5% added",
+          "includes_parts": true,
+          "includes": "genuine oil, gear/diff/brake/steering oils, coolant, plugs, filters, belt, brake service",
+          "source": "garage's own website",
+          "url": "https://autobaydubai.com/alfa-romeo-packages/",
+          "as_of": "2026-12-22",
+          "note": ""
+        },
+        {
+          "job": "major_service",
+          "make": "Alfa Romeo",
+          "model": "V6",
+          "aed_low": 4557,
+          "aed_high": 4557,
+          "aed_original": 4340,
+          "vat": "published excl. VAT; 5% added",
+          "includes_parts": true,
+          "includes": "genuine oil, gear/diff/brake/steering oils, coolant, plugs, filters, belt, brake service",
+          "source": "garage's own website",
+          "url": "https://autobaydubai.com/alfa-romeo-packages/",
+          "as_of": "2026-12-22",
+          "note": ""
+        },
+        {
+          "job": "major_service",
+          "make": "Alfa Romeo",
+          "model": "V8",
+          "aed_low": 4924,
+          "aed_high": 4924,
+          "aed_original": 4690,
+          "vat": "published excl. VAT; 5% added",
+          "includes_parts": true,
+          "includes": "genuine oil, gear/diff/brake/steering oils, coolant, plugs, filters, belt, brake service",
+          "source": "garage's own website",
+          "url": "https://autobaydubai.com/alfa-romeo-packages/",
+          "as_of": "2026-12-22",
+          "note": ""
+        }
+      ],
       "evidence_summary": "",
       "worth_the_drive": false,
       "added_by": "data (places_match)",
       "checked_at": "2026-12-18",
-      "whatsapp_basis": "phone from garage's listing (UAE mobile)"
+      "whatsapp_basis": "phone from garage's listing (UAE mobile)",
+      "website_note": " Own site autobaydubai.com (Al Quoz, phone 052 240 5500 on site); listing has no website."
     },
     {
       "id": "orange-stripe-autocare-llc-osa-car-garage-0b01",
@@ -85147,6 +85772,69 @@
         "as_of": "2026-12-19",
         "note": "Separate from reviews_analysed: a keyword search, so not a share of all reviews."
       }
+    },
+    {
+      "id": "mam-automotive-e9fb",
+      "name": "MAM Automotive",
+      "listing_name": "MAM Automotive",
+      "emirate": "Dubai",
+      "area": "Al Khabaisi",
+      "address": "98 20th St - Al Khabaisi - Deira - Dubai",
+      "lat": 25.2728437,
+      "lng": 55.345222799999995,
+      "phone": "052 217 0549",
+      "whatsapp": "+971522170549",
+      "website": "",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=MAM%20Automotive&query_place_id=ChIJBfm0u-5dXz4RZ2__IzuiAKQ",
+      "google_place_id": "ChIJBfm0u-5dXz4RZ2__IzuiAKQ",
+      "categories": [
+        "car_repair",
+        "establishment",
+        "point_of_interest",
+        "service"
+      ],
+      "business_type": "workshop",
+      "dealer_for": [],
+      "hours": "",
+      "services": [],
+      "specialties": [],
+      "is_specialist": false,
+      "external_ratings": [
+        {
+          "source": "Google",
+          "rating": 4.6,
+          "count": 24,
+          "url": "https://www.google.com/maps/search/?api=1&query=MAM%20Automotive&query_place_id=ChIJBfm0u-5dXz4RZ2__IzuiAKQ",
+          "as_of": "2026-12-22"
+        }
+      ],
+      "external_reviews": [],
+      "review_summary": "",
+      "reviews_analysed": 0,
+      "sources": [
+        {
+          "type": "google_places",
+          "as_of": "2026-12-22",
+          "found_via": "queue"
+        }
+      ],
+      "self_claims": [
+        {
+          "makes": [
+            "Mercedes",
+            "BMW"
+          ],
+          "basis": "web listing (census), unverified",
+          "as_of": "2026-12-22"
+        }
+      ],
+      "possible_matches": [],
+      "price_examples": [],
+      "evidence_summary": "",
+      "worth_the_drive": false,
+      "added_by": "data (places_match)",
+      "checked_at": "2026-12-22",
+      "whatsapp_basis": "phone from garage's listing (UAE mobile)"
     }
   ],
   "car_families": {
