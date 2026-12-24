@@ -14,7 +14,7 @@ review_by: 31 Dec 2026 (the dealer prices are a Q4 2026 promo that ends then)
 
 **Short answer:** in December 2026 the Porsche dealer in Dubai advertises a 911 (992) minor service from AED 2,265 including VAT, as part of a Q4 promo. Independent Porsche specialists publish a 911 Carrera minor service at about AED 1,000 to 1,785, and AED 1,200 to 2,205 for a Turbo or GT3. A major service at an independent runs from about AED 4,725 to 15,000, depending on the model and what's included.
 
-**Got a dealer quote?** [Check it here](/check-a-quote/) against what independents publish and what other owners paid.
+**Got a dealer quote?** [Check it here](/check-a-quote/) against what independents publish.
 
 ## Minor service
 

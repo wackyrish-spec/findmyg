@@ -14,7 +14,7 @@ review_by: 28 Feb 2027, or sooner if Data finds a dealer price (then switch the 
 
 **Short answer:** independent garages in Dubai publish a Mercedes Service A (the smaller of the two scheduled services) from about AED 250 to 1,250 for most models, and about AED 1,360 for the larger S-Class and GLE/GLS. A G-Class costs AED 1,764. Service B starts from about AED 350. Front brake pads on a C- or E-Class, fitted, are published at AED 400 to 650 per axle, and an AC re-gas from AED 150. Mercedes dealers in the UAE don't publish service prices, so to compare, get the dealer's quote in writing and set it next to these.
 
-**Got a dealer quote?** [Check it here](/check-a-quote/) against what independents publish and what other owners paid.
+**Got a dealer quote?** [Check it here](/check-a-quote/) against what independents publish.
 
 ## Mercedes C-Class maintenance cost
 
@@ -93,7 +93,7 @@ Newer Mercedes models use R1234yf gas, which costs much more than the older R134
 |---|---|---|---|---|
 | 2019 C300 | Major service, done the same day | SilberArrows | about 1,600 | One owner, Oct 2026, in an [r/DubaiPetrolHeads discussion](https://www.reddit.com/r/DubaiPetrolHeads/comments/1gtnka6/any_good_mercedes_specialists/) |
 
-*One owner's report, not a price list. More owner prices will appear here as reviews come in.*
+*One owner's report, not a price list.*
 
 See the [Mercedes garages owners trust](/dubai/mercedes-benz/), or [check a quote you've been given](/check-a-quote/).
 

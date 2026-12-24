@@ -14,7 +14,7 @@ review_by: 31 Mar 2027, or sooner if the dealer offer changes
 
 **Short answer:** independent garages in Dubai publish a Lexus minor service at about AED 249 to 450, and an oil and filter service at AED 150 to 650. A major service runs from about AED 349 to 2,299, depending on the garage and what's included. Brake pads and an AC re-gas are about AED 190 to 350. Al-Futtaim publishes an out-of-warranty offer; see below.
 
-**Got a dealer quote?** [Check it here](/check-a-quote/) against what independents publish and what other owners paid.
+**Got a dealer quote?** [Check it here](/check-a-quote/) against what independents publish.
 
 ## Oil and minor service
 

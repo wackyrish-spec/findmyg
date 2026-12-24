@@ -14,7 +14,7 @@ review_by: 31 Mar 2027, or sooner if Data finds a Nissan dealer price
 
 **Short answer:** independent garages in Dubai publish a Nissan Patrol minor service at about AED 250 to 750, and a major service at about AED 349 to 2,625. The top of that range is a full major-service package for the 400 hp V8 Patrol. Front pads and discs on a Y62 Patrol are listed at AED 1,100 to 1,700, and an AC re-gas at about AED 150 to 250. Nissan dealers in the UAE don't publish service prices, so get their quote in writing and compare.
 
-**Got a dealer quote?** [Check it here](/check-a-quote/) against what independents publish and what other owners paid.
+**Got a dealer quote?** [Check it here](/check-a-quote/) against what independents publish.
 
 ## Minor service and oil change
 

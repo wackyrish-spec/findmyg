@@ -14,7 +14,7 @@ review_by: 31 Dec 2026 (the dealer prices are a Q4 2026 promo that ends then)
 
 **Short answer:** in December 2026 the Porsche dealer in Dubai advertises a Macan (95B) minor service from AED 1,535 including VAT, as part of a Q4 promo. Independent Porsche specialists publish a Macan minor service at about AED 800 to 1,365, depending on the garage and the engine. A major service at an independent runs from about AED 3,150 to 9,500.
 
-**Got a dealer quote?** [Check it here](/check-a-quote/) against what independents publish and what other owners paid.
+**Got a dealer quote?** [Check it here](/check-a-quote/) against what independents publish.
 
 Looking for a garage? See the [Porsche specialists in Dubai](/dubai/porsche/).
 

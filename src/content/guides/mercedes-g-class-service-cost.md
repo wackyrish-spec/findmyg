@@ -14,7 +14,7 @@ review_by: 31 Mar 2027, or sooner if Data finds a Mercedes dealer price
 
 **Short answer:** independent garages in Dubai publish a G-Class minor service (Service A) at about AED 1,335 to 1,764, and AED 1,500 to 2,200 for a G63. A major service (Service B) runs from about AED 2,000 for a G350d to AED 8,140 for a G63, depending on the engine and what's included. Mercedes dealers in the UAE don't publish service prices, so get their quote in writing and compare.
 
-**Got a dealer quote?** [Check it here](/check-a-quote/) against what independents publish and what other owners paid.
+**Got a dealer quote?** [Check it here](/check-a-quote/) against what independents publish.
 
 ## Minor service (Service A)
 

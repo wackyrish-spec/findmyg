@@ -14,7 +14,7 @@ review_by: 31 Mar 2027, or sooner if the dealer offer changes
 
 **Short answer:** independent garages in Dubai publish a Toyota minor service at about AED 250 to 400, and AED 450 to 800 for a 300-series Land Cruiser at the one garage that prices it separately. A major service runs from about AED 350 to 1,700 at most garages, and one garage's Land Cruiser and Prado tier runs AED 1,500 to 4,000. An AC re-gas is about AED 150 to 800, depending on the gas your car uses and whether a leak test is included. Al-Futtaim publishes an out-of-warranty offer; see below.
 
-**Got a dealer quote?** [Check it here](/check-a-quote/) against what independents publish and what other owners paid.
+**Got a dealer quote?** [Check it here](/check-a-quote/) against what independents publish.
 
 ## Minor service and oil change
 

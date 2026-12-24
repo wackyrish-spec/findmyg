@@ -14,7 +14,7 @@ review_by: 28 Feb 2027, or sooner if Data finds a dealer price (then switch the 
 
 **Short answer:** independent garages in Dubai publish a BMW minor service (oil, filter and checks) at about AED 250 to 1,800, depending on the garage, the engine and what's included; the top of that range is one garage's X5 / X6 price. A major service is published at about AED 1,300 to 2,550 including VAT, and what's in it varies a lot between garages. Front brake pads, fitted, run about AED 200 to 715 per axle, and an AC re-gas about AED 150 to 700. BMW dealers in the UAE don't publish service prices, so the only way to compare with the dealer is to get their quote in writing and set it next to these.
 
-**Got a dealer quote?** [Check it here](/check-a-quote/) against what independents publish and what other owners paid.
+**Got a dealer quote?** [Check it here](/check-a-quote/) against what independents publish.
 
 ## Minor service (oil, filter, checks)
 
@@ -73,10 +73,6 @@ Newer BMWs use R1234yf gas, which costs much more than the older R134a. That alo
 - **Under warranty or BMW Approved:** stay with the dealer for anything warranty-related, and check your terms before servicing elsewhere.
 - **Out of warranty:** an independent with BMW diagnostic software (to code new parts and reset the service) does routine work for much less. Ask for an itemised quote.
 - **Common BMW jobs in Dubai heat:** cooling systems and water pumps, oil filter housing and valve cover gaskets, and, on N54 and N55 engines, turbos and fuel pumps. Get two quotes for any of them.
-
-## What owners paid
-
-Owner-reported BMW prices will appear here as reviews come in.
 
 See the [BMW garages owners trust](/dubai/bmw/), or [check a quote you've been given](/check-a-quote/).
 

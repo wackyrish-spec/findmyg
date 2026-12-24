@@ -13,7 +13,7 @@ review_by: 28 Feb 2027
 
 **Short answer:** an independent Land Rover specialist in Dubai publishes a fixed-price Range Rover minor service at AED 982 to 1,270 including VAT, depending on the model and year. Land Rover dealers don't publish service prices. The one dealer figure we have is an owner's quote of "almost AED 4,000" for a 2024 Defender minor service. One market guide puts dealer servicing at 30 to 50% more than an independent for a 2019 Range Rover.
 
-**Got a dealer quote?** [Check it here](/check-a-quote/) against what independents publish and what other owners paid.
+**Got a dealer quote?** [Check it here](/check-a-quote/) against what independents publish.
 
 ## Minor service (AED, including VAT)
 
@@ -62,10 +62,6 @@ Most Range Rovers in Dubai eventually need air suspension work: air springs, the
 ## Buying a used Range Rover?
 
 Have a Land Rover specialist inspect it first. Ask them to check the air suspension, coolant leaks, timing chains on the V8s and stored electrical faults. The cost of an inspection is small next to any one of those repairs. See [garages owners trust for pre-purchase inspections](/dubai/problem/buying-used/).
-
-## What owners paid
-
-Owner-reported Range Rover and Defender prices will appear here as reviews come in.
 
 See the [Range Rover garages owners trust](/dubai/land-rover/range-rover/), all [Land Rover specialists](/dubai/land-rover/), or [check a quote you've been given](/check-a-quote/).
 

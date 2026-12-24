@@ -28,7 +28,7 @@ The dealer prices are Q4 2026 promo starting prices, including VAT, and the prom
 
 How often you'll pay this depends on your car's service interval: check the service booklet or the indicator on the dash, and ask what's due at your mileage.
 
-**Got a dealer quote?** [Check it here](/check-a-quote/) against what independents publish and what other owners paid.
+**Got a dealer quote?** [Check it here](/check-a-quote/) against what independents publish.
 
 ## Cayenne maintenance cost at a glance
 
@@ -86,10 +86,6 @@ The first three don't state VAT. The dealer's Q4 promo doesn't list a major serv
 - **Still under warranty or Porsche Approved?** Stay with the dealer for anything warranty-related, and check your terms before using an independent for servicing.
 - **Out of warranty:** a Porsche specialist with PIWIS, genuine or OE parts and an itemised quote does the same routine work for much less. Ask what's included, ask for the old parts back, and ask whether the price includes VAT.
 - **Big jobs** (air suspension, transfer case, coolant pipes on the older V8s): get two quotes. These are where specialist knowledge saves the most, and published prices don't exist yet. Owner reports on KnowsMyCar will fill that gap.
-
-## What owners paid
-
-We'll show real owner-reported prices here as they come in.
 
 See the [Cayenne garages owners trust](/dubai/porsche/cayenne/), the [common Cayenne issues](/dubai/porsche/cayenne/issues/), or [check a quote you've been given](/check-a-quote/) against these prices.
 
