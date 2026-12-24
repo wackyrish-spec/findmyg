@@ -65,10 +65,6 @@ We don't have an Audi dealer price yet. Audi dealers in the UAE don't publish se
 - **Under warranty:** stay with the dealer for anything warranty-related, and check your terms before servicing elsewhere.
 - **Out of warranty:** an independent with VW Group diagnostic software (to reset the service and code new parts) does routine work for much less. Ask for an itemised quote.
 
-## What owners paid
-
-Owner-reported Audi prices will appear here as reviews come in. If you've had your Audi serviced in Dubai, [add what you paid](#paid). It's anonymous and takes 30 seconds.
-
 See the [Audi garages owners trust](/dubai/audi/), or [check a quote you've been given](/check-a-quote/).
 
 ## FAQ

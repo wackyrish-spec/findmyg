@@ -14,7 +14,7 @@ review_by: 31 Mar 2027, or sooner if Data finds an Alfa Romeo dealer price
 
 **Short answer:** independent garages in Dubai publish an Alfa Romeo minor service at about AED 250 to 1,418, and an oil and filter change at AED 300 to 600. A major service on a Giulia or Stelvio is listed at AED 349 to 1,600. Brake pads run from about AED 190 per axle (labour only) to AED 1,200. Alfa Romeo dealers in the UAE don't publish service prices, so get their quote in writing and compare.
 
-**Got a dealer quote?** [Check it here](/check-a-quote/) against what independents publish and what other owners paid.
+**Got a dealer quote?** [Check it here](/check-a-quote/) against what independents publish.
 
 ## Minor service and oil change
 
@@ -54,7 +54,7 @@ We don't have an Alfa Romeo dealer price yet. Alfa Romeo dealers in the UAE don'
 - **Under warranty:** stay with the dealer for anything warranty-related, and check your terms first.
 - **Out of warranty:** an independent with Alfa diagnostic software does routine work for much less. Ask for an itemised quote.
 
-See the [Giulia garages owners trust](/dubai/alfa-romeo/giulia/), or [all Alfa Romeos](/dubai/alfa-romeo/). If you've had your Alfa serviced in Dubai, [add what you paid](#paid). It's anonymous and takes 30 seconds.
+See the [Giulia garages owners trust](/dubai/alfa-romeo/giulia/), or [all Alfa Romeos](/dubai/alfa-romeo/).
 
 ## FAQ
 

@@ -14,7 +14,7 @@ review_by: 31 Mar 2027, or sooner if Data finds a BMW dealer price for the X5
 
 **Short answer:** independent garages in Dubai publish a BMW X5 minor service at about AED 740 to 1,800, depending on the engine and the garage. An oil and filter change alone is AED 500 to 700. Front brake pads, fitted, are AED 250 to 715 per axle, depending on whether aftermarket or genuine pads are used. BMW dealers in the UAE don't publish service prices, so get their quote in writing and compare.
 
-**Got a dealer quote?** [Check it here](/check-a-quote/) against what independents publish and what other owners paid.
+**Got a dealer quote?** [Check it here](/check-a-quote/) against what independents publish.
 
 ## Minor service and oil change
 
@@ -53,7 +53,7 @@ We don't have a BMW dealer price for the X5. BMW dealers in the UAE don't publis
 - **Under warranty or BMW Approved:** stay with the dealer for anything warranty-related, and check your terms first.
 - **Out of warranty:** an independent with BMW diagnostic software does routine work for much less. Ask for an itemised quote.
 
-See the [X5 garages owners trust](/dubai/bmw/x5/), or the [BMW service cost guide](/dubai/bmw/service-cost/) for other models. If you've had your X5 serviced in Dubai, [add what you paid](#paid). It's anonymous and takes 30 seconds.
+See the [X5 garages owners trust](/dubai/bmw/x5/), or the [BMW service cost guide](/dubai/bmw/service-cost/) for other models.
 
 ## FAQ
 

@@ -14,7 +14,7 @@ review_by: 31 Dec 2026 (dealer prices are a Q4 2026 promo that ends then)
 
 **Short answer:** in December 2026 the Porsche dealer in Al Quoz advertises a minor service at starting prices of AED 1,535 to 2,265 including VAT, depending on the model. Independent Porsche specialists in Dubai publish the same job at about AED 855 to 2,065 including VAT, depending on the model and engine. For the base models, the independent price works out at about 55% to 75% of the dealer's starting price.
 
-**Got a dealer quote?** [Check it here](/check-a-quote/) against what independents publish and what other owners paid.
+**Got a dealer quote?** [Check it here](/check-a-quote/) against what independents publish.
 
 Out of warranty, a Porsche owner has a choice. Here are the published numbers, by model, with where each one came from.
 
@@ -50,10 +50,6 @@ A pre-purchase inspection at a Porsche specialist costs far less than the proble
 - **Under warranty or Porsche Approved:** stay with the dealer for anything warranty-related, and check your terms before servicing elsewhere.
 - **Out of warranty:** a Porsche specialist with PIWIS, genuine or OE parts and an itemised quote does the routine work for much less.
 - **Big jobs:** get two quotes. Air suspension, PDK and engine work are where specialist knowledge saves the most, and published prices for them don't exist yet.
-
-## What owners paid
-
-Owner-reported Porsche prices will appear here as reviews come in. If you've had your Porsche serviced in Dubai, [add what you paid](#paid). It's anonymous and takes 30 seconds.
 
 See the [Porsche garages owners trust](/dubai/porsche/), the [Cayenne cost guide](/dubai/porsche/cayenne/service-cost/), or [check a quote you've been given](/check-a-quote/).
 
