@@ -46,7 +46,7 @@ We don't have a Mercedes dealer price for the G-Class. Mercedes dealers in the U
 - **Under warranty or on a dealer service plan:** stay with the dealer for anything warranty-related, and check your terms first.
 - **Out of warranty:** an independent with Mercedes diagnostics (XENTRY) does routine work for much less. Ask for an itemised quote.
 
-See the [G-Class garages owners trust](/dubai/mercedes-benz/g-class/), or the [Mercedes service cost guide](/dubai/mercedes-benz/service-cost/) for other models. If you've had your G-Class serviced in Dubai, [add what you paid](#paid). It's anonymous and takes 30 seconds.
+See the [G-Class garages owners trust](/dubai/mercedes-benz/g-class/), or the [Mercedes service cost guide](/dubai/mercedes-benz/service-cost/) for other models.
 
 ## FAQ
 

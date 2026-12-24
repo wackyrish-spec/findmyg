@@ -23,7 +23,6 @@ review_by: 31 Dec 2026 (the dealer prices are a Q4 2026 promo that ends then)
 <div class="samc"><b>Dealer oil service</b><span>958 · from AED 1,098</span><span>9Y0 · from AED 1,220</span></div>
 <div class="samc"><b>Independent specialist, minor service</b><span>AED 998 to 1,670 for both generations, depending on engine (Cayenne, S/GTS, Turbo)</span></div>
 </div></div>
-<p class="tmore">Paid something different? <a href="#paid">Add it</a>.</p>
 
 The dealer prices are Q4 2026 promo starting prices, including VAT, and the promo ends 31 Dec 2026. Independent prices are the garages' own published menus, and some don't state VAT. Independent menus aren't split by generation. A major service, priced for any Porsche, runs AED 799 to 4,009 at independents. The dealer doesn't publish one.
 
@@ -90,7 +89,7 @@ The first three don't state VAT. The dealer's Q4 promo doesn't list a major serv
 
 ## What owners paid
 
-We'll show real owner-reported prices here as they come in. If you've had your Cayenne serviced in Dubai, [add what you paid](#paid). It takes 30 seconds, it's anonymous, and it's the most useful thing the next Cayenne owner can read.
+We'll show real owner-reported prices here as they come in.
 
 See the [Cayenne garages owners trust](/dubai/porsche/cayenne/), the [common Cayenne issues](/dubai/porsche/cayenne/issues/), or [check a quote you've been given](/check-a-quote/) against these prices.
 

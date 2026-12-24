@@ -76,7 +76,7 @@ Newer BMWs use R1234yf gas, which costs much more than the older R134a. That alo
 
 ## What owners paid
 
-Owner-reported BMW prices will appear here as reviews come in. If you've had your BMW serviced in Dubai, [add what you paid](#paid). It's anonymous and takes 30 seconds.
+Owner-reported BMW prices will appear here as reviews come in.
 
 See the [BMW garages owners trust](/dubai/bmw/), or [check a quote you've been given](/check-a-quote/).
 
