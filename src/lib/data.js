@@ -144,8 +144,9 @@ function norm(g) {
     contactable: !!(g.phone || g.whatsapp || g.maps_url || (g.lat && g.lng)),
     founderPick: specs.some((s) => s.basis === "founder"),
     // Omar 3 Dec: Sharjah garages rank in Dubai lists with a "Sharjah" label; other emirates stay in the outside section.
-    sharjah: /sharjah/i.test(g.emirate || ""),
-    outsideDubai: !/sharjah/i.test(g.emirate || "") && ((g.emirate && !/dubai/i.test(g.emirate)) || OUTSIDE.test(`${g.area || ""} ${g.city || ""} ${g.address || ""}`) || (g.specialties || []).some((s) => /not Dubai/i.test(s.evidence || ""))),
+    // Daniel 26 Dec: some Sharjah rows have no emirate field (Al Kawther), so the area or address decides it too.
+    sharjah: /sharjah/i.test(g.emirate || `${g.area || ""} ${g.address || ""}`),
+    outsideDubai: !/sharjah/i.test(g.emirate || `${g.area || ""} ${g.address || ""}`) && ((g.emirate && !/dubai/i.test(g.emirate)) || OUTSIDE.test(`${g.area || ""} ${g.city || ""} ${g.address || ""}`) || (g.specialties || []).some((s) => /not Dubai/i.test(s.evidence || ""))),
     hasEvidence: g.business_type !== "dealer" && specs.some(real),
     topConf: Math.max(0, ...specs.map((s) => s.conf)),
     areaGroup,

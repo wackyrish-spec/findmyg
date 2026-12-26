@@ -171,7 +171,7 @@ const ld = {
   name: g.name,
   url: new URL(`/garage/${g.slug}/`, Astro.site).toString(),
   ...(g.phone ? { telephone: g.phone } : {}),
-  ...(g.address ? { address: { "@type": "PostalAddress", streetAddress: g.address, addressLocality: g.area || "Dubai", addressRegion: "Dubai", addressCountry: "AE" } } : {}),
+  ...(g.address ? { address: { "@type": "PostalAddress", streetAddress: g.address, addressLocality: g.area || "Dubai", addressRegion: g.sharjah ? "Sharjah" : (g.emirate || "Dubai"), addressCountry: "AE" } } : {}),
   ...(g.lat && g.lng ? { geo: { "@type": "GeoCoordinates", latitude: g.lat, longitude: g.lng } } : {}),
   sameAs: [g.website, g.maps_url].filter(Boolean),
   ...(g.makes.length ? { knowsAbout: g.makes } : {}),
