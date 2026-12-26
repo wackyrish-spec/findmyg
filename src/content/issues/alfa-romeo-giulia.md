@@ -11,7 +11,7 @@ sourced_issues: 9
 
 The Giulia (952, 2017 on) is one of the best-driving saloons of its era. Most of its known faults are covered by Alfa Romeo's own service bulletins and recalls, and many are fixed with a software update. Here they are, with the bulletin numbers so your garage can look them up.
 
-**How we show cost.** We don't have Dubai prices for these jobs yet, so we show the size of the job. **Small:** a part or a software update, done in a morning. **Moderate:** a day's work or a costly part. **Major:** a big assembly or the engine comes apart, or the parts alone are very expensive. **Free:** recall work at the dealer. Owners' prices will replace these as reviews come in.
+**How we show cost.** We don't have Dubai prices for these jobs yet, so we show the size of the job. **Small:** a part or a software update, done in a morning. **Moderate:** a day's work or a costly part. **Major:** a big assembly or the engine comes apart, or the parts alone are very expensive. **Free:** recall work at the dealer.
 
 ## Oil leaking from the front of the engine (2.0 Turbo, 2020 to 2024)
 **Trade name:** timing cover oil leak.

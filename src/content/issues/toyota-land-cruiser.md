@@ -13,7 +13,7 @@ The Land Cruiser's name is built on reliability, so this page is short on purpos
 
 > **LC300 recall, October 2026:** 29,774 Land Cruiser 300s (2021 to 2024) are recalled in the UAE for engine and gearbox faults. **Check if your car is included:** ask your dealer with your VIN; recall work is free. Source: [Gulf News](https://gulfnews.com/auto/toyota-recalls-nearly-29800-land-cruiser-300s-in-uae-over-engine-and-transmission-issues-1.500696874).
 
-**How we show cost.** We don't have Dubai prices for these jobs yet, so we show the size of the job. **Small:** a part or a software update, done in a morning. **Moderate:** a day's work or a costly part. **Major:** a big assembly or the engine comes apart, or the parts alone are very expensive. **Free:** recall work at the dealer. Owners' prices will replace these as reviews come in.
+**How we show cost.** We don't have Dubai prices for these jobs yet, so we show the size of the job. **Small:** a part or a software update, done in a morning. **Moderate:** a day's work or a costly part. **Major:** a big assembly or the engine comes apart, or the parts alone are very expensive. **Free:** recall work at the dealer.
 
 ## LC300 (2021 on, 3.5 twin-turbo V6, 10-speed automatic)
 
