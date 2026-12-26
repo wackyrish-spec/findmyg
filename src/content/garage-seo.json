@@ -96,7 +96,11 @@
   "description": "Sama Salalah Auto Maintenance in Sharjah Industrial Area 4: Nissan specialist that owners recommend on Reddit, mostly Patrol Y62 owners."
  },
  "reyadah-auto-repair-web": {
-  "answer": "Reyadah Auto Repair in Umm Ramool is a multi-make garage: {m:Ford} of the {reviews} Google reviews we read mention a Ford, mostly the Explorer and Edge, with praise for knowledgeable staff, honesty and fast turnaround, and owners recommend it in {reddit} discussions (2017–2026) for a Golf R, a Mercedes CLA and a Jeep Wrangler. It doesn't publish service prices; checked 8 November 2026.",
-  "description": "Reyadah Auto Repair in Umm Ramool: multi-make garage, mostly Ford in the reviews we read, with owners recommending it on Reddit. Praise for honesty."
+  "answer": "Reyadah Auto Repair in Umm Ramool mostly sees Ford: {m:Ford} of the {reviews} Google reviews we read mention one, with praise for knowledgeable staff, honesty and fast turnaround. Owners recommend it in {reddit} Reddit discussions; it doesn't publish service prices; checked 8 November 2026.",
+  "description": "Reyadah Auto Repair in Umm Ramool: mostly Ford in the Google reviews we read, recommended by owners on Reddit, with praise for honesty and fast work."
+ },
+ "xtreme-4x4-e1d0": {
+  "answer": "Xtreme 4x4 in Umm Ramool works on Jeeps: {m:Jeep} of the {reviews} Google reviews we read mention one, with praise for knowledgeable staff, fast turnaround and fair prices. It doesn't publish service prices; checked 8 November 2026.",
+  "description": "Xtreme 4x4 in Umm Ramool works on Jeeps, with Google reviews praising knowledgeable staff, fast turnaround and fair prices."
  }
 }

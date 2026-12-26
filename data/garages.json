@@ -9993,7 +9993,7 @@
       "lng": 55.226206899999994,
       "phone": "+971562857985",
       "whatsapp": "+971562857985",
-      "website": "",
+      "website": "http://waseemrangerover.ae/",
       "maps_url": "https://www.google.com/maps/search/?api=1&query=Waseem%20Range%20Rover%20Specialist&query_place_id=ChIJhWOeRfxrXz4RSq83W0IR_jY",
       "google_place_id": "ChIJhWOeRfxrXz4RSq83W0IR_jY",
       "categories": [
@@ -10033,7 +10033,14 @@
           "latest_year": 2026
         }
       ],
-      "self_claims": [],
+      "self_claims": [
+        {
+          "make": "Land Rover",
+          "models": [],
+          "url": "http://waseemrangerover.ae/",
+          "note": "Garage's own website claims this make; not owner evidence"
+        }
+      ],
       "is_specialist": true,
       "external_ratings": [
         {
@@ -10329,7 +10336,10 @@
       "checked_at": "2026-11-08",
       "closed": false,
       "business_status": "operational",
-      "whatsapp_basis": "phone from garage's listing (UAE mobile)"
+      "whatsapp_basis": "phone from garage's listing (UAE mobile)",
+      "instagram": "waseemrangerover",
+      "instagram_basis": "http://waseemrangerover.ae/",
+      "website_note": "Website http://waseemrangerover.ae/ checked 2026-12-25: phone and area match listing."
     },
     {
       "id": "coventry-jaguar-range-rover-garage-086c",
@@ -45269,7 +45279,14 @@
           "latest_year": 2026
         }
       ],
-      "self_claims": [],
+      "self_claims": [
+        {
+          "make": "Land Rover",
+          "models": [],
+          "url": "https://svoautoservices.com/",
+          "note": "Garage's own website claims this make; not owner evidence"
+        }
+      ],
       "is_specialist": false,
       "external_ratings": [
         {
@@ -45454,7 +45471,8 @@
       "business_status": "operational",
       "whatsapp_basis": "phone from garage's listing (UAE mobile)",
       "instagram": "https://www.instagram.com/svocarservices/",
-      "instagram_basis": "https://svoautoservices.com/"
+      "instagram_basis": "https://svoautoservices.com/",
+      "website_note": "Website https://svoautoservices.com/ checked 2026-12-25: phone and street match listing."
     },
     {
       "id": "dynamic-garage-6d4c",
@@ -49841,7 +49859,7 @@
       "lng": 55.211777999999995,
       "phone": "+971509894674",
       "whatsapp": "+971509894674",
-      "website": "",
+      "website": "https://profixautocare.com/",
       "maps_url": "https://www.google.com/maps/search/?api=1&query=MERCEDES%20REPAIR-SHOP%20PROFIX%20AUTO%20SERVICES&query_place_id=ChIJx4IsvCNrXz4R1AG_GXibLUE",
       "google_place_id": "ChIJx4IsvCNrXz4R1AG_GXibLUE",
       "categories": [
@@ -49864,7 +49882,38 @@
           "car_family": "german"
         }
       ],
-      "self_claims": [],
+      "self_claims": [
+        {
+          "make": "BMW",
+          "models": [],
+          "url": "https://profixautocare.com/",
+          "note": "Garage's own website claims this make; not owner evidence"
+        },
+        {
+          "make": "Mercedes-Benz",
+          "models": [],
+          "url": "https://profixautocare.com/",
+          "note": "Garage's own website claims this make; not owner evidence"
+        },
+        {
+          "make": "Audi",
+          "models": [],
+          "url": "https://profixautocare.com/",
+          "note": "Garage's own website claims this make; not owner evidence"
+        },
+        {
+          "make": "Porsche",
+          "models": [],
+          "url": "https://profixautocare.com/",
+          "note": "Garage's own website claims this make; not owner evidence"
+        },
+        {
+          "make": "Volkswagen",
+          "models": [],
+          "url": "https://profixautocare.com/",
+          "note": "Garage's own website claims this make; not owner evidence"
+        }
+      ],
       "is_specialist": false,
       "external_ratings": [
         {
@@ -49924,7 +49973,10 @@
       "checked_at": "2026-11-08",
       "closed": false,
       "business_status": "operational",
-      "whatsapp_basis": "phone from garage's listing (UAE mobile)"
+      "whatsapp_basis": "phone from garage's listing (UAE mobile)",
+      "instagram": "profixdubai",
+      "instagram_basis": "https://profixautocare.com/",
+      "website_note": "Website https://profixautocare.com/ checked 2026-12-25: phone matches listing; WhatsApp +971509894674; same phone as profix-auto-care-garage-3004."
     },
     {
       "id": "800exotic-5e08",
@@ -70053,7 +70105,7 @@
       "lng": 55.3572242,
       "phone": "050 904 9270",
       "whatsapp": "+971509049270",
-      "website": "",
+      "website": "https://medellinautoservices.ae/",
       "maps_url": "https://www.google.com/maps/search/?api=1&query=Medellin%20Auto%20Services&query_place_id=ChIJg4-yQNVdXz4R4DtG2Xclrzw",
       "google_place_id": "ChIJg4-yQNVdXz4R4DtG2Xclrzw",
       "categories": [
@@ -70148,7 +70200,10 @@
         "as_of": "2026-12-19",
         "jobs": []
       },
-      "reviews_source": "SerpApi google_maps_reviews (first page)"
+      "reviews_source": "SerpApi google_maps_reviews (first page)",
+      "instagram": "medellinautoservices",
+      "instagram_basis": "https://medellinautoservices.ae/",
+      "website_note": "Website https://medellinautoservices.ae/ checked 2026-12-25: phone and area match listing; WhatsApp +971509049270; multi-brand, no make claim recorded."
     },
     {
       "id": "imperial-zone-auto-care-llc-7df6",
@@ -72732,7 +72787,7 @@
       "lng": 55.224100099999994,
       "phone": "055 273 3911",
       "whatsapp": "+971552733911",
-      "website": "",
+      "website": "https://prestigegermanauto.com/",
       "maps_url": "https://www.google.com/maps/search/?api=1&query=Prestige%20German%20Auto&query_place_id=ChIJg1xdHadrXz4Rap06wc2n3Bs",
       "google_place_id": "ChIJg1xdHadrXz4Rap06wc2n3Bs",
       "categories": [
@@ -72773,6 +72828,42 @@
           ],
           "basis": "web listing (census), unverified",
           "as_of": "2026-11-22"
+        },
+        {
+          "make": "BMW",
+          "models": [],
+          "url": "https://prestigegermanauto.com/",
+          "note": "Garage's own website claims this make; not owner evidence"
+        },
+        {
+          "make": "Mercedes-Benz",
+          "models": [],
+          "url": "https://prestigegermanauto.com/",
+          "note": "Garage's own website claims this make; not owner evidence"
+        },
+        {
+          "make": "Audi",
+          "models": [],
+          "url": "https://prestigegermanauto.com/",
+          "note": "Garage's own website claims this make; not owner evidence"
+        },
+        {
+          "make": "Porsche",
+          "models": [],
+          "url": "https://prestigegermanauto.com/",
+          "note": "Garage's own website claims this make; not owner evidence"
+        },
+        {
+          "make": "Volkswagen",
+          "models": [],
+          "url": "https://prestigegermanauto.com/",
+          "note": "Garage's own website claims this make; not owner evidence"
+        },
+        {
+          "make": "Land Rover",
+          "models": [],
+          "url": "https://prestigegermanauto.com/",
+          "note": "Garage's own website claims this make; not owner evidence"
         }
       ],
       "possible_matches": [],
@@ -72820,7 +72911,8 @@
         "method": "Google review search for 'Mercedes' (first page)",
         "as_of": "2026-12-24",
         "note": "Separate from reviews_analysed: a keyword search, so not a share of all reviews."
-      }
+      },
+      "website_note": "Website https://prestigegermanauto.com/ checked 2026-12-25: phone and area match listing; WhatsApp +971552733911."
     },
     {
       "id": "motormec-garage-141e",
@@ -73352,7 +73444,7 @@
       "lng": 55.222244599999996,
       "phone": "055 553 3653",
       "whatsapp": "+971555533653",
-      "website": "",
+      "website": "https://almeerajauto.com/",
       "maps_url": "https://www.google.com/maps/search/?api=1&query=Al%20Meeraj%20Auto%20Repairing%20Workshop%20-%20Ev%2C%20Hybird%20Car%20Repair%20Expert&query_place_id=ChIJH-wQWdRrXz4R57WKZlVCXBU",
       "google_place_id": "ChIJH-wQWdRrXz4R57WKZlVCXBU",
       "categories": [
@@ -73394,6 +73486,12 @@
           ],
           "basis": "web listing (census), unverified",
           "as_of": "2026-11-22"
+        },
+        {
+          "make": "Land Rover",
+          "models": [],
+          "url": "https://almeerajauto.com/range-rover-service-center-dubai/",
+          "note": "Garage's own website claims this make; not owner evidence"
         }
       ],
       "possible_matches": [],
@@ -73443,7 +73541,10 @@
         "as_of": "2026-12-24",
         "jobs": []
       },
-      "reviews_source": "SerpApi google_maps_reviews (first page)"
+      "reviews_source": "SerpApi google_maps_reviews (first page)",
+      "instagram": "almeerajauto",
+      "instagram_basis": "https://almeerajauto.com/",
+      "website_note": "Website https://almeerajauto.com/ checked 2026-12-25: phone matches listing."
     },
     {
       "id": "legend-auto-services-aecf",
@@ -73471,7 +73572,17 @@
       "dealer_for": [],
       "hours": "",
       "services": [],
-      "specialties": [],
+      "specialties": [
+        {
+          "make": "BMW",
+          "models": [],
+          "level": "brand",
+          "confidence": "low",
+          "evidence": "3 positive Google reviews mention BMW (review search)",
+          "mentions": 3,
+          "basis": "review_search"
+        }
+      ],
       "is_specialist": false,
       "external_ratings": [
         {
@@ -73483,8 +73594,8 @@
         }
       ],
       "external_reviews": [],
-      "review_summary": "",
-      "reviews_analysed": 0,
+      "review_summary": "Google rating 4.3 from 679 reviews. In the 10 most relevant reviews we read, customers bring a mix of makes; praise centres on speed, honesty, communication.",
+      "reviews_analysed": 10,
       "sources": [
         {
           "type": "google_places",
@@ -73525,9 +73636,60 @@
       "evidence_summary": "",
       "worth_the_drive": false,
       "added_by": "data (places_match)",
-      "checked_at": "2026-11-22",
+      "checked_at": "2026-12-25",
       "whatsapp_basis": "phone from garage's listing (UAE mobile)",
-      "website_note": "Website https://www.legendautoservices.com/ checked 2026-12-24: phone and street match listing."
+      "website_note": "Website https://www.legendautoservices.com/ checked 2026-12-24: phone and street match listing.",
+      "model_mentions": {
+        "source": "Google reviews read",
+        "reviews_read": 10,
+        "as_of": "2026-12-25",
+        "counts": {}
+      },
+      "review_themes": {
+        "source": "Google reviews read",
+        "reviews_read": 10,
+        "low_rated_read": 1,
+        "as_of": "2026-12-25",
+        "praise_counts": {
+          "fast": 3,
+          "honest": 3,
+          "explains": 2,
+          "fair_price": 2,
+          "knows_its_stuff": 2,
+          "communicates": 3
+        },
+        "complaint_counts": {
+          "slow": 1
+        },
+        "complaint_counts_public": false,
+        "note": "Counts of reviews mentioning each theme (praise from 4-5 star, complaints from 1-2 star). complaint_counts are internal only: never shown on the site."
+      },
+      "problem_counts": {
+        "source": "Google reviews read",
+        "reviews_read": 10,
+        "as_of": "2026-12-25",
+        "counts": {
+          "bodywork": 3,
+          "service": 2
+        }
+      },
+      "price_signal": {
+        "reviews_read": 10,
+        "price_mentions": 2,
+        "fair": 2,
+        "expensive": 1,
+        "cheap": 0,
+        "as_of": "2026-12-25",
+        "jobs": []
+      },
+      "reviews_source": "SerpApi google_maps_reviews (first page)",
+      "make_review_search": {
+        "make": "BMW",
+        "matching_positive_reviews": 3,
+        "method": "Google review search for 'BMW' (first page)",
+        "as_of": "2026-12-25",
+        "note": "Separate from reviews_analysed: a keyword search, so not a share of all reviews."
+      }
     },
     {
       "id": "nd-auto-garage-llc-9938",
@@ -73790,8 +73952,8 @@
         }
       ],
       "external_reviews": [],
-      "review_summary": "",
-      "reviews_analysed": 0,
+      "review_summary": "Google rating 4.8 from 134 reviews. In the 10 most relevant reviews we read, customers mostly bring Rolls-Royce; praise centres on fair prices, speed, knowledgeable staff.",
+      "reviews_analysed": 10,
       "sources": [
         {
           "type": "google_places",
@@ -73861,11 +74023,65 @@
       "evidence_summary": "",
       "worth_the_drive": false,
       "added_by": "data (places_match)",
-      "checked_at": "2026-11-24",
+      "checked_at": "2026-12-25",
       "whatsapp_basis": "phone from garage's listing (UAE mobile)",
       "instagram": "prolabmotorsport",
       "instagram_basis": "https://prolabmotorsport.com/",
-      "website_note": "Website https://prolabmotorsport.com/ checked 2026-12-24: phone matches listing."
+      "website_note": "Website https://prolabmotorsport.com/ checked 2026-12-24: phone matches listing.",
+      "model_mentions": {
+        "source": "Google reviews read",
+        "reviews_read": 10,
+        "as_of": "2026-12-25",
+        "counts": {
+          "Rolls-Royce": {
+            "Ghost": 1
+          }
+        }
+      },
+      "review_themes": {
+        "source": "Google reviews read",
+        "reviews_read": 10,
+        "low_rated_read": 3,
+        "as_of": "2026-12-25",
+        "praise_counts": {
+          "fair_price": 4,
+          "fast": 3,
+          "knows_its_stuff": 2,
+          "communicates": 1
+        },
+        "complaint_counts": {
+          "slow": 1,
+          "overcharged": 1
+        },
+        "complaint_counts_public": false,
+        "note": "Counts of reviews mentioning each theme (praise from 4-5 star, complaints from 1-2 star). complaint_counts are internal only: never shown on the site."
+      },
+      "problem_counts": {
+        "source": "Google reviews read",
+        "reviews_read": 10,
+        "as_of": "2026-12-25",
+        "counts": {
+          "service": 2,
+          "bodywork": 1
+        }
+      },
+      "price_signal": {
+        "reviews_read": 10,
+        "price_mentions": 4,
+        "fair": 4,
+        "expensive": 1,
+        "cheap": 0,
+        "as_of": "2026-12-25",
+        "jobs": []
+      },
+      "reviews_source": "SerpApi google_maps_reviews (first page)",
+      "make_review_search": {
+        "make": "Porsche",
+        "matching_positive_reviews": 0,
+        "method": "Google review search for 'Porsche' (first page)",
+        "as_of": "2026-12-25",
+        "note": "Separate from reviews_analysed: a keyword search, so not a share of all reviews."
+      }
     },
     {
       "id": "ofj-automotive-a35e",
@@ -73903,8 +74119,8 @@
         }
       ],
       "external_reviews": [],
-      "review_summary": "",
-      "reviews_analysed": 0,
+      "review_summary": "Google rating 4.9 from 178 reviews. In the 10 most relevant reviews we read, customers mostly bring Lamborghini and Toyota; praise centres on honesty, communication, clear explanations.",
+      "reviews_analysed": 10,
       "sources": [
         {
           "type": "google_places",
@@ -73956,10 +74172,64 @@
       "evidence_summary": "",
       "worth_the_drive": false,
       "added_by": "data (places_match)",
-      "checked_at": "2026-11-24",
+      "checked_at": "2026-12-25",
       "instagram": "ofjauto",
       "instagram_basis": "https://ofjauto.com/",
-      "website_note": "Website https://ofjauto.com/ checked 2026-12-24: phone and street match listing; WhatsApp +971569964996."
+      "website_note": "Website https://ofjauto.com/ checked 2026-12-24: phone and street match listing; WhatsApp +971569964996.",
+      "model_mentions": {
+        "source": "Google reviews read",
+        "reviews_read": 10,
+        "as_of": "2026-12-25",
+        "counts": {
+          "Lamborghini": {
+            "Urus": 1
+          },
+          "Toyota": {
+            "Land Cruiser": 1
+          },
+          "MINI": {
+            "Cooper": 1
+          }
+        }
+      },
+      "review_themes": {
+        "source": "Google reviews read",
+        "reviews_read": 10,
+        "low_rated_read": 0,
+        "as_of": "2026-12-25",
+        "praise_counts": {
+          "honest": 8,
+          "communicates": 4,
+          "fair_price": 3,
+          "explains": 4,
+          "knows_its_stuff": 1,
+          "fast": 2
+        },
+        "complaint_counts": {},
+        "complaint_counts_public": false,
+        "note": "Counts of reviews mentioning each theme (praise from 4-5 star, complaints from 1-2 star). complaint_counts are internal only: never shown on the site."
+      },
+      "problem_counts": {
+        "source": "Google reviews read",
+        "reviews_read": 10,
+        "as_of": "2026-12-25",
+        "counts": {
+          "brakes": 2,
+          "steering": 1,
+          "bodywork": 2,
+          "oil_leak": 1
+        }
+      },
+      "price_signal": {
+        "reviews_read": 10,
+        "price_mentions": 2,
+        "fair": 3,
+        "expensive": 0,
+        "cheap": 0,
+        "as_of": "2026-12-25",
+        "jobs": []
+      },
+      "reviews_source": "SerpApi google_maps_reviews (first page)"
     },
     {
       "id": "blue-star-garage-tesla-repair-service-car-mechanic-e291",
@@ -74234,8 +74504,8 @@
         }
       ],
       "external_reviews": [],
-      "review_summary": "",
-      "reviews_analysed": 0,
+      "review_summary": "Google rating 4.7 from 222 reviews. In the 10 most relevant reviews we read, customers mostly bring Lexus; praise centres on communication, clear explanations, knowledgeable staff.",
+      "reviews_analysed": 10,
       "sources": [
         {
           "type": "google_places",
@@ -74276,10 +74546,50 @@
       "evidence_summary": "",
       "worth_the_drive": false,
       "added_by": "data (places_match)",
-      "checked_at": "2026-11-24",
+      "checked_at": "2026-12-25",
       "instagram": "marshalautocare",
       "instagram_basis": "https://marshalautocare.com/",
-      "website_note": "Website https://marshalautocare.com/ checked 2026-12-24: phone and street match listing."
+      "website_note": "Website https://marshalautocare.com/ checked 2026-12-24: phone and street match listing.",
+      "model_mentions": {
+        "source": "Google reviews read",
+        "reviews_read": 10,
+        "as_of": "2026-12-25",
+        "counts": {}
+      },
+      "review_themes": {
+        "source": "Google reviews read",
+        "reviews_read": 10,
+        "low_rated_read": 0,
+        "as_of": "2026-12-25",
+        "praise_counts": {
+          "communicates": 3,
+          "explains": 2,
+          "knows_its_stuff": 2,
+          "fair_price": 1,
+          "fast": 1
+        },
+        "complaint_counts": {},
+        "complaint_counts_public": false,
+        "note": "Counts of reviews mentioning each theme (praise from 4-5 star, complaints from 1-2 star). complaint_counts are internal only: never shown on the site."
+      },
+      "problem_counts": {
+        "source": "Google reviews read",
+        "reviews_read": 10,
+        "as_of": "2026-12-25",
+        "counts": {
+          "suspension": 1
+        }
+      },
+      "price_signal": {
+        "reviews_read": 10,
+        "price_mentions": 2,
+        "fair": 1,
+        "expensive": 0,
+        "cheap": 0,
+        "as_of": "2026-12-25",
+        "jobs": []
+      },
+      "reviews_source": "SerpApi google_maps_reviews (first page)"
     },
     {
       "id": "mas-garage-llc-cf00",
@@ -74684,8 +74994,18 @@
       "dealer_for": [],
       "hours": "",
       "services": [],
-      "specialties": [],
-      "is_specialist": false,
+      "specialties": [
+        {
+          "make": "Nissan",
+          "models": [],
+          "level": "brand",
+          "confidence": "medium",
+          "evidence": "5 of 10 Google reviews read mention Nissan (62% of reviews that name any make)",
+          "mentions": 5,
+          "basis": "reviews"
+        }
+      ],
+      "is_specialist": true,
       "external_ratings": [
         {
           "source": "Google",
@@ -74696,8 +75016,8 @@
         }
       ],
       "external_reviews": [],
-      "review_summary": "",
-      "reviews_analysed": 0,
+      "review_summary": "Google rating 4.5 from 130 reviews. In the 10 most relevant reviews we read, customers mostly bring Nissan and Cadillac; praise centres on knowledgeable staff, honesty, speed.",
+      "reviews_analysed": 10,
       "sources": [
         {
           "type": "google_places",
@@ -74750,12 +75070,66 @@
       ],
       "possible_matches": [],
       "price_examples": [],
-      "evidence_summary": "",
+      "evidence_summary": "5 of 10 Google reviews we read mention Nissan work.",
       "worth_the_drive": false,
       "added_by": "data (places_match)",
-      "checked_at": "2026-11-25",
+      "checked_at": "2026-12-25",
       "whatsapp_basis": "phone from garage's listing (UAE mobile)",
-      "website_note": "Website https://garagehp.com/ checked 2026-12-24: phone and 7B Street match listing."
+      "website_note": "Website https://garagehp.com/ checked 2026-12-24: phone and 7B Street match listing.",
+      "model_mentions": {
+        "source": "Google reviews read",
+        "reviews_read": 10,
+        "as_of": "2026-12-25",
+        "counts": {
+          "Nissan": {
+            "Sunny": 1,
+            "Pathfinder": 1,
+            "X-Trail": 1
+          },
+          "MINI": {
+            "Cooper": 1
+          }
+        }
+      },
+      "review_themes": {
+        "source": "Google reviews read",
+        "reviews_read": 10,
+        "low_rated_read": 0,
+        "as_of": "2026-12-25",
+        "praise_counts": {
+          "knows_its_stuff": 6,
+          "fast": 2,
+          "honest": 5,
+          "explains": 2,
+          "fair_price": 2
+        },
+        "complaint_counts": {},
+        "complaint_counts_public": false,
+        "note": "Counts of reviews mentioning each theme (praise from 4-5 star, complaints from 1-2 star). complaint_counts are internal only: never shown on the site."
+      },
+      "problem_counts": {
+        "source": "Google reviews read",
+        "reviews_read": 10,
+        "as_of": "2026-12-25",
+        "counts": {
+          "ac": 2,
+          "suspension": 1,
+          "service": 3,
+          "oil_leak": 1,
+          "brakes": 1,
+          "battery": 1
+        }
+      },
+      "price_signal": {
+        "reviews_read": 10,
+        "price_mentions": 2,
+        "fair": 2,
+        "expensive": 0,
+        "cheap": 0,
+        "as_of": "2026-12-25",
+        "jobs": []
+      },
+      "reviews_source": "SerpApi google_maps_reviews (first page)"
     },
     {
       "id": "car-battery-squad-a0a7",
@@ -75113,7 +75487,7 @@
       "lng": 55.1045162,
       "phone": "056 226 0155",
       "whatsapp": "+971562260155",
-      "website": "",
+      "website": "https://merccaregarage.com/",
       "maps_url": "https://www.google.com/maps/search/?api=1&query=MERC%20CARE%20GARAGE%20Co.%20LLC.&query_place_id=ChIJt0hoTQATXz4RtcCGGsOIByk",
       "google_place_id": "ChIJt0hoTQATXz4RtcCGGsOIByk",
       "categories": [
@@ -75199,7 +75573,8 @@
         "as_of": "2026-11-26",
         "jobs": []
       },
-      "reviews_source": "SerpApi google_maps_reviews (first page)"
+      "reviews_source": "SerpApi google_maps_reviews (first page)",
+      "website_note": "Website https://merccaregarage.com/ checked 2026-12-25: phone matches listing; homepage headings name no make."
     },
     {
       "id": "pxr-garage-ab09",
@@ -76031,7 +76406,7 @@
       "lng": 55.2285748,
       "phone": "054 778 7862",
       "whatsapp": "+971547787862",
-      "website": "",
+      "website": "https://brightskyautoservice.com/",
       "maps_url": "https://www.google.com/maps/search/?api=1&query=Bright%20Sky%20Auto%20service%20center%20L%20L%20C&query_place_id=ChIJwZDB4DFpXz4RDo97_dDib8o",
       "google_place_id": "ChIJwZDB4DFpXz4RDo97_dDib8o",
       "categories": [
@@ -76080,7 +76455,8 @@
       "worth_the_drive": false,
       "added_by": "data (places_match)",
       "checked_at": "2026-11-26",
-      "whatsapp_basis": "phone from garage's listing (UAE mobile)"
+      "whatsapp_basis": "phone from garage's listing (UAE mobile)",
+      "website_note": "Website https://brightskyautoservice.com/ checked 2026-12-25: phone and area match listing; multi-brand, no make claim recorded."
     },
     {
       "id": "zen-auto-care-center-fd24",
@@ -76276,7 +76652,7 @@
       "lng": 55.3595062,
       "phone": "052 616 3112",
       "whatsapp": "+971526163112",
-      "website": "",
+      "website": "https://veslaautoservice.ae/",
       "maps_url": "https://www.google.com/maps/search/?api=1&query=Vesla%20Auto%20Service%20Center&query_place_id=ChIJv3TofQBnXz4REaFbP9iZfH8",
       "google_place_id": "ChIJv3TofQBnXz4REaFbP9iZfH8",
       "categories": [
@@ -76376,7 +76752,8 @@
         "method": "Google review search for 'Patrol' (first page)",
         "as_of": "2026-11-26",
         "note": "Separate from reviews_analysed: a keyword search, so not a share of all reviews."
-      }
+      },
+      "website_note": "Website https://veslaautoservice.ae/ checked 2026-12-25: phone and area match listing; multi-brand, no make claim recorded."
     },
     {
       "id": "nerds-motorsports-3918",
@@ -80208,19 +80585,19 @@
       "evidence_summary": "",
       "worth_the_drive": false,
       "added_by": "data (places_match)",
-      "checked_at": "2026-12-24",
+      "checked_at": "2026-12-25",
       "whatsapp_basis": "phone from garage's listing (UAE mobile)",
       "model_mentions": {
         "source": "Google reviews read",
         "reviews_read": 0,
-        "as_of": "2026-12-24",
+        "as_of": "2026-12-25",
         "counts": {}
       },
       "review_themes": {
         "source": "Google reviews read",
         "reviews_read": 0,
         "low_rated_read": 0,
-        "as_of": "2026-12-24",
+        "as_of": "2026-12-25",
         "praise_counts": {},
         "complaint_counts": {},
         "complaint_counts_public": false,
@@ -80229,7 +80606,7 @@
       "problem_counts": {
         "source": "Google reviews read",
         "reviews_read": 0,
-        "as_of": "2026-12-24",
+        "as_of": "2026-12-25",
         "counts": {}
       },
       "price_signal": {
@@ -80238,7 +80615,7 @@
         "fair": 0,
         "expensive": 0,
         "cheap": 0,
-        "as_of": "2026-12-24",
+        "as_of": "2026-12-25",
         "jobs": []
       },
       "reviews_source": "SerpApi google_maps_reviews (first page)",
@@ -80246,7 +80623,7 @@
         "make": "Land Rover",
         "matching_positive_reviews": 0,
         "method": "Google review search for 'Range Rover' (first page)",
-        "as_of": "2026-12-24",
+        "as_of": "2026-12-25",
         "note": "Separate from reviews_analysed: a keyword search, so not a share of all reviews."
       }
     },
@@ -80802,7 +81179,7 @@
       "lng": 55.2220149,
       "phone": "052 905 2610",
       "whatsapp": "+971529052610",
-      "website": "",
+      "website": "https://www.platinum1auto.com/",
       "maps_url": "https://www.google.com/maps/search/?api=1&query=Platinum%20One%20Auto&query_place_id=ChIJobGP8v5rXz4RBN3IWMl7m-o",
       "google_place_id": "ChIJobGP8v5rXz4RBN3IWMl7m-o",
       "categories": [
@@ -80844,6 +81221,12 @@
           ],
           "basis": "web listing (census), unverified",
           "as_of": "2026-12-02"
+        },
+        {
+          "make": "Land Rover",
+          "models": [],
+          "url": "https://www.platinum1auto.com/specialist-services/range-rover-repair",
+          "note": "Garage's own website claims this make; not owner evidence"
         }
       ],
       "possible_matches": [],
@@ -80852,7 +81235,10 @@
       "worth_the_drive": false,
       "added_by": "data (places_match)",
       "checked_at": "2026-12-02",
-      "whatsapp_basis": "phone from garage's listing (UAE mobile)"
+      "whatsapp_basis": "phone from garage's listing (UAE mobile)",
+      "instagram": "platinum1.auto",
+      "instagram_basis": "https://www.platinum1auto.com/",
+      "website_note": "Website https://www.platinum1auto.com/ checked 2026-12-25: phone and address match listing; WhatsApp +971529052610."
     },
     {
       "id": "bosch-car-service-asad-riaz-motor-repairing-llc-c102",
@@ -86928,6 +87314,210 @@
       "added_by": "data (places_match)",
       "checked_at": "2026-12-24",
       "website_note": "Website https://autoakseven.com/ checked 2026-12-24: phone and address match listing."
+    },
+    {
+      "id": "creative-auto-services-llc-90eb",
+      "name": "Creative Auto Services LLC",
+      "listing_name": "Creative Auto Services LLC",
+      "emirate": "Dubai",
+      "area": "Al Quoz Industrial 1",
+      "address": "Al Qouz Ind.first - Al Quoz - Dubai",
+      "lat": 25.1487414,
+      "lng": 55.2343602,
+      "phone": "052 918 8368",
+      "whatsapp": "+971529188368",
+      "website": "",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=Creative%20Auto%20Services%20LLC&query_place_id=ChIJqRkzt9RpXz4R_NzTiPxWmz4",
+      "google_place_id": "ChIJqRkzt9RpXz4R_NzTiPxWmz4",
+      "categories": [
+        "car_repair",
+        "establishment",
+        "point_of_interest",
+        "service"
+      ],
+      "business_type": "workshop",
+      "dealer_for": [],
+      "hours": "",
+      "services": [],
+      "specialties": [],
+      "is_specialist": false,
+      "external_ratings": [
+        {
+          "source": "Google",
+          "rating": 4.9,
+          "count": 109,
+          "url": "https://www.google.com/maps/search/?api=1&query=Creative%20Auto%20Services%20LLC&query_place_id=ChIJqRkzt9RpXz4R_NzTiPxWmz4",
+          "as_of": "2026-12-25"
+        }
+      ],
+      "external_reviews": [],
+      "review_summary": "",
+      "reviews_analysed": 0,
+      "sources": [
+        {
+          "type": "google_places",
+          "as_of": "2026-12-25",
+          "found_via": "queue"
+        }
+      ],
+      "self_claims": [
+        {
+          "makes": [
+            "BMW",
+            "Mercedes"
+          ],
+          "basis": "web listing (census), unverified",
+          "as_of": "2026-12-25"
+        }
+      ],
+      "possible_matches": [],
+      "price_examples": [],
+      "evidence_summary": "",
+      "worth_the_drive": false,
+      "added_by": "data (places_match)",
+      "checked_at": "2026-12-25",
+      "whatsapp_basis": "phone from garage's listing (UAE mobile)"
+    },
+    {
+      "id": "ember-automotive-an-independent-service-center-for-4315",
+      "name": "Ember Automotive - An Independent service center for luxury European & American cars",
+      "listing_name": "Ember Automotive - An Independent service center for luxury European & American cars",
+      "emirate": "Dubai",
+      "area": "Dubai Investment Park",
+      "address": "Discovery warehouse complex, Warehouse 5 - Jebel Ali - Lehbab Rd - near RTA - Dubai Investment Park Second - Dubai",
+      "lat": 24.968771099999998,
+      "lng": 55.2057368,
+      "phone": "054 232 1646",
+      "whatsapp": "+971542321646",
+      "website": "https://emberauto.ae/",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=Ember%20Automotive%20-%20An%20Independent%20service%20center%20for%20luxury%20European%20%26%20American%20cars&query_place_id=ChIJ85EQ_FpzXz4R_3P2lUT4L0o",
+      "google_place_id": "ChIJ85EQ_FpzXz4R_3P2lUT4L0o",
+      "categories": [
+        "car_repair",
+        "establishment",
+        "point_of_interest",
+        "service"
+      ],
+      "business_type": "workshop",
+      "dealer_for": [],
+      "hours": "",
+      "services": [],
+      "specialties": [],
+      "is_specialist": false,
+      "external_ratings": [
+        {
+          "source": "Google",
+          "rating": 4.9,
+          "count": 120,
+          "url": "https://www.google.com/maps/search/?api=1&query=Ember%20Automotive%20-%20An%20Independent%20service%20center%20for%20luxury%20European%20%26%20American%20cars&query_place_id=ChIJ85EQ_FpzXz4R_3P2lUT4L0o",
+          "as_of": "2026-12-25"
+        }
+      ],
+      "external_reviews": [],
+      "review_summary": "Google rating 4.9 from 120 reviews. In the 10 most relevant reviews we read, customers mostly bring Ford and Audi; praise centres on honesty, knowledgeable staff, speed.",
+      "reviews_analysed": 10,
+      "sources": [
+        {
+          "type": "google_places",
+          "as_of": "2026-12-25",
+          "found_via": "queue"
+        }
+      ],
+      "self_claims": [
+        {
+          "makes": [
+            "BMW",
+            "Mercedes",
+            "Land Rover"
+          ],
+          "basis": "web listing (census), unverified",
+          "as_of": "2026-12-25"
+        },
+        {
+          "make": "BMW",
+          "models": [],
+          "url": "https://emberauto.ae/brands-we-service/bmw-service-dubai",
+          "note": "Garage's own website claims this make; not owner evidence"
+        },
+        {
+          "make": "Mercedes-Benz",
+          "models": [],
+          "url": "https://emberauto.ae/brands-we-service/mercedes-service-dubai",
+          "note": "Garage's own website claims this make; not owner evidence"
+        },
+        {
+          "make": "Land Rover",
+          "models": [],
+          "url": "https://emberauto.ae/brands-we-service/range-rover-service-dubai",
+          "note": "Garage's own website claims this make; not owner evidence"
+        }
+      ],
+      "possible_matches": [],
+      "price_examples": [],
+      "evidence_summary": "",
+      "worth_the_drive": false,
+      "added_by": "data (places_match)",
+      "checked_at": "2026-12-25",
+      "whatsapp_basis": "phone from garage's listing (UAE mobile)",
+      "model_mentions": {
+        "source": "Google reviews read",
+        "reviews_read": 10,
+        "as_of": "2026-12-25",
+        "counts": {
+          "Ford": {
+            "Edge": 1
+          }
+        }
+      },
+      "review_themes": {
+        "source": "Google reviews read",
+        "reviews_read": 10,
+        "low_rated_read": 1,
+        "as_of": "2026-12-25",
+        "praise_counts": {
+          "honest": 5,
+          "knows_its_stuff": 2,
+          "fast": 1,
+          "fair_price": 1,
+          "explains": 1,
+          "communicates": 1
+        },
+        "complaint_counts": {
+          "upsell": 1
+        },
+        "complaint_counts_public": false,
+        "note": "Counts of reviews mentioning each theme (praise from 4-5 star, complaints from 1-2 star). complaint_counts are internal only: never shown on the site."
+      },
+      "problem_counts": {
+        "source": "Google reviews read",
+        "reviews_read": 10,
+        "as_of": "2026-12-25",
+        "counts": {
+          "warning_light": 1,
+          "battery": 1,
+          "suspension": 1
+        }
+      },
+      "price_signal": {
+        "reviews_read": 10,
+        "price_mentions": 2,
+        "fair": 1,
+        "expensive": 0,
+        "cheap": 0,
+        "as_of": "2026-12-25",
+        "jobs": []
+      },
+      "reviews_source": "SerpApi google_maps_reviews (first page)",
+      "make_review_search": {
+        "make": "BMW",
+        "matching_positive_reviews": 0,
+        "method": "Google review search for 'BMW' (first page)",
+        "as_of": "2026-12-25",
+        "note": "Separate from reviews_analysed: a keyword search, so not a share of all reviews."
+      },
+      "instagram": "emberauto_dxb",
+      "instagram_basis": "https://emberauto.ae/",
+      "website_note": "Website https://emberauto.ae/ checked 2026-12-25: phone and warehouse match listing; WhatsApp +971542321646."
     }
   ],
   "car_families": {
