@@ -31,6 +31,7 @@ const org = {
     <div class="herocta"><a class="btn outline" href="/check-a-quote/" data-track="quote">Check a dealer quote</a><button type="button" class="btn" data-reviewcta data-track="review">Review a garage</button></div>
   </div></section>
   <div class="wrap">
+    <p class="dqstrip"><a href="/which-dubai-driver/">Which Dubai driver are you? 30-second quiz ›</a></p>
     <section class="blk"><div class="blkhead"><div><h2>Specialist garages in Dubai by car brand</h2><p>{evidenceGarages} garages have specialties backed by reviews or owner recommendations.</p></div><a class="btn sm" href="/dubai/">All {GARAGES.length} garages</a></div>
       <div class="brands">{BRANDS.filter((b) => OUR_MARQUES.includes(b.make)).slice(0, 18).map((b) => (
         <a class="brand" href={`/dubai/${b.slug}/`}><b>{b.make}</b><small>{b.garages.length} garage{b.garages.length > 1 ? "s" : ""}{b.evidenceCount ? ` · ${b.evidenceCount} with strong evidence` : ""}</small></a>
@@ -38,7 +39,7 @@ const org = {
     <section class="blk"><div class="blkhead"><div><h2>Why KnowsMyCar</h2><p>Booking apps hide the workshop. Google stars don't know your car. The real knowledge is scattered across forum threads.</p></div><a class="btn sm" href="/how-it-works/">How it works</a></div>
       <div class="gap">
         <div class="card"><span class="n">01</span><h3>Match for your car</h3><p>We count which brands and models come up in each garage's reviews, so a Cayenne owner sees who really works on Cayennes.</p></div>
-        <div class="card"><span class="n">02</span><h3>What owners paid</h3><p>Owners add the job, the price and whether the bill matched the quote, so the next person knows what's fair.</p></div>
+        <div class="card"><span class="n">02</span><h3>Prices with a source</h3><p>We list what garages publish for common jobs, with the date we checked, so you know a normal price before you call.</p></div>
         <div class="card"><span class="n">03</span><h3>Two kinds of review</h3><p>KnowsMyCar owner reviews and what the internet says are shown separately and never blended.</p></div>
       </div></section>
     <section class="blk" id="areas" style="padding-bottom:48px"><div class="blkhead"><h2>Car garages in Dubai by area</h2></div>
