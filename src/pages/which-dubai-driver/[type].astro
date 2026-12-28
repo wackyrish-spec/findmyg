@@ -1,0 +1,49 @@
+---
+import Base from "../../layouts/Base.astro";
+import Icon from "../../components/Icon.astro";
+import { TYPES, QUIZ_URL } from "../../lib/driver-quiz.js";
+export const getStaticPaths = () => TYPES.map((t) => ({ params: { type: t.slug }, props: { t } }));
+const { t } = Astro.props;
+const share = new URL(`${QUIZ_URL}${t.slug}/?ref=quiz-share`, Astro.site).toString();
+const text = `I'm ${t.name.replace("The ", "the ")}. ${t.line} Which Dubai driver are you?`;
+---
+<Base title={`${t.name}: which Dubai driver are you?`} description={`${t.line} Take the five-question quiz and find out which Dubai driver you are.`} noindex={true} ogImage={`/og/driver/${t.slug}.png`} crumbs={[{ name: "Which Dubai driver are you?", url: QUIZ_URL }, { name: t.name }]}>
+  <div class="wrap dq" id="dqr">
+    <section class="dqcard">
+      <p class="label" id="dqWho">One of the five Dubai drivers</p>
+      <h1>{t.name}</h1>
+      <p class="dqline">{t.line}</p>
+      <p>{t.about}</p>
+      <p class="dqcar"><b>A message from your car:</b> {t.car}</p>
+    </section>
+    <a class="btn primary dqwide" id="dqTake" href={QUIZ_URL}>Take the quiz yourself</a>
+    <div class="dqshare" id="dqShare" hidden>
+      <a class="btn wa dqwide" href={`https://wa.me/?text=${encodeURIComponent(`${text} ${share}`)}`} target="_blank" rel="noopener"><Icon name="wa" /><span>Send it to a friend</span></a>
+      <button class="btn dqwide" type="button" id="dqCopy" data-text={`${text} ${share}`}>Copy the link</button>
+      <a class="dqagain" href={QUIZ_URL}>Take it again</a>
+    </div>
+    <section class="dqnext">
+      <h2>Now, what do you drive?</h2>
+      <p class="muted">KnowsMyCar is a free guide to the Dubai garages that know your car. {t.bridge}</p>
+      <div class="picker" id="hp">
+        <label class="label" for="hpIn">Your car or a problem</label>
+        <div class="pickrow"><input id="hpIn" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="hpList" placeholder="e.g. Patrol, Cayenne" />
+          <button class="btn primary" type="button" id="hpGo"><Icon name="search" /><span>Find specialists</span></button></div>
+        <div class="sugg" id="hpList" role="listbox" hidden></div>
+      </div>
+      <p><a href={t.link}>{t.linkText} ›</a></p>
+    </section>
+  </div>
+  <script>
+    // #me = this visitor just finished the quiz. Anyone opening a shared link sees "take the quiz" first.
+    if (location.hash === "#me") {
+      document.getElementById("dqWho").textContent = "You are";
+      document.getElementById("dqTake").hidden = true;
+      document.getElementById("dqShare").hidden = false;
+    }
+    const c = document.getElementById("dqCopy");
+    c.addEventListener("click", async () => {
+      try { await navigator.clipboard.writeText(c.dataset.text); c.textContent = "Copied"; } catch { c.textContent = "Copy didn't work. Use the address bar"; }
+    });
+  </script>
+</Base>

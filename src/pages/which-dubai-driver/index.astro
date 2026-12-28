@@ -1,0 +1,49 @@
+---
+import Base from "../../layouts/Base.astro";
+import { TYPES, QUESTIONS } from "../../lib/driver-quiz.js";
+const slugs = Object.fromEntries(TYPES.map((t) => [t.key, t.slug]));
+---
+<Base title="Which Dubai driver are you? Take the quiz" description="Shade Hunter, Karak Commuter or Warning Light Optimist? Five quick questions about life behind the wheel in Dubai. No sign-up." ogImage="/og/driver/quiz.png" crumbs={[{ name: "Which Dubai driver are you?" }]}>
+  <div class="wrap dq" id="dq" data-slugs={JSON.stringify(slugs)}>
+    <h1>Which Dubai driver <em>are you?</em></h1>
+    <p class="muted" id="dqIntro">Five questions, about 30 seconds. No sign-up.</p>
+    <p class="label" id="dqStep" aria-live="polite" hidden></p>
+    {QUESTIONS.map((x, i) => (
+      <fieldset class="dqq" data-q={i}>
+        <legend tabindex="-1">{x.q}</legend>
+        {x.a.map(([k, t]) => <button type="button" class="dqa" data-k={k}>{t}</button>)}
+      </fieldset>
+    ))}
+    <button type="button" class="linkbtn" id="dqBack" hidden>‹ Previous question</button>
+    <section class="dqtypes"><h2>The five Dubai drivers</h2>
+      <ul>{TYPES.map((t) => <li><a href={`/which-dubai-driver/${t.slug}/`}>{t.name}</a><span class="muted">{t.line}</span></li>)}</ul></section>
+  </div>
+  <script>
+    const root = document.getElementById("dq");
+    const slugs = JSON.parse(root.dataset.slugs), qs = [...root.querySelectorAll(".dqq")];
+    const step = document.getElementById("dqStep"), back = document.getElementById("dqBack");
+    const picks = [];
+    let at = 0;
+    const show = (i, focus) => {
+      at = i;
+      qs.forEach((q, n) => (q.hidden = n !== i));
+      step.hidden = false; step.textContent = `Question ${i + 1} of ${qs.length}`;
+      back.hidden = i === 0;
+      if (focus) qs[i].querySelector("legend").focus({ preventScroll: true });
+    };
+    show(0, false);
+    root.addEventListener("click", (e) => {
+      const b = e.target.closest(".dqa"); if (!b) return;
+      picks[at] = b.dataset.k;
+      if (at < qs.length - 1) return show(at + 1, true);
+      const n = {}; picks.forEach((k) => (n[k] = (n[k] || 0) + 1));
+      const top = Math.max(...Object.values(n));
+      // A tie goes to the answer given last.
+      const win = [...picks].reverse().find((k) => n[k] === top);
+      location.href = `/which-dubai-driver/${slugs[win]}/#me`;
+    });
+    back.addEventListener("click", () => show(at - 1, true));
+    // Coming back from a result starts the quiz again.
+    addEventListener("pageshow", (e) => { if (e.persisted) { picks.length = 0; show(0, false); } });
+  </script>
+</Base>
