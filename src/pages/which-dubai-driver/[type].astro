@@ -15,6 +15,7 @@ const text = `I'm ${t.name.replace("The ", "the ")}. ${t.line} Which Dubai drive
       <p class="dqline">{t.line}</p>
       <p>{t.about}</p>
       <p class="dqcar"><b>A message from your car:</b> {t.car}</p>
+      <p class="dqlink"><a href={t.link}>{t.linkText} ›</a></p>
     </section>
     <a class="btn primary dqwide" id="dqTake" href={QUIZ_URL}>Take the quiz yourself</a>
     <div class="dqshare" id="dqShare" hidden>
@@ -31,7 +32,6 @@ const text = `I'm ${t.name.replace("The ", "the ")}. ${t.line} Which Dubai drive
           <button class="btn primary" type="button" id="hpGo"><Icon name="search" /><span>Find specialists</span></button></div>
         <div class="sugg" id="hpList" role="listbox" hidden></div>
       </div>
-      <p><a href={t.link}>{t.linkText} ›</a></p>
     </section>
   </div>
   <script>

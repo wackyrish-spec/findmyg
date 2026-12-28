@@ -653,3 +653,4 @@ footer .flinks .linkbtn{color:inherit;font-size:inherit}
 .dqnext{margin-top:36px}
 .dqstrip{margin:18px 0 0;font-weight:700;font-size:15px}
 #dqr{padding-bottom:200px}
+.dqcard .dqlink a{color:var(--signal);font-weight:800}
