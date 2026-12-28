@@ -103,14 +103,19 @@ const whyFor = (() => {
   const tm = Object.entries(cm).sort((a, b) => b[1] - a[1])[0];
   return tm && tm[1] > half ? `the ${tm[0]}` : onMake.length >= half ? mk : "";
 })();
-const discTitle = (() => { const c = {}; for (const x of discSrc) for (const m of x.models || []) { const mk = SHORT[(x.makes || [])[0]] || (x.makes || [])[0] || ""; const k = (/^range rover/i.test(m) || (mk && m.toLowerCase().startsWith(mk.toLowerCase())) ? m : `${mk} ${m}`).trim(); c[k] = (c[k] || 0) + 1; } const s = Object.entries(c).sort((a, b) => b[1] - a[1]); return s[0] && s[0][1] >= 2 && !(s[1] && s[1][1] === s[0][1]) ? s[0][0] : ""; })();
+let discOld = "";
+const discTitle = (() => { const c = {}; for (const x of discSrc) for (const m of x.models || []) { const mk = SHORT[(x.makes || [])[0]] || (x.makes || [])[0] || ""; const k = (/^range rover/i.test(m) || (mk && m.toLowerCase().startsWith(mk.toLowerCase())) ? m : `${mk} ${m}`).trim(); c[k] = (c[k] || 0) + 1; } const s = Object.entries(c).sort((a, b) => b[1] - a[1]); discOld = s[0]?.[0] || ""; return s[0] && s[0][1] >= 2 && !(s[1] && s[1][1] === s[0][1]) ? s[0][0] : ""; })();
 // Titles keep the old pick (Omar 22 Dec), except Daniel's accuracy rule (leadership 28 Dec): a model only with 2+ positive linked discussions and no tie, else the make title.
 // Karim 9 Dec (seo/garage-title-template-2026-12-09.md, Omar approved): model from linked owner discussions or make from reviews, plus the area,
 // ahead of today's options. Only in Dubai, not dealers, with an area, and when the name plus "reviews" fits in 55 characters.
 const areaOK = !g.isDealer && !outside && !!areaT && `${tN} reviews`.length <= 55;
+// Daniel 28 Dec: the make goes in the title only with 5+ review mentions or 2+ positive linked discussions on it.
+const dropped = areaOK && nDisc >= 2 && !!discOld && !discTitle;
+const MKT = MK && ((lead.mentions || 0) >= 5 || discSrc.filter((x) => (x.makes || []).some((y) => y.toLowerCase() === lead.make.toLowerCase())).length >= 2) ? MK : "";
 const tTop = [
   areaOK && nDisc >= 2 && discTitle && `${tN} reviews: ${discTitle} owners, ${areaT}`,
-  areaOK && MK && `${tN} reviews: ${MK} owners, ${areaT}`,
+  areaOK && (dropped ? MKT : MK) && `${tN} reviews: ${MK} owners, ${areaT}`,
+  areaOK && dropped && `${tN} reviews: what owners say, ${areaT}`,
 ].filter((t) => t && t.length <= 60);
 const ovSeo = GSEO[g.slug] || {};
 const dealerT = `${tN} reviews, ${placeT}`.length <= 60 ? `${tN} reviews, ${placeT}` : `${tN} reviews, ${outside ? placeT : "Dubai"}`;
