@@ -9,6 +9,7 @@ data_source: data/price-benchmarks.csv (rows as of 6 Nov to 28 Dec 2026)
 links_to: /dubai/porsche/cayenne/, /dubai/porsche/cayenne/issues/, /check-a-quote/
 schema: Article + FAQPage (4 FAQs below); no Review/AggregateRating markup on this page
 updated: "2026-12-28"
+published: "2026-12-17"
 review_by: 31 Dec 2026 (the dealer prices are a Q4 2026 promo that ends then)
 ---
 
@@ -24,7 +25,7 @@ review_by: 31 Dec 2026 (the dealer prices are a Q4 2026 promo that ends then)
 <div class="samc"><b>Independent specialist, minor service</b><span>AED 800 to 1,670, the same published price for 958 and 9Y0, depending on engine (Cayenne, S/GTS, Turbo)</span></div>
 </div></div>
 
-The dealer prices are Q4 2026 promo starting prices, including VAT, and the promo ends 31 Dec 2026. Independent prices are the garages' own published menus, and some don't state VAT. Three of the four Cayenne specialists below publish one price for every Cayenne generation, so the 958 and 9Y0 cost the same there; only Britfix prices the 9Y0 on its own. A Cayenne major service runs from AED 2,500 (Britfix, 9Y0 base) to AED 6,895 (Deutsche Technik, Turbo) at independents. The dealer doesn't publish one.
+The dealer prices are Q4 2026 promo starting prices, including VAT, and the promo ends 31 Dec 2026. Independent prices are the garages' own published menus, and some don't state VAT. Three of the four Cayenne specialists below publish one price for every Cayenne generation, so the 958 and 9Y0 cost the same there; only Britfix prices the 9Y0 on its own. A Cayenne major service runs AED 2,500 to 7,500 at independents, depending on engine. The dealer doesn't publish one.
 
 How often you'll pay this depends on your car's service interval: check the service booklet or the indicator on the dash, and ask what's due at your mileage.
 
@@ -35,13 +36,13 @@ How often you'll pay this depends on your car's service interval: check the serv
 <div class="tbl gtbl sabox"><table class="sad"><thead><tr><th>Job</th><th>Dealer, 958 (2011 to 2017)</th><th>Dealer, 9Y0 (2018 on)</th><th>Independent</th></tr></thead><tbody>
 <tr><td>Minor service</td><td>from AED 1,590</td><td>from AED 1,960</td><td>AED 800 to 1,670, same price for both generations (one garage lists 699 for any Porsche)</td></tr>
 <tr><td>Oil service</td><td>from AED 1,098</td><td>from AED 1,220</td><td>from AED 600 (Good Speed); AED 210 labour only at one garage</td></tr>
-<tr><td>Brakes</td><td>from AED 1,738 (contents not stated)</td><td>from AED 2,182 (contents not stated)</td><td>Cayenne front pads AED 800 to 1,500 per axle (Britfix, Good Speed)</td></tr>
+<tr><td>Brakes</td><td>from AED 1,738 (contents not stated)</td><td>from AED 2,182 (contents not stated)</td><td>Cayenne front pads per axle: AED 800 to 1,400 (Britfix); from 1,500 (Good Speed)</td></tr>
 <tr><td>Interval service</td><td>not published</td><td>not published</td><td>AED 1,470 to 3,000, same price for both generations</td></tr>
 <tr><td>Major service</td><td>not published</td><td>not published</td><td>AED 3,000 to 6,895 for both generations; 9Y0 only: AED 2,500 to 7,500 (Britfix)</td></tr>
 </tbody></table><div class="sam">
 <div class="samc"><b>Minor service</b><span>Dealer: 958 from 1,590 · 9Y0 from 1,960</span><span>Independent: AED 800 to 1,670, same for both</span></div>
 <div class="samc"><b>Oil service</b><span>Dealer: 958 from 1,098 · 9Y0 from 1,220</span><span>Independent: from AED 600</span></div>
-<div class="samc"><b>Brakes</b><span>Dealer: 958 from 1,738 · 9Y0 from 2,182</span><span>Independent: front pads AED 800 to 1,500 per axle</span></div>
+<div class="samc"><b>Brakes</b><span>Dealer: 958 from 1,738 · 9Y0 from 2,182</span><span>Independent front pads per axle: 800 to 1,400 (Britfix); from 1,500 (Good Speed)</span></div>
 <div class="samc"><b>Interval service</b><span>Dealer: not published</span><span>Independent: AED 1,470 to 3,000, same for both</span></div>
 <div class="samc"><b>Major service</b><span>Dealer: not published</span><span>Independent: AED 3,000 to 6,895; 9Y0 only 2,500 to 7,500</span></div>
 </div></div>
