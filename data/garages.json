@@ -2928,7 +2928,21 @@
           "source": "garage's own price list (republished, prices incl. 5% VAT)",
           "url": "https://dtservicecentre.com/porsche-service-cost-dubai/",
           "as_of": "2026-12-17",
-          "note": ""
+          "note": "",
+          "price_history": [
+            {
+              "date": "2026-12-28",
+              "value": 1030,
+              "vat": "including VAT",
+              "change": "none"
+            }
+          ],
+          "last_checked": "2026-12-28",
+          "generations": [
+            "958",
+            "9Y0"
+          ],
+          "generation_basis": "page: petrol and petrol-hybrid models from 2010 on"
         },
         {
           "job": "minor_service",
@@ -2943,7 +2957,21 @@
           "source": "garage's own price list (republished, prices incl. 5% VAT)",
           "url": "https://dtservicecentre.com/porsche-service-cost-dubai/",
           "as_of": "2026-12-17",
-          "note": ""
+          "note": "",
+          "price_history": [
+            {
+              "date": "2026-12-28",
+              "value": 1125,
+              "vat": "including VAT",
+              "change": "none"
+            }
+          ],
+          "last_checked": "2026-12-28",
+          "generations": [
+            "958",
+            "9Y0"
+          ],
+          "generation_basis": "page: petrol and petrol-hybrid models from 2010 on"
         },
         {
           "job": "minor_service",
@@ -2958,7 +2986,21 @@
           "source": "garage's own price list (republished, prices incl. 5% VAT)",
           "url": "https://dtservicecentre.com/porsche-service-cost-dubai/",
           "as_of": "2026-12-17",
-          "note": ""
+          "note": "",
+          "price_history": [
+            {
+              "date": "2026-12-28",
+              "value": 1670,
+              "vat": "including VAT",
+              "change": "none"
+            }
+          ],
+          "last_checked": "2026-12-28",
+          "generations": [
+            "958",
+            "9Y0"
+          ],
+          "generation_basis": "page: petrol and petrol-hybrid models from 2010 on"
         },
         {
           "job": "minor_service",
@@ -3874,6 +3916,120 @@
           "as_of": "2026-12-17",
           "note": "fixed price per model from the garage's price table; 'Interval service' tier sits between minor and major",
           "aed_original": "4035-4585"
+        },
+        {
+          "job": "interval_service",
+          "model": "Cayenne",
+          "aed_low": 1470,
+          "aed_high": 1470,
+          "vat": "including VAT",
+          "includes_parts": true,
+          "includes": "interval service",
+          "source": "garage's own price list (prices incl. 5% VAT)",
+          "url": "https://dtservicecentre.com/porsche-service-cost-dubai/",
+          "note": "",
+          "generations": [
+            "958",
+            "9Y0"
+          ],
+          "generation_basis": "page: petrol and petrol-hybrid models from 2010 on",
+          "as_of": "2026-12-28",
+          "make": "Porsche"
+        },
+        {
+          "job": "major_service",
+          "model": "Cayenne",
+          "aed_low": 5165,
+          "aed_high": 5165,
+          "vat": "including VAT",
+          "includes_parts": true,
+          "includes": "major service incl. gearbox oil (AWD)",
+          "source": "garage's own price list (prices incl. 5% VAT)",
+          "url": "https://dtservicecentre.com/porsche-service-cost-dubai/",
+          "note": "",
+          "generations": [
+            "958",
+            "9Y0"
+          ],
+          "generation_basis": "page: petrol and petrol-hybrid models from 2010 on",
+          "as_of": "2026-12-28",
+          "make": "Porsche"
+        },
+        {
+          "job": "interval_service",
+          "model": "Cayenne S / GTS (V8)",
+          "aed_low": 1945,
+          "aed_high": 1945,
+          "vat": "including VAT",
+          "includes_parts": true,
+          "includes": "interval service",
+          "source": "garage's own price list (prices incl. 5% VAT)",
+          "url": "https://dtservicecentre.com/porsche-service-cost-dubai/",
+          "note": "",
+          "generations": [
+            "958",
+            "9Y0"
+          ],
+          "generation_basis": "page: petrol and petrol-hybrid models from 2010 on",
+          "as_of": "2026-12-28",
+          "make": "Porsche"
+        },
+        {
+          "job": "major_service",
+          "model": "Cayenne S / GTS (V8)",
+          "aed_low": 5925,
+          "aed_high": 5925,
+          "vat": "including VAT",
+          "includes_parts": true,
+          "includes": "major service incl. gearbox oil (AWD)",
+          "source": "garage's own price list (prices incl. 5% VAT)",
+          "url": "https://dtservicecentre.com/porsche-service-cost-dubai/",
+          "note": "",
+          "generations": [
+            "958",
+            "9Y0"
+          ],
+          "generation_basis": "page: petrol and petrol-hybrid models from 2010 on",
+          "as_of": "2026-12-28",
+          "make": "Porsche"
+        },
+        {
+          "job": "interval_service",
+          "model": "Cayenne Turbo / Turbo S",
+          "aed_low": 2420,
+          "aed_high": 2420,
+          "vat": "including VAT",
+          "includes_parts": true,
+          "includes": "interval service",
+          "source": "garage's own price list (prices incl. 5% VAT)",
+          "url": "https://dtservicecentre.com/porsche-service-cost-dubai/",
+          "note": "",
+          "generations": [
+            "958",
+            "9Y0"
+          ],
+          "generation_basis": "page: petrol and petrol-hybrid models from 2010 on",
+          "as_of": "2026-12-28",
+          "make": "Porsche"
+        },
+        {
+          "job": "major_service",
+          "model": "Cayenne Turbo / Turbo S",
+          "aed_low": 6895,
+          "aed_high": 6895,
+          "vat": "including VAT",
+          "includes_parts": true,
+          "includes": "major service incl. gearbox oil (AWD)",
+          "source": "garage's own price list (prices incl. 5% VAT)",
+          "url": "https://dtservicecentre.com/porsche-service-cost-dubai/",
+          "note": "",
+          "generations": [
+            "958",
+            "9Y0"
+          ],
+          "generation_basis": "page: petrol and petrol-hybrid models from 2010 on",
+          "as_of": "2026-12-28",
+          "make": "Porsche"
         }
       ],
       "evidence_summary": "11 of 60 Google reviews we read mention Audi work (mostly RS). 9 of 60 Google reviews we read mention Porsche work (mostly 911, Cayenne).",
@@ -4337,6 +4493,13 @@
           "count": 642,
           "url": "https://www.google.com/maps/search/?api=1&query=Profix%20Auto%20Care%20Garage&query_place_id=ChIJtwrqNfprXz4RBDBv53WLlac",
           "as_of": "2026-11-06"
+        },
+        {
+          "source": "Trustpilot",
+          "rating": 3.7,
+          "count": 1,
+          "url": "https://www.trustpilot.com/review/profixautocare.com",
+          "as_of": "2026-12-26"
         }
       ],
       "external_reviews": [
@@ -55958,6 +56121,63 @@
           "as_of": "2026-12-03",
           "note": "estimate range on garage's own page",
           "garage_label": "AMF Auto Services (BMWGarage.ae)"
+        },
+        {
+          "job": "minor_service",
+          "model": "Cayenne (all generations)",
+          "aed_low": 800,
+          "aed_high": 1500,
+          "vat": "including VAT",
+          "includes_parts": true,
+          "includes": "oil, filter, routine checks",
+          "url": "https://porschegarage.ae/cayenne/repair-cost/",
+          "note": "estimate range, written quote before work",
+          "generations": [
+            "958",
+            "9Y0"
+          ],
+          "generation_basis": "page lists 958 and 9Y0; same price for all",
+          "source": "garage's own website",
+          "as_of": "2026-12-28",
+          "make": "Porsche"
+        },
+        {
+          "job": "major_service",
+          "model": "Cayenne (all generations)",
+          "aed_low": 3000,
+          "aed_high": null,
+          "vat": "including VAT",
+          "includes_parts": true,
+          "includes": "major service",
+          "url": "https://porschegarage.ae/cayenne/repair-cost/",
+          "note": "starting price ('from'); estimate range, written quote before work",
+          "generations": [
+            "958",
+            "9Y0"
+          ],
+          "generation_basis": "page lists 958 and 9Y0; same price for all",
+          "source": "garage's own website",
+          "as_of": "2026-12-28",
+          "make": "Porsche"
+        },
+        {
+          "job": "interval_service",
+          "model": "Cayenne (all generations)",
+          "aed_low": 1500,
+          "aed_high": 3000,
+          "vat": "VAT not stated",
+          "includes_parts": true,
+          "includes": "scheduled items due",
+          "url": "https://porschegarage.ae/cayenne/",
+          "note": "estimate range",
+          "generations": [
+            "958",
+            "9Y0"
+          ],
+          "generation_basis": "page covers earlier and later Cayenne",
+          "source": "garage's own website",
+          "as_of": "2026-12-28",
+          "make": "Porsche"
         }
       ],
       "evidence_summary": "Its own websites say it works on BMW, Land Rover, Porsche, Volkswagen (not owner evidence).",
@@ -63862,6 +64082,78 @@
           "url": "https://britfix.ae/brands/land-rover",
           "as_of": "2026-12-24",
           "note": "starting price ('from'); indicative, written quote before work"
+        },
+        {
+          "job": "major_service",
+          "model": "Cayenne 9Y0 (E3) Base / E-Hybrid 3.0 V6",
+          "aed_low": 2500,
+          "aed_high": 3500,
+          "vat": "VAT not stated",
+          "includes_parts": true,
+          "includes": "engine service, all filters, brake inspection, PIWIS diagnostics",
+          "url": "https://britfix.ae/brands/porsche",
+          "note": "starting price ('from'); guide price, written quote before work",
+          "generations": [
+            "9Y0"
+          ],
+          "generation_basis": "page: Cayenne (E3), 2018 on",
+          "source": "garage's own website",
+          "as_of": "2026-12-28",
+          "make": "Porsche"
+        },
+        {
+          "job": "major_service",
+          "model": "Cayenne 9Y0 (E3) S / GTS 2.9 V6",
+          "aed_low": 3500,
+          "aed_high": 4500,
+          "vat": "VAT not stated",
+          "includes_parts": true,
+          "includes": "engine service, all filters, brake inspection, PIWIS diagnostics",
+          "url": "https://britfix.ae/brands/porsche",
+          "note": "starting price ('from'); guide price, written quote before work",
+          "generations": [
+            "9Y0"
+          ],
+          "generation_basis": "page: Cayenne (E3), 2018 on",
+          "source": "garage's own website",
+          "as_of": "2026-12-28",
+          "make": "Porsche"
+        },
+        {
+          "job": "major_service",
+          "model": "Cayenne 9Y0 (E3) Turbo / Turbo S 4.0 V8",
+          "aed_low": 5000,
+          "aed_high": 6000,
+          "vat": "VAT not stated",
+          "includes_parts": true,
+          "includes": "engine service, all filters, brake inspection, PIWIS diagnostics",
+          "url": "https://britfix.ae/brands/porsche",
+          "note": "starting price ('from'); guide price, written quote before work",
+          "generations": [
+            "9Y0"
+          ],
+          "generation_basis": "page: Cayenne (E3), 2018 on",
+          "source": "garage's own website",
+          "as_of": "2026-12-28",
+          "make": "Porsche"
+        },
+        {
+          "job": "major_service",
+          "model": "Cayenne 9Y0 (E3) Turbo GT",
+          "aed_low": 6000,
+          "aed_high": 7500,
+          "vat": "VAT not stated",
+          "includes_parts": true,
+          "includes": "engine service, all filters, brake inspection, PIWIS diagnostics",
+          "url": "https://britfix.ae/brands/porsche",
+          "note": "starting price ('from'); guide price, written quote before work",
+          "generations": [
+            "9Y0"
+          ],
+          "generation_basis": "page: Cayenne (E3), 2018 on",
+          "source": "garage's own website",
+          "as_of": "2026-12-28",
+          "make": "Porsche"
         }
       ],
       "evidence_summary": "Its own website quotes work on BMW, Land Rover, Porsche, Mercedes-Benz (not owner evidence).",
@@ -64129,7 +64421,7 @@
       "lng": 55.210569299999996,
       "phone": "04 347 6939",
       "whatsapp": "",
-      "website": "",
+      "website": "https://www.salukimotorsport.com/",
       "maps_url": "https://www.google.com/maps/search/?api=1&query=Saluki%20Motorsport%20LLC&query_place_id=ChIJAfpYw9RrXz4Rgku4KODRWik",
       "google_place_id": "ChIJAfpYw9RrXz4Rgku4KODRWik",
       "categories": [
@@ -64222,7 +64514,10 @@
         "as_of": "2026-12-15",
         "jobs": []
       },
-      "reviews_source": "SerpApi google_maps_reviews (first page)"
+      "reviews_source": "SerpApi google_maps_reviews (first page)",
+      "instagram": "salukimotorsport",
+      "instagram_basis": "https://www.salukimotorsport.com/",
+      "website_note": "Website https://www.salukimotorsport.com/ checked 2026-12-27: name, phone and street match listing; all makes, no make claim recorded."
     },
     {
       "id": "muller-auto-services-1130",
@@ -68762,7 +69057,7 @@
       "lng": 55.2213802,
       "phone": "050 608 7150",
       "whatsapp": "+971506087150",
-      "website": "",
+      "website": "https://audispecialist.ae/",
       "maps_url": "https://www.google.com/maps/search/?api=1&query=AMF%20AUTO%20SERVICES%20LLC&query_place_id=ChIJUQISVkdpXz4RiqrZCTL2SWk",
       "google_place_id": "ChIJUQISVkdpXz4RiqrZCTL2SWk",
       "categories": [
@@ -68813,6 +69108,18 @@
           ],
           "basis": "web listing (census), unverified",
           "as_of": "2026-11-14"
+        },
+        {
+          "make": "Audi",
+          "models": [],
+          "url": "https://audispecialist.ae/",
+          "note": "Garage's own website claims this make; not owner evidence"
+        },
+        {
+          "make": "BMW",
+          "models": [],
+          "url": "https://bmwgarage.ae/",
+          "note": "Garage's own website claims this make; not owner evidence"
         }
       ],
       "possible_matches": [],
@@ -68872,7 +69179,8 @@
         "method": "Google review search for 'Mini' (first page)",
         "as_of": "2026-12-18",
         "note": "Separate from reviews_analysed: a keyword search, so not a share of all reviews."
-      }
+      },
+      "website_note": "Website https://audispecialist.ae/ checked 2026-12-27: phone matches listing and the site names AMF Auto Services LLC as operator; WhatsApp +971506087150; same company as amf-auto-services-porschegarageae-web (possible duplicate)."
     },
     {
       "id": "samperformance-03be",
@@ -70626,7 +70934,7 @@
       "lng": 55.1495082,
       "phone": "04 262 6567",
       "whatsapp": "",
-      "website": "",
+      "website": "https://www.nineelevenrsr.com/",
       "maps_url": "https://www.google.com/maps/search/?api=1&query=Nine%20Eleven%20RSR%20LLC&query_place_id=ChIJS2xjdABpXz4RByfAup6lcxY",
       "google_place_id": "ChIJS2xjdABpXz4RByfAup6lcxY",
       "categories": [
@@ -70677,6 +70985,12 @@
           ],
           "basis": "web listing (census), unverified",
           "as_of": "2026-11-18"
+        },
+        {
+          "make": "Porsche",
+          "models": [],
+          "url": "https://www.nineelevenrsr.com/connect",
+          "note": "Garage's own website claims this make; not owner evidence"
         }
       ],
       "possible_matches": [],
@@ -70721,7 +71035,10 @@
         "as_of": "2026-11-18",
         "jobs": []
       },
-      "reviews_source": "SerpApi google_maps_reviews (first page)"
+      "reviews_source": "SerpApi google_maps_reviews (first page)",
+      "instagram": "nineelevenrsr",
+      "instagram_basis": "https://www.nineelevenrsr.com/",
+      "website_note": "Website https://www.nineelevenrsr.com/ checked 2026-12-27: name and phone match listing; classic Porsche workshop."
     },
     {
       "id": "rs-automotive-2bad",
@@ -72925,7 +73242,7 @@
       "lng": 55.225124,
       "phone": "052 567 1398",
       "whatsapp": "+971525671398",
-      "website": "",
+      "website": "https://motormec.ae/",
       "maps_url": "https://www.google.com/maps/search/?api=1&query=Motormec%20Garage&query_place_id=ChIJvegmkNhrXz4Ru7Y_WGB12pg",
       "google_place_id": "ChIJvegmkNhrXz4Ru7Y_WGB12pg",
       "categories": [
@@ -72976,6 +73293,30 @@
           ],
           "basis": "web listing (census), unverified",
           "as_of": "2026-11-22"
+        },
+        {
+          "make": "Porsche",
+          "models": [],
+          "url": "https://motormec.ae/",
+          "note": "Garage's own website claims this make; not owner evidence"
+        },
+        {
+          "make": "Audi",
+          "models": [],
+          "url": "https://motormec.ae/",
+          "note": "Garage's own website claims this make; not owner evidence"
+        },
+        {
+          "make": "Volkswagen",
+          "models": [],
+          "url": "https://motormec.ae/",
+          "note": "Garage's own website claims this make; not owner evidence"
+        },
+        {
+          "make": "Mercedes-Benz",
+          "models": [],
+          "url": "https://motormec.ae/mercedes-specialist-dubai",
+          "note": "Garage's own website claims this make; not owner evidence"
         }
       ],
       "possible_matches": [],
@@ -73041,7 +73382,8 @@
         "method": "Google review search for 'BMW' (first page)",
         "as_of": "2026-12-24",
         "note": "Separate from reviews_analysed: a keyword search, so not a share of all reviews."
-      }
+      },
+      "website_note": "Website https://motormec.ae/ checked 2026-12-27: phone and area match listing; WhatsApp +971525671398."
     },
     {
       "id": "al-suwaidi-international-garage-2217",
@@ -75169,8 +75511,8 @@
         }
       ],
       "external_reviews": [],
-      "review_summary": "",
-      "reviews_analysed": 0,
+      "review_summary": "Google rating 4.8 from 117 reviews. In the 10 most relevant reviews we read, customers mostly bring Maserati and Jeep; praise centres on speed, honesty, communication.",
+      "reviews_analysed": 10,
       "sources": [
         {
           "type": "google_places",
@@ -75192,7 +75534,63 @@
       "evidence_summary": "",
       "worth_the_drive": false,
       "added_by": "data (places_match)",
-      "checked_at": "2026-11-25"
+      "checked_at": "2026-12-26",
+      "model_mentions": {
+        "source": "Google reviews read",
+        "reviews_read": 10,
+        "as_of": "2026-12-26",
+        "counts": {
+          "Jeep": {
+            "Wrangler": 1
+          },
+          "Cadillac": {
+            "Escalade": 1
+          }
+        }
+      },
+      "review_themes": {
+        "source": "Google reviews read",
+        "reviews_read": 10,
+        "low_rated_read": 1,
+        "as_of": "2026-12-26",
+        "praise_counts": {
+          "fast": 6,
+          "explains": 1,
+          "honest": 2,
+          "communicates": 2,
+          "knows_its_stuff": 2,
+          "fair_price": 2
+        },
+        "complaint_counts": {},
+        "complaint_counts_public": false,
+        "note": "Counts of reviews mentioning each theme (praise from 4-5 star, complaints from 1-2 star). complaint_counts are internal only: never shown on the site."
+      },
+      "problem_counts": {
+        "source": "Google reviews read",
+        "reviews_read": 10,
+        "as_of": "2026-12-26",
+        "counts": {
+          "battery": 9,
+          "suspension": 1
+        }
+      },
+      "price_signal": {
+        "reviews_read": 10,
+        "price_mentions": 3,
+        "fair": 2,
+        "expensive": 1,
+        "cheap": 0,
+        "as_of": "2026-12-26",
+        "jobs": []
+      },
+      "reviews_source": "SerpApi google_maps_reviews (first page)",
+      "make_review_search": {
+        "make": "Land Rover",
+        "matching_positive_reviews": 0,
+        "method": "Google review search for 'Range Rover' (first page)",
+        "as_of": "2026-12-26",
+        "note": "Separate from reviews_analysed: a keyword search, so not a share of all reviews."
+      }
     },
     {
       "id": "ibrahim-ali-al-rahma-garage-ee2d",
@@ -75340,8 +75738,8 @@
         }
       ],
       "external_reviews": [],
-      "review_summary": "",
-      "reviews_analysed": 0,
+      "review_summary": "Google rating 2.8 from 4 reviews. In the 4 most relevant reviews we read, customers bring a mix of makes.",
+      "reviews_analysed": 4,
       "sources": [
         {
           "type": "google_places",
@@ -75363,8 +75761,40 @@
       "evidence_summary": "",
       "worth_the_drive": false,
       "added_by": "data (places_match)",
-      "checked_at": "2026-11-25",
-      "whatsapp_basis": "phone from garage's listing (UAE mobile)"
+      "checked_at": "2026-12-26",
+      "whatsapp_basis": "phone from garage's listing (UAE mobile)",
+      "model_mentions": {
+        "source": "Google reviews read",
+        "reviews_read": 4,
+        "as_of": "2026-12-26",
+        "counts": {}
+      },
+      "review_themes": {
+        "source": "Google reviews read",
+        "reviews_read": 4,
+        "low_rated_read": 2,
+        "as_of": "2026-12-26",
+        "praise_counts": {},
+        "complaint_counts": {},
+        "complaint_counts_public": false,
+        "note": "Counts of reviews mentioning each theme (praise from 4-5 star, complaints from 1-2 star). complaint_counts are internal only: never shown on the site."
+      },
+      "problem_counts": {
+        "source": "Google reviews read",
+        "reviews_read": 4,
+        "as_of": "2026-12-26",
+        "counts": {}
+      },
+      "price_signal": {
+        "reviews_read": 4,
+        "price_mentions": 1,
+        "fair": 0,
+        "expensive": 0,
+        "cheap": 0,
+        "as_of": "2026-12-26",
+        "jobs": []
+      },
+      "reviews_source": "SerpApi google_maps_reviews (first page)"
     },
     {
       "id": "shenara-auto-repairing-4828",
@@ -75729,8 +76159,8 @@
         }
       ],
       "external_reviews": [],
-      "review_summary": "",
-      "reviews_analysed": 0,
+      "review_summary": "Google rating 5 from 22 reviews. In the 10 most relevant reviews we read, customers mostly bring Porsche and Ford; praise centres on knowledgeable staff, clear explanations, honesty.",
+      "reviews_analysed": 10,
       "sources": [
         {
           "type": "google_places",
@@ -76092,9 +76522,57 @@
       "evidence_summary": "",
       "worth_the_drive": false,
       "added_by": "data (places_match)",
-      "checked_at": "2026-11-26",
+      "checked_at": "2026-12-26",
       "whatsapp_basis": "phone from garage's listing (UAE mobile)",
-      "website_note": "Own site germancarsexpert.com (address Plot 24D, Street 65, Al Quoz 4 matches listing area; site phone/WhatsApp +971 56 777 0094 differs from listing phone). Site also mentions Abu Dhabi."
+      "website_note": "Own site germancarsexpert.com (address Plot 24D, Street 65, Al Quoz 4 matches listing area; site phone/WhatsApp +971 56 777 0094 differs from listing phone). Site also mentions Abu Dhabi.",
+      "model_mentions": {
+        "source": "Google reviews read",
+        "reviews_read": 10,
+        "as_of": "2026-12-26",
+        "counts": {
+          "Porsche": {
+            "911": 1,
+            "GT3": 1
+          },
+          "Ford": {
+            "Mustang": 1
+          }
+        }
+      },
+      "review_themes": {
+        "source": "Google reviews read",
+        "reviews_read": 10,
+        "low_rated_read": 0,
+        "as_of": "2026-12-26",
+        "praise_counts": {
+          "explains": 1,
+          "honest": 1,
+          "fair_price": 1,
+          "knows_its_stuff": 2,
+          "fast": 1
+        },
+        "complaint_counts": {},
+        "complaint_counts_public": false,
+        "note": "Counts of reviews mentioning each theme (praise from 4-5 star, complaints from 1-2 star). complaint_counts are internal only: never shown on the site."
+      },
+      "problem_counts": {
+        "source": "Google reviews read",
+        "reviews_read": 10,
+        "as_of": "2026-12-26",
+        "counts": {
+          "warning_light": 1
+        }
+      },
+      "price_signal": {
+        "reviews_read": 10,
+        "price_mentions": 1,
+        "fair": 1,
+        "expensive": 0,
+        "cheap": 0,
+        "as_of": "2026-12-26",
+        "jobs": []
+      },
+      "reviews_source": "SerpApi google_maps_reviews (first page)"
     },
     {
       "id": "qasem-cars-expert-4b8a",
@@ -76132,8 +76610,8 @@
         }
       ],
       "external_reviews": [],
-      "review_summary": "",
-      "reviews_analysed": 0,
+      "review_summary": "Google rating 5 from 40 reviews. In the 10 most relevant reviews we read, customers mostly bring BMW; praise centres on speed, honesty, knowledgeable staff.",
+      "reviews_analysed": 10,
       "sources": [
         {
           "type": "google_places",
@@ -76157,8 +76635,48 @@
       "evidence_summary": "",
       "worth_the_drive": false,
       "added_by": "data (places_match)",
-      "checked_at": "2026-11-26",
-      "whatsapp_basis": "phone from garage's listing (UAE mobile)"
+      "checked_at": "2026-12-26",
+      "whatsapp_basis": "phone from garage's listing (UAE mobile)",
+      "model_mentions": {
+        "source": "Google reviews read",
+        "reviews_read": 10,
+        "as_of": "2026-12-26",
+        "counts": {}
+      },
+      "review_themes": {
+        "source": "Google reviews read",
+        "reviews_read": 10,
+        "low_rated_read": 0,
+        "as_of": "2026-12-26",
+        "praise_counts": {
+          "fast": 2,
+          "honest": 2,
+          "fair_price": 1,
+          "knows_its_stuff": 2
+        },
+        "complaint_counts": {},
+        "complaint_counts_public": false,
+        "note": "Counts of reviews mentioning each theme (praise from 4-5 star, complaints from 1-2 star). complaint_counts are internal only: never shown on the site."
+      },
+      "problem_counts": {
+        "source": "Google reviews read",
+        "reviews_read": 10,
+        "as_of": "2026-12-26",
+        "counts": {
+          "service": 1,
+          "pre_purchase": 1
+        }
+      },
+      "price_signal": {
+        "reviews_read": 10,
+        "price_mentions": 3,
+        "fair": 1,
+        "expensive": 0,
+        "cheap": 0,
+        "as_of": "2026-12-26",
+        "jobs": []
+      },
+      "reviews_source": "SerpApi google_maps_reviews (first page)"
     },
     {
       "id": "diamond-shield-auto-services-647a",
@@ -76196,8 +76714,8 @@
         }
       ],
       "external_reviews": [],
-      "review_summary": "",
-      "reviews_analysed": 0,
+      "review_summary": "Google rating 5 from 50 reviews. In the 10 most relevant reviews we read, customers mostly bring Porsche and Mercedes-Benz; praise centres on honesty, clear explanations, knowledgeable staff.",
+      "reviews_analysed": 10,
       "sources": [
         {
           "type": "google_places",
@@ -76220,8 +76738,57 @@
       "evidence_summary": "",
       "worth_the_drive": false,
       "added_by": "data (places_match)",
-      "checked_at": "2026-11-26",
-      "whatsapp_basis": "phone from garage's listing (UAE mobile)"
+      "checked_at": "2026-12-27",
+      "whatsapp_basis": "phone from garage's listing (UAE mobile)",
+      "model_mentions": {
+        "source": "Google reviews read",
+        "reviews_read": 10,
+        "as_of": "2026-12-27",
+        "counts": {}
+      },
+      "review_themes": {
+        "source": "Google reviews read",
+        "reviews_read": 10,
+        "low_rated_read": 0,
+        "as_of": "2026-12-27",
+        "praise_counts": {
+          "knows_its_stuff": 2,
+          "honest": 5,
+          "fair_price": 2,
+          "fast": 2,
+          "explains": 3
+        },
+        "complaint_counts": {},
+        "complaint_counts_public": false,
+        "note": "Counts of reviews mentioning each theme (praise from 4-5 star, complaints from 1-2 star). complaint_counts are internal only: never shown on the site."
+      },
+      "problem_counts": {
+        "source": "Google reviews read",
+        "reviews_read": 10,
+        "as_of": "2026-12-27",
+        "counts": {
+          "suspension": 2,
+          "oil_leak": 1,
+          "service": 1
+        }
+      },
+      "price_signal": {
+        "reviews_read": 10,
+        "price_mentions": 3,
+        "fair": 2,
+        "expensive": 0,
+        "cheap": 0,
+        "as_of": "2026-12-27",
+        "jobs": []
+      },
+      "reviews_source": "SerpApi google_maps_reviews (first page)",
+      "make_review_search": {
+        "make": "Mercedes-Benz",
+        "matching_positive_reviews": 1,
+        "method": "Google review search for 'Mercedes' (first page)",
+        "as_of": "2026-12-27",
+        "note": "Separate from reviews_analysed: a keyword search, so not a share of all reviews."
+      }
     },
     {
       "id": "amg-master-e21e",
@@ -76247,8 +76814,18 @@
       "dealer_for": [],
       "hours": "",
       "services": [],
-      "specialties": [],
-      "is_specialist": false,
+      "specialties": [
+        {
+          "make": "Mercedes-Benz",
+          "models": [],
+          "level": "brand",
+          "confidence": "medium",
+          "evidence": "2 of 4 Google reviews read mention Mercedes-Benz (100% of reviews that name any make); the garage's own listing name advertises Mercedes-Benz",
+          "mentions": 2,
+          "basis": "reviews"
+        }
+      ],
+      "is_specialist": true,
       "external_ratings": [
         {
           "source": "Google",
@@ -76259,8 +76836,8 @@
         }
       ],
       "external_reviews": [],
-      "review_summary": "",
-      "reviews_analysed": 0,
+      "review_summary": "Google rating 5 from 4 reviews. In the 4 most relevant reviews we read, customers mostly bring Mercedes-Benz; praise centres on honesty, knowledgeable staff, fair prices.",
+      "reviews_analysed": 4,
       "sources": [
         {
           "type": "google_places",
@@ -76279,11 +76856,47 @@
       ],
       "possible_matches": [],
       "price_examples": [],
-      "evidence_summary": "",
+      "evidence_summary": "2 of 4 Google reviews we read mention Mercedes-Benz work.",
       "worth_the_drive": false,
       "added_by": "data (places_match)",
-      "checked_at": "2026-11-26",
-      "whatsapp_basis": "phone from garage's listing (UAE mobile)"
+      "checked_at": "2026-12-27",
+      "whatsapp_basis": "phone from garage's listing (UAE mobile)",
+      "model_mentions": {
+        "source": "Google reviews read",
+        "reviews_read": 4,
+        "as_of": "2026-12-27",
+        "counts": {}
+      },
+      "review_themes": {
+        "source": "Google reviews read",
+        "reviews_read": 4,
+        "low_rated_read": 0,
+        "as_of": "2026-12-27",
+        "praise_counts": {
+          "honest": 1,
+          "knows_its_stuff": 1,
+          "fair_price": 1
+        },
+        "complaint_counts": {},
+        "complaint_counts_public": false,
+        "note": "Counts of reviews mentioning each theme (praise from 4-5 star, complaints from 1-2 star). complaint_counts are internal only: never shown on the site."
+      },
+      "problem_counts": {
+        "source": "Google reviews read",
+        "reviews_read": 4,
+        "as_of": "2026-12-27",
+        "counts": {}
+      },
+      "price_signal": {
+        "reviews_read": 4,
+        "price_mentions": 1,
+        "fair": 1,
+        "expensive": 0,
+        "cheap": 0,
+        "as_of": "2026-12-27",
+        "jobs": []
+      },
+      "reviews_source": "SerpApi google_maps_reviews (first page)"
     },
     {
       "id": "extra-miles-garage-8551",
@@ -76431,8 +77044,8 @@
         }
       ],
       "external_reviews": [],
-      "review_summary": "",
-      "reviews_analysed": 0,
+      "review_summary": "Google rating 4.9 from 40 reviews. In the 10 most relevant reviews we read, customers bring a mix of makes; praise centres on honesty, clear explanations, knowledgeable staff.",
+      "reviews_analysed": 10,
       "sources": [
         {
           "type": "google_places",
@@ -76454,9 +77067,56 @@
       "evidence_summary": "",
       "worth_the_drive": false,
       "added_by": "data (places_match)",
-      "checked_at": "2026-11-26",
+      "checked_at": "2026-12-27",
       "whatsapp_basis": "phone from garage's listing (UAE mobile)",
-      "website_note": "Website https://brightskyautoservice.com/ checked 2026-12-25: phone and area match listing; multi-brand, no make claim recorded."
+      "website_note": "Website https://brightskyautoservice.com/ checked 2026-12-25: phone and area match listing; multi-brand, no make claim recorded.",
+      "model_mentions": {
+        "source": "Google reviews read",
+        "reviews_read": 10,
+        "as_of": "2026-12-27",
+        "counts": {}
+      },
+      "review_themes": {
+        "source": "Google reviews read",
+        "reviews_read": 10,
+        "low_rated_read": 0,
+        "as_of": "2026-12-27",
+        "praise_counts": {
+          "knows_its_stuff": 3,
+          "fast": 3,
+          "honest": 4,
+          "explains": 4,
+          "fair_price": 1
+        },
+        "complaint_counts": {},
+        "complaint_counts_public": false,
+        "note": "Counts of reviews mentioning each theme (praise from 4-5 star, complaints from 1-2 star). complaint_counts are internal only: never shown on the site."
+      },
+      "problem_counts": {
+        "source": "Google reviews read",
+        "reviews_read": 10,
+        "as_of": "2026-12-27",
+        "counts": {
+          "service": 1
+        }
+      },
+      "price_signal": {
+        "reviews_read": 10,
+        "price_mentions": 1,
+        "fair": 1,
+        "expensive": 0,
+        "cheap": 0,
+        "as_of": "2026-12-27",
+        "jobs": []
+      },
+      "reviews_source": "SerpApi google_maps_reviews (first page)",
+      "make_review_search": {
+        "make": "Toyota",
+        "matching_positive_reviews": 0,
+        "method": "Google review search for 'Land Cruiser' (first page)",
+        "as_of": "2026-12-27",
+        "note": "Separate from reviews_analysed: a keyword search, so not a share of all reviews."
+      }
     },
     {
       "id": "zen-auto-care-center-fd24",
@@ -76494,8 +77154,8 @@
         }
       ],
       "external_reviews": [],
-      "review_summary": "",
-      "reviews_analysed": 0,
+      "review_summary": "Google rating 4.1 from 187 reviews. In the 10 most relevant reviews we read, customers mostly bring Mercedes-Benz and Tesla; praise centres on fair prices, knowledgeable staff.",
+      "reviews_analysed": 10,
       "sources": [
         {
           "type": "google_places",
@@ -76517,8 +77177,45 @@
       "evidence_summary": "",
       "worth_the_drive": false,
       "added_by": "data (places_match)",
-      "checked_at": "2026-11-26",
-      "whatsapp_basis": "phone from garage's listing (UAE mobile)"
+      "checked_at": "2026-12-27",
+      "whatsapp_basis": "phone from garage's listing (UAE mobile)",
+      "model_mentions": {
+        "source": "Google reviews read",
+        "reviews_read": 10,
+        "as_of": "2026-12-27",
+        "counts": {}
+      },
+      "review_themes": {
+        "source": "Google reviews read",
+        "reviews_read": 10,
+        "low_rated_read": 5,
+        "as_of": "2026-12-27",
+        "praise_counts": {
+          "fair_price": 4,
+          "knows_its_stuff": 1
+        },
+        "complaint_counts": {},
+        "complaint_counts_public": false,
+        "note": "Counts of reviews mentioning each theme (praise from 4-5 star, complaints from 1-2 star). complaint_counts are internal only: never shown on the site."
+      },
+      "problem_counts": {
+        "source": "Google reviews read",
+        "reviews_read": 10,
+        "as_of": "2026-12-27",
+        "counts": {
+          "bodywork": 2
+        }
+      },
+      "price_signal": {
+        "reviews_read": 10,
+        "price_mentions": 6,
+        "fair": 4,
+        "expensive": 0,
+        "cheap": 0,
+        "as_of": "2026-12-27",
+        "jobs": []
+      },
+      "reviews_source": "SerpApi google_maps_reviews (first page)"
     },
     {
       "id": "green-way-auto-repairing-garage-f384",
@@ -76531,7 +77228,7 @@
       "lng": 55.391864,
       "phone": "050 468 9607",
       "whatsapp": "+971504689607",
-      "website": "",
+      "website": "https://greenwayautogarage.com/",
       "maps_url": "https://www.google.com/maps/search/?api=1&query=Green%20Way%20Auto%20Repairing%20Garage&query_place_id=ChIJmypWKBhcXz4RRpsu9pYHUlA",
       "google_place_id": "ChIJmypWKBhcXz4RRpsu9pYHUlA",
       "categories": [
@@ -76572,6 +77269,18 @@
           ],
           "basis": "web listing (census), unverified",
           "as_of": "2026-11-26"
+        },
+        {
+          "make": "Lexus",
+          "models": [],
+          "url": "https://greenwayautogarage.com/best-lexus-repair-in-dubai/",
+          "note": "Garage's own website claims this make; not owner evidence"
+        },
+        {
+          "make": "Mercedes-Benz",
+          "models": [],
+          "url": "https://greenwayautogarage.com/best-lexus-repair-in-dubai/",
+          "note": "Garage's own website claims this make; not owner evidence"
         }
       ],
       "possible_matches": [],
@@ -76639,7 +77348,10 @@
         "method": "Google review search for 'Land Cruiser' (first page)",
         "as_of": "2026-11-26",
         "note": "Separate from reviews_analysed: a keyword search, so not a share of all reviews."
-      }
+      },
+      "instagram": "greenwayautogarage",
+      "instagram_basis": "https://greenwayautogarage.com/",
+      "website_note": "Website https://greenwayautogarage.com/ checked 2026-12-27: phone and area match listing."
     },
     {
       "id": "vesla-auto-service-center-770a",
@@ -80428,7 +81140,7 @@
       "lng": 55.2068359,
       "phone": "04 302 0505",
       "whatsapp": "",
-      "website": "",
+      "website": "https://euro1.com/",
       "maps_url": "https://www.google.com/maps/search/?api=1&query=Euro1%20Auto%20Services&query_place_id=ChIJTw5bhoVzXz4Re4fv18dcMD0",
       "google_place_id": "ChIJTw5bhoVzXz4Re4fv18dcMD0",
       "categories": [
@@ -80532,7 +81244,10 @@
         "method": "Google review search for 'BMW' (first page)",
         "as_of": "2026-12-01",
         "note": "Separate from reviews_analysed: a keyword search, so not a share of all reviews."
-      }
+      },
+      "instagram": "euro1_workshop",
+      "instagram_basis": "https://euro1.com/",
+      "website_note": "Website https://euro1.com/ checked 2026-12-26: name and DIP branch match; site phone 04 302 0501 is the same switchboard range as the listing (0505); all makes, no make claim recorded."
     },
     {
       "id": "gear-pro-auto-repair-range-rover-repair-2d7a",
@@ -80585,19 +81300,19 @@
       "evidence_summary": "",
       "worth_the_drive": false,
       "added_by": "data (places_match)",
-      "checked_at": "2026-12-25",
+      "checked_at": "2026-12-27",
       "whatsapp_basis": "phone from garage's listing (UAE mobile)",
       "model_mentions": {
         "source": "Google reviews read",
         "reviews_read": 0,
-        "as_of": "2026-12-25",
+        "as_of": "2026-12-27",
         "counts": {}
       },
       "review_themes": {
         "source": "Google reviews read",
         "reviews_read": 0,
         "low_rated_read": 0,
-        "as_of": "2026-12-25",
+        "as_of": "2026-12-27",
         "praise_counts": {},
         "complaint_counts": {},
         "complaint_counts_public": false,
@@ -80606,7 +81321,7 @@
       "problem_counts": {
         "source": "Google reviews read",
         "reviews_read": 0,
-        "as_of": "2026-12-25",
+        "as_of": "2026-12-27",
         "counts": {}
       },
       "price_signal": {
@@ -80615,7 +81330,7 @@
         "fair": 0,
         "expensive": 0,
         "cheap": 0,
-        "as_of": "2026-12-25",
+        "as_of": "2026-12-27",
         "jobs": []
       },
       "reviews_source": "SerpApi google_maps_reviews (first page)",
@@ -80623,7 +81338,7 @@
         "make": "Land Rover",
         "matching_positive_reviews": 0,
         "method": "Google review search for 'Range Rover' (first page)",
-        "as_of": "2026-12-25",
+        "as_of": "2026-12-27",
         "note": "Separate from reviews_analysed: a keyword search, so not a share of all reviews."
       }
     },
@@ -80638,7 +81353,7 @@
       "lng": 55.3654959,
       "phone": "056 502 6631",
       "whatsapp": "+971565026631",
-      "website": "",
+      "website": "https://alifautocare.com/",
       "maps_url": "https://www.google.com/maps/search/?api=1&query=Alif%20Auto%20Care%20-%20Best%20German%20Car%20Service%20Ras%20Al%20Khor&query_place_id=ChIJh7Iw7qZnXz4RvSu-WBWNKcs",
       "google_place_id": "ChIJh7Iw7qZnXz4RvSu-WBWNKcs",
       "categories": [
@@ -80682,6 +81397,24 @@
           ],
           "basis": "web listing (census), unverified",
           "as_of": "2026-12-01"
+        },
+        {
+          "make": "BMW",
+          "models": [],
+          "url": "https://alifautocare.com/german-car-service-ras-al-khor.php",
+          "note": "Garage's own website claims this make; not owner evidence"
+        },
+        {
+          "make": "Mercedes-Benz",
+          "models": [],
+          "url": "https://alifautocare.com/german-car-service-ras-al-khor.php",
+          "note": "Garage's own website claims this make; not owner evidence"
+        },
+        {
+          "make": "Audi",
+          "models": [],
+          "url": "https://alifautocare.com/german-car-service-ras-al-khor.php",
+          "note": "Garage's own website claims this make; not owner evidence"
         }
       ],
       "possible_matches": [],
@@ -80748,7 +81481,10 @@
         "method": "Google review search for 'Porsche' (first page)",
         "as_of": "2026-12-01",
         "note": "Separate from reviews_analysed: a keyword search, so not a share of all reviews."
-      }
+      },
+      "instagram": "alifautocareuae",
+      "instagram_basis": "https://alifautocare.com/",
+      "website_note": "Website https://alifautocare.com/ checked 2026-12-26: phone and area match listing."
     },
     {
       "id": "brights-auto-mechanical-repair-co-l-l-c-0d6e",
@@ -82802,7 +83538,7 @@
       "lng": 55.1978563,
       "phone": "058 565 3688",
       "whatsapp": "+971585653688",
-      "website": "",
+      "website": "https://wolfsburgmotor.com/",
       "maps_url": "https://www.google.com/maps/search/?api=1&query=Wolfsburg%20Motor%20Service&query_place_id=ChIJ0-CqO2pzXz4R1lXEs6JXgQ0",
       "google_place_id": "ChIJ0-CqO2pzXz4R1lXEs6JXgQ0",
       "categories": [
@@ -82845,6 +83581,24 @@
           ],
           "basis": "web listing (census), unverified",
           "as_of": "2026-12-04"
+        },
+        {
+          "make": "Audi",
+          "models": [],
+          "url": "https://wolfsburgmotor.com/",
+          "note": "Garage's own website claims this make; not owner evidence"
+        },
+        {
+          "make": "Volkswagen",
+          "models": [],
+          "url": "https://wolfsburgmotor.com/",
+          "note": "Garage's own website claims this make; not owner evidence"
+        },
+        {
+          "make": "Porsche",
+          "models": [],
+          "url": "https://wolfsburgmotor.com/",
+          "note": "Garage's own website claims this make; not owner evidence"
         }
       ],
       "possible_matches": [],
@@ -82903,7 +83657,10 @@
         "method": "Google review search for 'Porsche' (first page)",
         "as_of": "2026-12-12",
         "note": "Separate from reviews_analysed: a keyword search, so not a share of all reviews."
-      }
+      },
+      "instagram": "wolfsburg_motors",
+      "instagram_basis": "https://wolfsburgmotor.com/",
+      "website_note": "Website https://wolfsburgmotor.com/ checked 2026-12-26: phone matches listing; WhatsApp +971585653688."
     },
     {
       "id": "mechanical-engineering-services-est-eae5",
@@ -83570,7 +84327,7 @@
       "lng": 55.157688799999995,
       "phone": "04 572 3084",
       "whatsapp": "",
-      "website": "",
+      "website": "https://bavarland.ae/",
       "maps_url": "https://www.google.com/maps/search/?api=1&query=Bavarland%20Auto%20Repairing%20Garage%20L.L.C&query_place_id=ChIJLTfR7SVzXz4RQ00H_rcXy7A",
       "google_place_id": "ChIJLTfR7SVzXz4RQ00H_rcXy7A",
       "categories": [
@@ -83611,6 +84368,36 @@
           ],
           "basis": "web listing (census), unverified",
           "as_of": "2026-12-08"
+        },
+        {
+          "make": "BMW",
+          "models": [],
+          "url": "https://bavarland.ae/",
+          "note": "Garage's own website claims this make; not owner evidence"
+        },
+        {
+          "make": "Mercedes-Benz",
+          "models": [],
+          "url": "https://bavarland.ae/",
+          "note": "Garage's own website claims this make; not owner evidence"
+        },
+        {
+          "make": "Audi",
+          "models": [],
+          "url": "https://bavarland.ae/",
+          "note": "Garage's own website claims this make; not owner evidence"
+        },
+        {
+          "make": "Porsche",
+          "models": [],
+          "url": "https://bavarland.ae/",
+          "note": "Garage's own website claims this make; not owner evidence"
+        },
+        {
+          "make": "Volkswagen",
+          "models": [],
+          "url": "https://bavarland.ae/",
+          "note": "Garage's own website claims this make; not owner evidence"
         }
       ],
       "possible_matches": [],
@@ -83667,7 +84454,10 @@
         "as_of": "2026-12-12",
         "jobs": []
       },
-      "reviews_source": "SerpApi google_maps_reviews (first page)"
+      "reviews_source": "SerpApi google_maps_reviews (first page)",
+      "instagram": "bavarland.ae",
+      "instagram_basis": "https://bavarland.ae/",
+      "website_note": "Website https://bavarland.ae/ checked 2026-12-26: phone and area match listing; WhatsApp +97145723084."
     },
     {
       "id": "quick-fix-auto-garage-6a09",
@@ -84497,49 +85287,10 @@
       "business_type": "workshop",
       "dealer_for": [],
       "hours": "",
-      "services": [],
-      "specialties": [
-        {
-          "make": "Porsche",
-          "models": [],
-          "level": "brand",
-          "confidence": "medium",
-          "evidence": "An owner on Reddit r/DubaiPetrolHeads (2026) had Panamera air suspension done here",
-          "mentions": 0,
-          "basis": "community",
-          "car_family": "german",
-          "latest_year": 2026,
-          "evidence_items": [
-            {
-              "url": "https://www.reddit.com/r/DubaiPetrolHeads/comments/1to43vp/",
-              "date": "2026-05-26",
-              "quote": "Al Kawther in Sharjah Industrial. They replaced the air suspension & compressor on my Panamera and Range Rover for a great price.",
-              "read": "full",
-              "read_via": "TinyFish fetch_content on www.reddit.com, 11 Dec 2026"
-            }
-          ]
-        },
-        {
-          "make": "Land Rover",
-          "models": [],
-          "level": "brand",
-          "confidence": "medium",
-          "evidence": "An owner on Reddit r/DubaiPetrolHeads (2026) had Range Rover air suspension done here",
-          "mentions": 0,
-          "basis": "community",
-          "car_family": "british",
-          "latest_year": 2026,
-          "evidence_items": [
-            {
-              "url": "https://www.reddit.com/r/DubaiPetrolHeads/comments/1to43vp/",
-              "date": "2026-05-26",
-              "quote": "Al Kawther in Sharjah Industrial. They replaced the air suspension & compressor on my Panamera and Range Rover for a great price.",
-              "read": "full",
-              "read_via": "TinyFish fetch_content on www.reddit.com, 11 Dec 2026"
-            }
-          ]
-        }
+      "services": [
+        "Air suspension repair"
       ],
+      "specialties": [],
       "is_specialist": false,
       "external_ratings": [
         {
@@ -84578,7 +85329,31 @@
       "added_by": "data (places_match)",
       "checked_at": "2026-12-08",
       "whatsapp_basis": "phone from garage's listing (UAE mobile)",
-      "emirate_basis": "coordinates + address (Industrial Area, Sharjah); fixed 2026-12-08"
+      "emirate_basis": "coordinates + address (Industrial Area, Sharjah); fixed 2026-12-08",
+      "job_evidence": [
+        {
+          "job": "suspension",
+          "detail": "air suspension and compressor replacement",
+          "makes_seen": [
+            "Porsche",
+            "Land Rover"
+          ],
+          "models_seen": [
+            "Panamera",
+            "Range Rover"
+          ],
+          "evidence_items": [
+            {
+              "url": "https://www.reddit.com/r/DubaiPetrolHeads/comments/1to43vp/",
+              "date": "2026-05-26",
+              "quote": "Al Kawther in Sharjah Industrial. They replaced the air suspension & compressor on my Panamera and Range Rover for a great price.",
+              "read": "full",
+              "read_via": "TinyFish fetch_content on www.reddit.com, 11 Dec 2026"
+            }
+          ],
+          "note": "Re-scoped 26 Dec 2026 from brand-level Porsche and Land Rover specialties: one owner job, not brand evidence."
+        }
+      ]
     },
     {
       "id": "oryx-orama-auto-care-9cd2",
@@ -85654,6 +86429,82 @@
           "url": "https://goodspeed.ae/services/major-service",
           "as_of": "2026-12-16",
           "note": "own major-service page tier for Land Cruiser, Patrol, Prado"
+        },
+        {
+          "job": "oil_service",
+          "model": "Cayenne (all generations)",
+          "aed_low": 600,
+          "aed_high": null,
+          "vat": "VAT not stated",
+          "includes_parts": true,
+          "includes": "",
+          "url": "https://goodspeed.ae/brands/porsche-repair-dubai/cayenne/",
+          "note": "starting price ('from')",
+          "generations": [
+            "958",
+            "9Y0"
+          ],
+          "generation_basis": "page: every Cayenne since 2003, one price list",
+          "source": "garage's own website",
+          "as_of": "2026-12-28",
+          "make": "Porsche"
+        },
+        {
+          "job": "minor_service",
+          "model": "Cayenne (all generations)",
+          "aed_low": 1010,
+          "aed_high": null,
+          "vat": "VAT not stated",
+          "includes_parts": true,
+          "includes": "",
+          "url": "https://goodspeed.ae/brands/porsche-repair-dubai/cayenne/",
+          "note": "starting price ('from')",
+          "generations": [
+            "958",
+            "9Y0"
+          ],
+          "generation_basis": "page: every Cayenne since 2003, one price list",
+          "source": "garage's own website",
+          "as_of": "2026-12-28",
+          "make": "Porsche"
+        },
+        {
+          "job": "major_service",
+          "model": "Cayenne (all generations)",
+          "aed_low": 3780,
+          "aed_high": null,
+          "vat": "VAT not stated",
+          "includes_parts": true,
+          "includes": "",
+          "url": "https://goodspeed.ae/brands/porsche-repair-dubai/cayenne/",
+          "note": "starting price ('from')",
+          "generations": [
+            "958",
+            "9Y0"
+          ],
+          "generation_basis": "page: every Cayenne since 2003, one price list",
+          "source": "garage's own website",
+          "as_of": "2026-12-28",
+          "make": "Porsche"
+        },
+        {
+          "job": "brake_pads_front",
+          "model": "Cayenne (all generations)",
+          "aed_low": 1500,
+          "aed_high": null,
+          "vat": "VAT not stated",
+          "includes_parts": true,
+          "includes": "per axle",
+          "url": "https://goodspeed.ae/brands/porsche-repair-dubai/cayenne/",
+          "note": "starting price ('from')",
+          "generations": [
+            "958",
+            "9Y0"
+          ],
+          "generation_basis": "page: every Cayenne since 2003, one price list",
+          "source": "garage's own website",
+          "as_of": "2026-12-28",
+          "make": "Porsche"
         }
       ],
       "evidence_summary": "",
@@ -86468,7 +87319,7 @@
       "lng": 55.23176660000001,
       "phone": "056 786 4447",
       "whatsapp": "+971567864447",
-      "website": "",
+      "website": "https://www.mslperformance.ae/",
       "maps_url": "https://www.google.com/maps/search/?api=1&query=MSL%20Performance%20-%20Dubai&query_place_id=ChIJk4LS1U5pXz4REuJKUhMK1oU",
       "google_place_id": "ChIJk4LS1U5pXz4REuJKUhMK1oU",
       "categories": [
@@ -86510,6 +87361,24 @@
           ],
           "basis": "web listing (census), unverified",
           "as_of": "2026-12-16"
+        },
+        {
+          "make": "Mercedes-Benz",
+          "models": [],
+          "url": "https://www.mslperformance.ae/",
+          "note": "Garage's own website claims this make; not owner evidence"
+        },
+        {
+          "make": "BMW",
+          "models": [],
+          "url": "https://www.mslperformance.ae/",
+          "note": "Garage's own website claims this make; not owner evidence"
+        },
+        {
+          "make": "Audi",
+          "models": [],
+          "url": "https://www.mslperformance.ae/",
+          "note": "Garage's own website claims this make; not owner evidence"
         }
       ],
       "possible_matches": [],
@@ -86518,7 +87387,10 @@
       "worth_the_drive": false,
       "added_by": "data (places_match)",
       "checked_at": "2026-12-16",
-      "whatsapp_basis": "phone from garage's listing (UAE mobile)"
+      "whatsapp_basis": "phone from garage's listing (UAE mobile)",
+      "instagram": "mslperformance.ae",
+      "instagram_basis": "https://www.mslperformance.ae/",
+      "website_note": "Website https://www.mslperformance.ae/ checked 2026-12-26: phone matches listing; WhatsApp +971567864447; site says 'Authorised Mercedes-Benz Service Centre', not verified."
     },
     {
       "id": "rccr-motors-auto-repair-1a4f",
@@ -87326,7 +88198,7 @@
       "lng": 55.2343602,
       "phone": "052 918 8368",
       "whatsapp": "+971529188368",
-      "website": "",
+      "website": "https://creativeauto.ae/",
       "maps_url": "https://www.google.com/maps/search/?api=1&query=Creative%20Auto%20Services%20LLC&query_place_id=ChIJqRkzt9RpXz4R_NzTiPxWmz4",
       "google_place_id": "ChIJqRkzt9RpXz4R_NzTiPxWmz4",
       "categories": [
@@ -87368,6 +88240,42 @@
           ],
           "basis": "web listing (census), unverified",
           "as_of": "2026-12-25"
+        },
+        {
+          "make": "BMW",
+          "models": [],
+          "url": "https://creativeauto.ae/",
+          "note": "Garage's own website claims this make; not owner evidence"
+        },
+        {
+          "make": "Mercedes-Benz",
+          "models": [],
+          "url": "https://creativeauto.ae/",
+          "note": "Garage's own website claims this make; not owner evidence"
+        },
+        {
+          "make": "Audi",
+          "models": [],
+          "url": "https://creativeauto.ae/",
+          "note": "Garage's own website claims this make; not owner evidence"
+        },
+        {
+          "make": "Porsche",
+          "models": [],
+          "url": "https://creativeauto.ae/",
+          "note": "Garage's own website claims this make; not owner evidence"
+        },
+        {
+          "make": "Volkswagen",
+          "models": [],
+          "url": "https://creativeauto.ae/",
+          "note": "Garage's own website claims this make; not owner evidence"
+        },
+        {
+          "make": "Land Rover",
+          "models": [],
+          "url": "https://creativeauto.ae/",
+          "note": "Garage's own website claims this make; not owner evidence"
         }
       ],
       "possible_matches": [],
@@ -87376,7 +88284,10 @@
       "worth_the_drive": false,
       "added_by": "data (places_match)",
       "checked_at": "2026-12-25",
-      "whatsapp_basis": "phone from garage's listing (UAE mobile)"
+      "whatsapp_basis": "phone from garage's listing (UAE mobile)",
+      "instagram": "creative_auto_services",
+      "instagram_basis": "https://creativeauto.ae/",
+      "website_note": "Website https://creativeauto.ae/ checked 2026-12-26: phone and area match listing; WhatsApp +971529188368."
     },
     {
       "id": "ember-automotive-an-independent-service-center-for-4315",
@@ -87518,6 +88429,696 @@
       "instagram": "emberauto_dxb",
       "instagram_basis": "https://emberauto.ae/",
       "website_note": "Website https://emberauto.ae/ checked 2026-12-25: phone and warehouse match listing; WhatsApp +971542321646."
+    },
+    {
+      "id": "the-mechanic-performance-garage-llc-c1ef",
+      "name": "The Mechanic Performance Garage LLC",
+      "listing_name": "The Mechanic Performance Garage LLC",
+      "emirate": "Dubai",
+      "area": "Al Quoz Industrial 1",
+      "address": "18th St - Al Qouz Ind.first - Al Quoz - Dubai",
+      "lat": 25.134999099999998,
+      "lng": 55.232666599999995,
+      "phone": "054 300 0213",
+      "whatsapp": "+971543000213",
+      "website": "https://tmpgarage.com/",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=The%20Mechanic%20Performance%20Garage%20LLC&query_place_id=ChIJocgmYt1pXz4RirCTX0ftAwk",
+      "google_place_id": "ChIJocgmYt1pXz4RirCTX0ftAwk",
+      "categories": [
+        "car_repair",
+        "establishment",
+        "point_of_interest",
+        "service"
+      ],
+      "business_type": "workshop",
+      "dealer_for": [],
+      "hours": "",
+      "services": [],
+      "specialties": [],
+      "is_specialist": false,
+      "external_ratings": [
+        {
+          "source": "Google",
+          "rating": 5,
+          "count": 15,
+          "url": "https://www.google.com/maps/search/?api=1&query=The%20Mechanic%20Performance%20Garage%20LLC&query_place_id=ChIJocgmYt1pXz4RirCTX0ftAwk",
+          "as_of": "2026-12-26"
+        }
+      ],
+      "external_reviews": [],
+      "review_summary": "",
+      "reviews_analysed": 0,
+      "sources": [
+        {
+          "type": "google_places",
+          "as_of": "2026-12-26",
+          "found_via": "queue"
+        }
+      ],
+      "self_claims": [
+        {
+          "makes": [
+            "Land Cruiser"
+          ],
+          "basis": "web listing (census), unverified",
+          "as_of": "2026-12-26"
+        },
+        {
+          "make": "Toyota",
+          "models": [
+            "Land Cruiser",
+            "Prado"
+          ],
+          "url": "https://tmpgarage.com/brands/toyota-land-cruiser-repair-dubai",
+          "note": "Garage's own website claims this make; not owner evidence"
+        },
+        {
+          "make": "Nissan",
+          "models": [
+            "Patrol"
+          ],
+          "url": "https://tmpgarage.com/brands/nissan-patrol-repair-dubai",
+          "note": "Garage's own website claims this make; not owner evidence"
+        },
+        {
+          "make": "Volkswagen",
+          "models": [],
+          "url": "https://tmpgarage.com/brands/volkswagen-repair-dubai",
+          "note": "Garage's own website claims this make; not owner evidence"
+        },
+        {
+          "make": "BMW",
+          "models": [],
+          "url": "https://tmpgarage.com/brands",
+          "note": "Garage's own website claims this make; not owner evidence"
+        },
+        {
+          "make": "Mercedes-Benz",
+          "models": [],
+          "url": "https://tmpgarage.com/brands",
+          "note": "Garage's own website claims this make; not owner evidence"
+        },
+        {
+          "make": "Land Rover",
+          "models": [
+            "Defender"
+          ],
+          "url": "https://tmpgarage.com/vehicles/land-rover-defender-modifications-dubai",
+          "note": "Garage's own website claims this make; not owner evidence"
+        }
+      ],
+      "possible_matches": [],
+      "price_examples": [],
+      "evidence_summary": "",
+      "worth_the_drive": false,
+      "added_by": "data (places_match)",
+      "checked_at": "2026-12-26",
+      "whatsapp_basis": "phone from garage's listing (UAE mobile)",
+      "website_note": "Website https://tmpgarage.com/ checked 2026-12-26: name, phone and street match listing; WhatsApp +971505684007 (also the phone of the-mechanic-auto-center-b093, same street: possible duplicate)."
+    },
+    {
+      "id": "99-motors-services-center-a42e",
+      "name": "99 Motors Services Center",
+      "listing_name": "99 Motors Services Center",
+      "emirate": "Dubai",
+      "area": "Ras Al Khor Industrial 2",
+      "address": "Ras Al Khor Ind. Second - Ras Al Khor Industrial Area 2 - Dubai",
+      "lat": 25.171694499999997,
+      "lng": 55.354445899999995,
+      "phone": "056 205 5999",
+      "whatsapp": "+971562055999",
+      "website": "",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=99%20Motors%20Services%20Center&query_place_id=ChIJAabFR_RnXz4RPP6igJ3dga8",
+      "google_place_id": "ChIJAabFR_RnXz4RPP6igJ3dga8",
+      "categories": [
+        "car_repair",
+        "establishment",
+        "point_of_interest",
+        "service"
+      ],
+      "business_type": "workshop",
+      "dealer_for": [],
+      "hours": "",
+      "services": [],
+      "specialties": [],
+      "is_specialist": false,
+      "external_ratings": [
+        {
+          "source": "Google",
+          "rating": 4.9,
+          "count": 49,
+          "url": "https://www.google.com/maps/search/?api=1&query=99%20Motors%20Services%20Center&query_place_id=ChIJAabFR_RnXz4RPP6igJ3dga8",
+          "as_of": "2026-12-26"
+        }
+      ],
+      "external_reviews": [],
+      "review_summary": "Google rating 4.9 from 49 reviews. In the 10 most relevant reviews we read, customers mostly bring BMW; praise centres on speed, knowledgeable staff, honesty.",
+      "reviews_analysed": 10,
+      "sources": [
+        {
+          "type": "google_places",
+          "as_of": "2026-12-26",
+          "found_via": "queue"
+        }
+      ],
+      "self_claims": [
+        {
+          "makes": [
+            "Audi"
+          ],
+          "basis": "web listing (census), unverified",
+          "as_of": "2026-12-26"
+        }
+      ],
+      "possible_matches": [],
+      "price_examples": [],
+      "evidence_summary": "",
+      "worth_the_drive": false,
+      "added_by": "data (places_match)",
+      "checked_at": "2026-12-26",
+      "whatsapp_basis": "phone from garage's listing (UAE mobile)",
+      "model_mentions": {
+        "source": "Google reviews read",
+        "reviews_read": 10,
+        "as_of": "2026-12-26",
+        "counts": {}
+      },
+      "review_themes": {
+        "source": "Google reviews read",
+        "reviews_read": 10,
+        "low_rated_read": 0,
+        "as_of": "2026-12-26",
+        "praise_counts": {
+          "knows_its_stuff": 2,
+          "fast": 3,
+          "honest": 2
+        },
+        "complaint_counts": {},
+        "complaint_counts_public": false,
+        "note": "Counts of reviews mentioning each theme (praise from 4-5 star, complaints from 1-2 star). complaint_counts are internal only: never shown on the site."
+      },
+      "problem_counts": {
+        "source": "Google reviews read",
+        "reviews_read": 10,
+        "as_of": "2026-12-26",
+        "counts": {
+          "gearbox": 2,
+          "ac": 2,
+          "service": 1,
+          "brakes": 1
+        }
+      },
+      "price_signal": {
+        "reviews_read": 10,
+        "price_mentions": 1,
+        "fair": 0,
+        "expensive": 0,
+        "cheap": 0,
+        "as_of": "2026-12-26",
+        "jobs": []
+      },
+      "reviews_source": "SerpApi google_maps_reviews (first page)",
+      "make_review_search": {
+        "make": "Audi",
+        "matching_positive_reviews": 0,
+        "method": "Google review search for 'Audi' (first page)",
+        "as_of": "2026-12-26",
+        "note": "Separate from reviews_analysed: a keyword search, so not a share of all reviews."
+      }
+    },
+    {
+      "id": "first-one-workshop-llc-13c1",
+      "name": "First One Workshop LLC",
+      "listing_name": "First One Workshop LLC",
+      "emirate": "Dubai",
+      "area": "Ras Al Khor Industrial 2",
+      "address": "Ras Al Khor Rd - منطقة رأس الخور الصناعية - Ras Al Khor Industrial Area 2 - Dubai",
+      "lat": 25.1818404,
+      "lng": 55.3561226,
+      "phone": "056 314 2655",
+      "whatsapp": "+971563142655",
+      "website": "",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=First%20One%20Workshop%20LLC&query_place_id=ChIJM21MUD5nXz4RjvDHwpEidbU",
+      "google_place_id": "ChIJM21MUD5nXz4RjvDHwpEidbU",
+      "categories": [
+        "car_repair",
+        "establishment",
+        "point_of_interest",
+        "service"
+      ],
+      "business_type": "workshop",
+      "dealer_for": [],
+      "hours": "",
+      "services": [],
+      "specialties": [],
+      "is_specialist": false,
+      "external_ratings": [
+        {
+          "source": "Google",
+          "rating": 4.8,
+          "count": 61,
+          "url": "https://www.google.com/maps/search/?api=1&query=First%20One%20Workshop%20LLC&query_place_id=ChIJM21MUD5nXz4RjvDHwpEidbU",
+          "as_of": "2026-12-26"
+        }
+      ],
+      "external_reviews": [],
+      "review_summary": "Google rating 4.8 from 61 reviews. In the 10 most relevant reviews we read, customers mostly bring Volkswagen and BMW; praise centres on knowledgeable staff, speed, honesty.",
+      "reviews_analysed": 10,
+      "sources": [
+        {
+          "type": "google_places",
+          "as_of": "2026-12-26",
+          "found_via": "queue"
+        }
+      ],
+      "self_claims": [
+        {
+          "makes": [
+            "BMW"
+          ],
+          "basis": "web listing (census), unverified",
+          "as_of": "2026-12-26"
+        }
+      ],
+      "possible_matches": [],
+      "price_examples": [],
+      "evidence_summary": "",
+      "worth_the_drive": false,
+      "added_by": "data (places_match)",
+      "checked_at": "2026-12-26",
+      "whatsapp_basis": "phone from garage's listing (UAE mobile)",
+      "model_mentions": {
+        "source": "Google reviews read",
+        "reviews_read": 10,
+        "as_of": "2026-12-26",
+        "counts": {}
+      },
+      "review_themes": {
+        "source": "Google reviews read",
+        "reviews_read": 10,
+        "low_rated_read": 0,
+        "as_of": "2026-12-26",
+        "praise_counts": {
+          "knows_its_stuff": 4,
+          "fast": 4,
+          "fair_price": 1,
+          "honest": 3,
+          "explains": 3
+        },
+        "complaint_counts": {},
+        "complaint_counts_public": false,
+        "note": "Counts of reviews mentioning each theme (praise from 4-5 star, complaints from 1-2 star). complaint_counts are internal only: never shown on the site."
+      },
+      "problem_counts": {
+        "source": "Google reviews read",
+        "reviews_read": 10,
+        "as_of": "2026-12-26",
+        "counts": {
+          "service": 2,
+          "ac": 1
+        }
+      },
+      "price_signal": {
+        "reviews_read": 10,
+        "price_mentions": 3,
+        "fair": 1,
+        "expensive": 0,
+        "cheap": 0,
+        "as_of": "2026-12-26",
+        "jobs": []
+      },
+      "reviews_source": "SerpApi google_maps_reviews (first page)",
+      "make_review_search": {
+        "make": "BMW",
+        "matching_positive_reviews": 1,
+        "method": "Google review search for 'BMW' (first page)",
+        "as_of": "2026-12-26",
+        "note": "Separate from reviews_analysed: a keyword search, so not a share of all reviews."
+      }
+    },
+    {
+      "id": "fixpro-auto-garage-08a7",
+      "name": "FixPro Auto Garage",
+      "listing_name": "FixPro Auto Garage",
+      "emirate": "Dubai",
+      "area": "Al Quoz Industrial 1",
+      "address": "3 First Al Khail St - Al Qouz Ind.first - Al Quoz - Dubai",
+      "lat": 25.1452828,
+      "lng": 55.2315192,
+      "phone": "054 228 2935",
+      "whatsapp": "+971542282935",
+      "website": "https://fixproautogarage.com/",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=FixPro%20Auto%20Garage&query_place_id=ChIJPy4dZ-xrXz4R7KbqOgc1i0U",
+      "google_place_id": "ChIJPy4dZ-xrXz4R7KbqOgc1i0U",
+      "categories": [
+        "car_repair",
+        "establishment",
+        "point_of_interest",
+        "service"
+      ],
+      "business_type": "workshop",
+      "dealer_for": [],
+      "hours": "",
+      "services": [],
+      "specialties": [],
+      "is_specialist": false,
+      "external_ratings": [
+        {
+          "source": "Google",
+          "rating": 5,
+          "count": 19,
+          "url": "https://www.google.com/maps/search/?api=1&query=FixPro%20Auto%20Garage&query_place_id=ChIJPy4dZ-xrXz4R7KbqOgc1i0U",
+          "as_of": "2026-12-26"
+        }
+      ],
+      "external_reviews": [],
+      "review_summary": "",
+      "reviews_analysed": 0,
+      "sources": [
+        {
+          "type": "google_places",
+          "as_of": "2026-12-26",
+          "found_via": "queue"
+        }
+      ],
+      "self_claims": [
+        {
+          "makes": [
+            "Alfa Romeo"
+          ],
+          "basis": "web listing (census), unverified",
+          "as_of": "2026-12-26"
+        },
+        {
+          "make": "Alfa Romeo",
+          "models": [],
+          "url": "https://fixproautogarage.com/car-brands/alfa-romeo/",
+          "note": "Garage's own website claims this make; not owner evidence"
+        }
+      ],
+      "possible_matches": [],
+      "price_examples": [],
+      "evidence_summary": "",
+      "worth_the_drive": false,
+      "added_by": "data (places_match)",
+      "checked_at": "2026-12-26",
+      "whatsapp_basis": "phone from garage's listing (UAE mobile)",
+      "instagram": "fixproautogarage",
+      "instagram_basis": "https://fixproautogarage.com/",
+      "website_note": "Website https://fixproautogarage.com/ checked 2026-12-26: phone matches listing; WhatsApp +971542282935; site says 51+ brands."
+    },
+    {
+      "id": "district-auto-care-b019",
+      "name": "District Auto Care",
+      "listing_name": "District Auto Care",
+      "emirate": "Dubai",
+      "area": "Ras Al Khor Industrial 1",
+      "address": "Al Manama St - Ras Al Khor Ind. First - Ras Al Khor Industrial Area 1 - Dubai",
+      "lat": 25.169993299999998,
+      "lng": 55.335992,
+      "phone": "04 294 1566",
+      "whatsapp": "",
+      "website": "https://www.districtautocare.ae/",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=District%20Auto%20Care&query_place_id=ChIJrfx5EO9nXz4RX5xie9688K4",
+      "google_place_id": "ChIJrfx5EO9nXz4RX5xie9688K4",
+      "categories": [
+        "car_repair",
+        "establishment",
+        "point_of_interest",
+        "service"
+      ],
+      "business_type": "workshop",
+      "dealer_for": [],
+      "hours": "",
+      "services": [],
+      "specialties": [],
+      "is_specialist": false,
+      "external_ratings": [
+        {
+          "source": "Google",
+          "rating": 4.9,
+          "count": 225,
+          "url": "https://www.google.com/maps/search/?api=1&query=District%20Auto%20Care&query_place_id=ChIJrfx5EO9nXz4RX5xie9688K4",
+          "as_of": "2026-12-27"
+        }
+      ],
+      "external_reviews": [],
+      "review_summary": "Google rating 4.9 from 225 reviews. In the 10 most relevant reviews we read, customers mostly bring Nissan and Mercedes-Benz; praise centres on speed.",
+      "reviews_analysed": 10,
+      "sources": [
+        {
+          "type": "google_places",
+          "as_of": "2026-12-27",
+          "found_via": "queue"
+        }
+      ],
+      "self_claims": [
+        {
+          "makes": [
+            "Land Cruiser",
+            "Patrol",
+            "German"
+          ],
+          "basis": "web listing (census), unverified",
+          "as_of": "2026-12-27"
+        },
+        {
+          "make": "BMW",
+          "models": [],
+          "url": "https://www.districtautocare.ae/german-car-specialist/",
+          "note": "Garage's own website claims this make; not owner evidence"
+        },
+        {
+          "make": "Mercedes-Benz",
+          "models": [],
+          "url": "https://www.districtautocare.ae/german-car-specialist/",
+          "note": "Garage's own website claims this make; not owner evidence"
+        },
+        {
+          "make": "Audi",
+          "models": [],
+          "url": "https://www.districtautocare.ae/german-car-specialist/",
+          "note": "Garage's own website claims this make; not owner evidence"
+        },
+        {
+          "make": "Porsche",
+          "models": [],
+          "url": "https://www.districtautocare.ae/german-car-specialist/",
+          "note": "Garage's own website claims this make; not owner evidence"
+        },
+        {
+          "make": "Volkswagen",
+          "models": [],
+          "url": "https://www.districtautocare.ae/german-car-specialist/",
+          "note": "Garage's own website claims this make; not owner evidence"
+        },
+        {
+          "make": "Nissan",
+          "models": [
+            "Patrol"
+          ],
+          "url": "https://www.districtautocare.ae/japanese-4x4-specialist/",
+          "note": "Garage's own website claims this make; not owner evidence"
+        },
+        {
+          "make": "Toyota",
+          "models": [
+            "Land Cruiser",
+            "Prado"
+          ],
+          "url": "https://www.districtautocare.ae/japanese-4x4-specialist/",
+          "note": "Garage's own website claims this make; not owner evidence"
+        },
+        {
+          "make": "Lexus",
+          "models": [],
+          "url": "https://www.districtautocare.ae/japanese-4x4-specialist/",
+          "note": "Garage's own website claims this make; not owner evidence"
+        }
+      ],
+      "possible_matches": [],
+      "price_examples": [],
+      "evidence_summary": "",
+      "worth_the_drive": false,
+      "added_by": "data (places_match)",
+      "checked_at": "2026-12-27",
+      "model_mentions": {
+        "source": "Google reviews read",
+        "reviews_read": 10,
+        "as_of": "2026-12-27",
+        "counts": {
+          "Nissan": {
+            "Patrol": 2
+          },
+          "Mercedes-Benz": {
+            "G-Class": 1
+          },
+          "MINI": {
+            "Cooper": 1
+          },
+          "Lamborghini": {
+            "Huracan": 1
+          },
+          "Tesla": {
+            "Model 3": 1
+          },
+          "Ford": {
+            "Raptor": 1
+          }
+        }
+      },
+      "review_themes": {
+        "source": "Google reviews read",
+        "reviews_read": 10,
+        "low_rated_read": 0,
+        "as_of": "2026-12-27",
+        "praise_counts": {
+          "fast": 1
+        },
+        "complaint_counts": {},
+        "complaint_counts_public": false,
+        "note": "Counts of reviews mentioning each theme (praise from 4-5 star, complaints from 1-2 star). complaint_counts are internal only: never shown on the site."
+      },
+      "problem_counts": {
+        "source": "Google reviews read",
+        "reviews_read": 10,
+        "as_of": "2026-12-27",
+        "counts": {
+          "bodywork": 8,
+          "oil_leak": 1
+        }
+      },
+      "price_signal": {
+        "reviews_read": 10,
+        "price_mentions": 1,
+        "fair": 0,
+        "expensive": 0,
+        "cheap": 0,
+        "as_of": "2026-12-27",
+        "jobs": []
+      },
+      "reviews_source": "SerpApi google_maps_reviews (first page)",
+      "instagram": "district_autocare",
+      "instagram_basis": "https://www.districtautocare.ae/",
+      "website_note": "Website https://www.districtautocare.ae/ checked 2026-12-27: name, phone and street match listing; WhatsApp +971508515931; site lists 72 makes."
+    },
+    {
+      "id": "bestline-garage-9dbb",
+      "name": "BestLine Garage",
+      "listing_name": "BestLine Garage",
+      "emirate": "Dubai",
+      "area": "Al Qusais",
+      "address": "Al Qusais - Al Qusais Industrial Area - Dubai",
+      "lat": 25.2846227,
+      "lng": 55.3813792,
+      "phone": "056 321 8990",
+      "whatsapp": "+971563218990",
+      "website": "",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=BestLine%20Garage&query_place_id=ChIJO8kWxxZcXz4RWqx2Yd-qnWc",
+      "google_place_id": "ChIJO8kWxxZcXz4RWqx2Yd-qnWc",
+      "categories": [
+        "auto_parts_store",
+        "car_repair",
+        "establishment",
+        "manufacturer",
+        "point_of_interest",
+        "service"
+      ],
+      "business_type": "workshop",
+      "dealer_for": [],
+      "hours": "",
+      "services": [],
+      "specialties": [],
+      "is_specialist": false,
+      "external_ratings": [
+        {
+          "source": "Google",
+          "rating": 4.3,
+          "count": 197,
+          "url": "https://www.google.com/maps/search/?api=1&query=BestLine%20Garage&query_place_id=ChIJO8kWxxZcXz4RWqx2Yd-qnWc",
+          "as_of": "2026-12-27"
+        }
+      ],
+      "external_reviews": [],
+      "review_summary": "Google rating 4.3 from 197 reviews. In the 10 most relevant reviews we read, customers mostly bring Jeep and Dodge; praise centres on knowledgeable staff, honesty, fair prices.",
+      "reviews_analysed": 10,
+      "sources": [
+        {
+          "type": "google_places",
+          "as_of": "2026-12-27",
+          "found_via": "queue"
+        }
+      ],
+      "self_claims": [
+        {
+          "makes": [
+            "Nissan Patrol"
+          ],
+          "basis": "web listing (census), unverified",
+          "as_of": "2026-12-27"
+        }
+      ],
+      "possible_matches": [],
+      "price_examples": [],
+      "evidence_summary": "",
+      "worth_the_drive": false,
+      "added_by": "data (places_match)",
+      "checked_at": "2026-12-27",
+      "whatsapp_basis": "phone from garage's listing (UAE mobile)",
+      "model_mentions": {
+        "source": "Google reviews read",
+        "reviews_read": 10,
+        "as_of": "2026-12-27",
+        "counts": {
+          "Jeep": {
+            "Wrangler": 2
+          }
+        }
+      },
+      "review_themes": {
+        "source": "Google reviews read",
+        "reviews_read": 10,
+        "low_rated_read": 1,
+        "as_of": "2026-12-27",
+        "praise_counts": {
+          "knows_its_stuff": 5,
+          "honest": 3,
+          "explains": 2,
+          "fair_price": 3,
+          "fast": 1
+        },
+        "complaint_counts": {},
+        "complaint_counts_public": false,
+        "note": "Counts of reviews mentioning each theme (praise from 4-5 star, complaints from 1-2 star). complaint_counts are internal only: never shown on the site."
+      },
+      "problem_counts": {
+        "source": "Google reviews read",
+        "reviews_read": 10,
+        "as_of": "2026-12-27",
+        "counts": {
+          "suspension": 3,
+          "bodywork": 2,
+          "ac": 1,
+          "service": 1
+        }
+      },
+      "price_signal": {
+        "reviews_read": 10,
+        "price_mentions": 5,
+        "fair": 3,
+        "expensive": 0,
+        "cheap": 0,
+        "as_of": "2026-12-27",
+        "jobs": []
+      },
+      "reviews_source": "SerpApi google_maps_reviews (first page)",
+      "make_review_search": {
+        "make": "Nissan",
+        "matching_positive_reviews": 0,
+        "method": "Google review search for 'Patrol' (first page)",
+        "as_of": "2026-12-27",
+        "note": "Separate from reviews_analysed: a keyword search, so not a share of all reviews."
+      }
     }
   ],
   "car_families": {

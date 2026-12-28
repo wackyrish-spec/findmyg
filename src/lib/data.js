@@ -543,7 +543,7 @@ export const OUR_MARQUES = ["Porsche", "Land Rover", "Mercedes-Benz", "BMW", "Au
   "Ford", "Chevrolet", "Dodge", "Jeep", "Maserati", "Ferrari", "Lamborghini", "Bentley", "Rolls-Royce", "Aston Martin", "McLaren", "Volvo"];
 export const DVI_MAKES = ["Porsche", "Land Rover", "Mercedes-Benz"];
 const JOB_NAME = { minor_service: "Minor service", oil_service: "Oil and filter", brake_pads_front: "Front brake pads", brake_pads_axle: "Brake pads, one axle",
-  brake_repair: "Brakes", ac_regas: "AC regas", major_service: "Major service", pre_purchase_inspection: "Pre-purchase inspection" };
+  brake_repair: "Brakes", ac_regas: "AC regas", major_service: "Major service", interval_service: "Interval service", pre_purchase_inspection: "Pre-purchase inspection" };
 function readCsv(path) {
   if (!existsSync(path)) return [];
   const rows = [], text = readFileSync(path, "utf8");
