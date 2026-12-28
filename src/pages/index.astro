@@ -31,7 +31,7 @@ const org = {
     <div class="herocta"><a class="btn outline" href="/check-a-quote/" data-track="quote">Check a dealer quote</a><button type="button" class="btn" data-reviewcta data-track="review">Review a garage</button></div>
   </div></section>
   <div class="wrap">
-    <a class="dqstrip" href="/which-dubai-driver/"><span><b>Which Dubai driver are you?</b><span>Five questions, 30 seconds. Shade Hunters welcome.</span></span><span aria-hidden="true">›</span></a>
+    <p class="dqstrip"><a href="/which-dubai-driver/">Which Dubai driver are you? 30-second quiz ›</a></p>
     <section class="blk"><div class="blkhead"><div><h2>Specialist garages in Dubai by car brand</h2><p>{evidenceGarages} garages have specialties backed by reviews or owner recommendations.</p></div><a class="btn sm" href="/dubai/">All {GARAGES.length} garages</a></div>
       <div class="brands">{BRANDS.filter((b) => OUR_MARQUES.includes(b.make)).slice(0, 18).map((b) => (
         <a class="brand" href={`/dubai/${b.slug}/`}><b>{b.make}</b><small>{b.garages.length} garage{b.garages.length > 1 ? "s" : ""}{b.evidenceCount ? ` · ${b.evidenceCount} with strong evidence` : ""}</small></a>

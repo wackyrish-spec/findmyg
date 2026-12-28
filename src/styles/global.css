@@ -651,6 +651,5 @@ footer .flinks .linkbtn{color:inherit;font-size:inherit}
 .btn.dqwide{width:100%;min-height:50px;font-size:16px}
 .dqagain{text-align:center;padding:10px;font-weight:700}
 .dqnext{margin-top:36px}
-.dqstrip{display:flex;align-items:center;justify-content:space-between;gap:14px;background:#14171C;color:#fff;border-radius:16px;padding:18px 20px;margin-top:28px}
-.dqstrip b{display:block;font:800 26px/1 var(--f-display);text-transform:uppercase;color:var(--signal)}
-.dqstrip span span{display:block;margin-top:6px;font-size:14px;color:#C9CFD9}
+.dqstrip{margin:18px 0 0;font-weight:700;font-size:15px}
+#dqr{padding-bottom:200px}
