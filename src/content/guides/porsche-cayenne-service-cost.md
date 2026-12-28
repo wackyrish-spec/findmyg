@@ -32,13 +32,19 @@ How often you'll pay this depends on your car's service interval: check the serv
 
 ## Cayenne maintenance cost at a glance
 
-| Job | Dealer, 958 (2011 to 2017) | Dealer, 9Y0 (2018 on) | Independent |
-|---|---|---|---|
-| Minor service | from AED 1,590 | from AED 1,960 | AED 800 to 1,670, same price for both generations (one garage lists 699 for any Porsche) |
-| Oil service | from AED 1,098 | from AED 1,220 | from AED 600 (Good Speed); AED 210 labour only at one garage |
-| Brakes | from AED 1,738 (contents not stated) | from AED 2,182 (contents not stated) | Cayenne front pads AED 800 to 1,500 per axle (Britfix, Good Speed) |
-| Interval service | not published | not published | AED 1,470 to 3,000 (Deutsche Technik, AMF), same price for both generations |
-| Major service | not published | not published | from AED 3,000 to 6,895 for both generations; 9Y0 only: AED 2,500 to 7,500 (Britfix) |
+<div class="tbl gtbl sabox"><table class="sad"><thead><tr><th>Job</th><th>Dealer, 958 (2011 to 2017)</th><th>Dealer, 9Y0 (2018 on)</th><th>Independent</th></tr></thead><tbody>
+<tr><td>Minor service</td><td>from AED 1,590</td><td>from AED 1,960</td><td>AED 800 to 1,670, same price for both generations (one garage lists 699 for any Porsche)</td></tr>
+<tr><td>Oil service</td><td>from AED 1,098</td><td>from AED 1,220</td><td>from AED 600 (Good Speed); AED 210 labour only at one garage</td></tr>
+<tr><td>Brakes</td><td>from AED 1,738 (contents not stated)</td><td>from AED 2,182 (contents not stated)</td><td>Cayenne front pads AED 800 to 1,500 per axle (Britfix, Good Speed)</td></tr>
+<tr><td>Interval service</td><td>not published</td><td>not published</td><td>AED 1,470 to 3,000, same price for both generations</td></tr>
+<tr><td>Major service</td><td>not published</td><td>not published</td><td>AED 3,000 to 6,895 for both generations; 9Y0 only: AED 2,500 to 7,500 (Britfix)</td></tr>
+</tbody></table><div class="sam">
+<div class="samc"><b>Minor service</b><span>Dealer: 958 from 1,590 · 9Y0 from 1,960</span><span>Independent: AED 800 to 1,670, same for both</span></div>
+<div class="samc"><b>Oil service</b><span>Dealer: 958 from 1,098 · 9Y0 from 1,220</span><span>Independent: from AED 600</span></div>
+<div class="samc"><b>Brakes</b><span>Dealer: 958 from 1,738 · 9Y0 from 2,182</span><span>Independent: front pads AED 800 to 1,500 per axle</span></div>
+<div class="samc"><b>Interval service</b><span>Dealer: not published</span><span>Independent: AED 1,470 to 3,000, same for both</span></div>
+<div class="samc"><b>Major service</b><span>Dealer: not published</span><span>Independent: AED 3,000 to 6,895; 9Y0 only 2,500 to 7,500</span></div>
+</div></div>
 
 *Dealer prices are starting prices including VAT, from the dealer's Q4 2026 promo, which ends 31 Dec 2026. Independent prices are published by the garages, and some don't state VAT. Each row's sources are in the sections below.*
 
@@ -83,12 +89,17 @@ Between minor and major, two specialists publish an interval service for the Cay
 
 Cayenne major service at specialists (checked 28 Dec 2026):
 
-| Garage | Cayenne | Major service (AED) | VAT |
-|---|---|---|---|
-| Deutsche Technik | 958 and 9Y0 (same price): Cayenne / S, GTS V8 / Turbo | 5,165 / 5,925 / 6,895 | incl. |
-| AMF (PorscheGarage.ae) | 958 and 9Y0 (same price) | from 3,000 | incl. |
-| Good Speed | all generations (same price) | from 3,780 | not stated |
-| Britfix | 9Y0 only: Base / S, GTS / Turbo / Turbo GT | 2,500–3,500 / 3,500–4,500 / 5,000–6,000 / 6,000–7,500 | not stated |
+<div class="tbl gtbl sabox"><table class="sad"><thead><tr><th>Garage</th><th>Cayenne</th><th>Major service (AED)</th></tr></thead><tbody>
+<tr><td>Deutsche Technik</td><td>958 and 9Y0 (same price)</td><td>5,165 (Cayenne), 5,925 (S/GTS V8), 6,895 (Turbo), incl. VAT</td></tr>
+<tr><td>AMF (PorscheGarage.ae)</td><td>958 and 9Y0 (same price)</td><td>from 3,000, incl. VAT</td></tr>
+<tr><td>Good Speed</td><td>all generations (same price)</td><td>from 3,780, VAT not stated</td></tr>
+<tr><td>Britfix</td><td>9Y0 only</td><td>2,500 to 7,500 by engine, VAT not stated</td></tr>
+</tbody></table><div class="sam">
+<div class="samc"><b>Deutsche Technik</b><span>958 and 9Y0, same price</span><span>AED 5,165 to 6,895 by engine, incl. VAT</span></div>
+<div class="samc"><b>AMF (PorscheGarage.ae)</b><span>958 and 9Y0, same price</span><span>from AED 3,000, incl. VAT</span></div>
+<div class="samc"><b>Good Speed</b><span>all generations, same price</span><span>from AED 3,780, VAT not stated</span></div>
+<div class="samc"><b>Britfix</b><span>9Y0 only</span><span>AED 2,500 to 7,500 by engine, VAT not stated</span></div>
+</div></div>
 
 Sources: [Deutsche Technik](https://dtservicecentre.com/porsche-service-cost-dubai/), [AMF](https://porschegarage.ae/cayenne/repair-cost/), [Good Speed](https://goodspeed.ae/brands/porsche-repair-dubai/cayenne/), [Britfix](https://britfix.ae/brands/porsche). What's in a major service differs (spark plugs, filters, fluids, belts), so ask for the list in writing.
 
