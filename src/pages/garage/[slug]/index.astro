@@ -6,7 +6,7 @@ import { existsSync } from "node:fs";
 import GSEO from "../../../content/garage-seo.json";
 import { SITE } from "../../../lib/site.js";
 import { isIndexableUrl } from "../../../lib/indexable.js";
-import { garageV2, alsoListed, carHref, countLabel, priceRows, PRAISE_V2 } from "../../../lib/garage-v2.js";
+import { garageV2, alsoListed, carHref, countLabel, priceRows, PRAISE_V2, cleanUrl, domainOf } from "../../../lib/garage-v2.js";
 import { foundingModel, communityThreads, sourceKind, groupReports, ALL_GARAGES, garageIndexable, slugify, DATA_UPDATED, benchmarks, BENCH_SRC, aedRange, structLine, stripAside, fillAnswer } from "../../../lib/data.js";
 export function getStaticPaths() {
   return ALL_GARAGES.map((g) => ({ params: { slug: g.slug }, props: { g } }));
@@ -220,11 +220,11 @@ const v2also = alsoListed(g);
 const v2place = `${(g.area || "Dubai").replace(/,\s*Sharjah$/i, "")}${g.sharjah ? " · Sharjah" : ""}`;
 const v2allmLine = !g.isDealer && V.allm && !!V.make;
 const v2ident = g.isDealer ? `${[].concat(g.dealer_for || []).join(", ") || "Main"} main dealer`
-  : V.allm && V.make ? `${V.make}${V.who && V.who !== V.make ? ` ${V.who}` : ""} specialist`
+  : V.allm && V.make ? `${V.make}${V.who && V.who !== V.make && V.ev[V.who] === undefined && V.pos.some((s) => (s.makes || []).includes(V.make) && (s.models || []).includes(V.who)) ? ` ${V.who}` : ""} specialist`
   : V.make ? `Independent ${V.mks.join(" and ")} specialist` : "Works on many makes";
 const v2verdict = !g.isDealer && (V.npos > 0 || !!g.google?.rating) || (g.isDealer && !!g.google?.rating);
 // Make chips only for a named make the chips or verdict don't already cover (round 3).
-const v2mk = g.isDealer ? [] : V.mks.filter((m) => m !== V.who && !V.chips.some((c) => c.make === m) && (V.ment[m] || V.ev[m]))
+const v2mk = g.isDealer ? [] : V.mks.filter((m) => m !== V.who && !V.chips.some((c) => c.make === m) && (V.ment[m] || 0) + (V.ev[m] || 0) >= 2)
   .map((m) => ({ label: m, n: countLabel(V.ment[m] || 0, V.ev[m] || 0), href: carHref(V.em, m) }));
 const v2chips = g.isDealer ? [] : [...V.chips.map((c) => ({ label: c.model, n: countLabel(c.r, c.t), href: carHref(V.em, c.make, c.model) })), ...v2mk];
 const v2threads = g.isDealer ? [] : communityThreads(g).map((t) => ({ ...t,
@@ -267,7 +267,7 @@ const v2make = g.isDealer ? "" : V.make, v2makeHref = v2make ? carHref(V.em, v2m
       {V.praise.length > 0 && (
         <div class="v2row"><span class="label">What owners praise</span><p class="v2praise">{V.praise.map(([k, c], i) => <>{i > 0 && " · "}{PRAISE_V2[k]} <b>{c}</b></>)}{V.read > 0 && <span class="muted"> of {V.read} reviews read</span>}</p></div>
       )}
-      {V.price && v2prices.length > 0 && (
+      {V.price && V.price.model && v2prices.length > 0 && (
         <div class="v2row"><span class="label">One price</span><p class="v2price">{V.price.job} {V.price.from ? "from " : ""}<b>AED {V.price.aed.toLocaleString("en-US")}</b>{V.price.vat && ` ${V.price.vat}`}<span class="muted">{V.price.model && ` (${V.price.model})`}{V.price.when && `, checked ${V.price.when}`}</span>{v2prices.length > 0 && <> <a href="#prices">All prices</a></>}</p></div>
       )}
       <div class="gacts v2acts">
@@ -275,7 +275,6 @@ const v2make = g.isDealer ? "" : V.make, v2makeHref = v2make ? carHref(V.em, v2m
         <a class="btn" href={maps} target="_blank" rel="noopener" data-track="directions"><Icon name="nav" />Directions</a>
         {g.waNumber && <button class="btn wa" type="button" data-wa={g.slug} data-wa-num={g.waNumber} data-name={g.name} title={g.waConfirmed ? undefined : "WhatsApp (number from the garage's listing)"}><Icon name="wa" />WhatsApp</button>}
       </div>
-      {g.waNumber && !g.waConfirmed && <p class="wanote v2wa">WhatsApp number from the garage's own listing, not confirmed on WhatsApp.</p>}
       {g.closed && <p class="note">{/TEMPORAR/i.test(g.business_status || "") ? "Temporarily closed, according to its Google listing. Call before you go." : "This garage is marked as closed."}</p>}
     </section>
 
@@ -377,7 +376,7 @@ const v2make = g.isDealer ? "" : V.make, v2makeHref = v2make ? carHref(V.em, v2m
           {g.phone && <div><dt>Phone</dt><dd class="num"><a href={`tel:${g.phone.replace(/\s/g, "")}`} data-track="call">{g.phone}</a></dd></div>}
           {g.waNumber && <div><dt>WhatsApp</dt><dd class="num">+{g.waNumber}{!g.waConfirmed && <><br /><small class="muted">From the garage's own listing, not confirmed on WhatsApp.</small></>}</dd></div>}
           {g.hours && <div><dt>Hours</dt><dd>{g.hours}</dd></div>}
-          {g.website && <div><dt>Website</dt><dd><a href={g.website} target="_blank" rel="noopener">{g.website.replace(/^https?:\/\/(www\.)?/, "").replace(/\/$/, "")}</a></dd></div>}
+          {g.website && <div><dt>Website</dt><dd><a href={cleanUrl(g.website)} target="_blank" rel="noopener">{domainOf(g.website)}</a></dd></div>}
           {typeof g.instagram === "string" && /^https:\/\/(www\.)?instagram\.com\//.test(g.instagram) && <div><dt>Instagram</dt><dd><a href={g.instagram} target="_blank" rel="noopener nofollow">@{g.instagram.replace(/^https:\/\/(www\.)?instagram\.com\//, "").replace(/\/.*$/, "")}</a></dd></div>}
           {g.bosch_partner === true && <div><dt>Network</dt><dd>Bosch Car Service partner{typeof g.bosch_partner_basis === "string" && /^https?:/.test(g.bosch_partner_basis) && <> (<a href={g.bosch_partner_basis} target="_blank" rel="noopener nofollow">per its website</a>)</>}</dd></div>}
           {(claimMakes.length > 0 || claimNotes.length > 0 || g.focus) && <div><dt>The garage says</dt><dd>{g.focus && <div>{g.focus}</div>}{claimMakes.length > 0 && <div>Works on {claimMakes.join(", ")}{claimUrl && <> · <a href={claimUrl} target="_blank" rel="noopener nofollow">their website</a></>}</div>}{claimNotes.map((n) => <div class="muted">{n}</div>)}<small class="muted">Their own claim, not owner evidence.</small></dd></div>}

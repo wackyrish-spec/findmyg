@@ -32,7 +32,12 @@ export function garageV2(g) {
   mks = mks.slice(0, 1).concat(mks.slice(1, 2).filter((m) => ment[m] + (ev[m] || 0) >= 2));
   const allm = g.works_on_all_makes === true;
   // All-makes garages lead with the evidenced make only when 2+ owner threads back it (Daniel 29 Dec).
-  if (allm) mks = Object.keys(ev).sort((a, b) => ev[b] - ev[a]).slice(0, 1).filter((m) => ev[m] >= 2);
+  // Daniel 29 Dec (PR 64 walk): the evidenced make leads when it has high confidence or 2+ positive owner discussions.
+  if (allm) {
+    const high = new Set(sp.filter((x) => x.confidence === "high").map((x) => x.make));
+    mks = [...new Set([...Object.keys(ev), ...high])].filter((m) => high.has(m) || ev[m] >= 2)
+      .sort((a, b) => ((ev[b] || 0) - (ev[a] || 0)) || ((ment[b] || 0) - (ment[a] || 0))).slice(0, 1);
+  }
   const make = mks[0] || null;
   const npos = pos.length;
   // PR 56 rule: the lead model when it is in at least half the discussions (no tie), else the lead make at half, else nothing.
@@ -58,7 +63,7 @@ export function garageV2(g) {
   const chips = [...new Set([...rv.keys(), ...th.keys()])].map((k) => { const [mk, m] = k.split("|"); return { make: mk, model: m, r: rv.get(k) || 0, t: th.get(k) || 0 }; })
     .filter((c) => c.r + c.t >= 2 && c.make).sort((a, b) => (b.r + b.t) - (a.r + a.t) || b.t - a.t || a.model.localeCompare(b.model)).slice(0, 3);
   const rt = g.review_themes || {};
-  const praise = Object.entries(rt.praise_counts || {}).filter(([k, c]) => c > 0 && PRAISE_V2[k]).sort((a, b) => b[1] - a[1]).slice(0, 3);
+  const praise = Object.entries(rt.praise_counts || {}).filter(([k, c]) => c >= 2 && PRAISE_V2[k]).sort((a, b) => b[1] - a[1]).slice(0, 3);
   // One price: the cheapest everyday job for the lead make, never an offer or promo row.
   const pe = (g.price_examples || []).filter((p) => EVERYDAY.includes(p.job) && p.aed_low && (!make || p.make === make) && !/offer|promo|until|valid/i.test(p.note || ""));
   const raw = pe.length ? pe.reduce((a, b) => (b.aed_low < a.aed_low ? b : a)) : null;
@@ -92,3 +97,9 @@ export function priceRows(list) {
   }
   return rows;
 }
+
+// Website: no tracking parameters in the link, domain only on screen (Daniel 29 Dec).
+export function cleanUrl(u) {
+  try { const x = new URL(u); for (const k of [...x.searchParams.keys()]) if (/^(utm_|_ga$|_gl$|gclid$|fbclid$|msclkid$)/i.test(k)) x.searchParams.delete(k); return x.toString().replace(/\?$/, ""); } catch { return u; }
+}
+export const domainOf = (u) => String(u).replace(/^https?:\/\/(www\.)?/i, "").replace(/[/?#].*$/, "");
