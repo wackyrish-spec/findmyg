@@ -32,9 +32,11 @@ export function garageV2(g) {
   mks = mks.slice(0, 1).concat(mks.slice(1, 2).filter((m) => ment[m] + (ev[m] || 0) >= 2));
   const allm = g.works_on_all_makes === true;
   // All-makes garages lead with the evidenced make only when 2+ owner threads back it (Daniel 29 Dec).
-  // Daniel 29 Dec (PR 64 walk): the evidenced make leads when it has high confidence or 2+ positive owner discussions.
+  // Daniel 29 Dec: the evidenced make leads with 2+ positive owner discussions. Leadership 29 Dec: on reviews alone only
+  // with a clear majority (high confidence and at least half the reviews read), so 15 of 60 isn't a specialist.
   if (allm) {
-    const high = new Set(sp.filter((x) => x.confidence === "high").map((x) => x.make));
+    const nRead = Number(g.review_themes?.reviews_read) || Number(g.reviews_analysed) || 0;
+    const high = new Set(sp.filter((x) => x.confidence === "high" && nRead > 0 && (x.mentions || 0) * 2 >= nRead).map((x) => x.make));
     mks = [...new Set([...Object.keys(ev), ...high])].filter((m) => high.has(m) || ev[m] >= 2)
       .sort((a, b) => ((ev[b] || 0) - (ev[a] || 0)) || ((ment[b] || 0) - (ment[a] || 0))).slice(0, 1);
   }

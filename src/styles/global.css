@@ -679,3 +679,5 @@ footer .flinks .linkbtn{color:inherit;font-size:inherit}
 @media (width<=900px){.v2body{grid-template-columns:1fr}.v2body #evidence{grid-row:auto}}
 @media (width<=640px){.v2body dl.facts{grid-template-columns:1fr}.v2top{gap:10px;padding-top:4px}.v2pt{font-size:13px}.v2pt th:nth-child(4),.v2pt td:nth-child(4){display:none}.v2pt td.num,.v2pt th.num{width:78px}.v2pt th:nth-child(5),.v2pt td:nth-child(5){width:56px}}
 .v2verdict .ico{fill:var(--signal);stroke:var(--signal)}
+/* Leadership 29 Dec: on 360 phones with three buttons, Directions gets room for its icon */
+@media (width<=900px){.stickybar .btn[data-track="directions"]{flex:1.45 1 0}.stickybar .btn.wa{flex:1.25 1 0}.stickybar .btn{padding-left:6px;padding-right:6px}}
