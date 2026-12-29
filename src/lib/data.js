@@ -533,6 +533,7 @@ export function communityThreads(g) {
       label: x.title_ok && x.title ? x.title : [kind, type === "youtube" ? "" : place, x.year].filter(Boolean).join(", "),
       quote: x.quote && x.title_ok && x.quote.split(/\s+/).length <= 25 ? x.quote : "",
       credit: `an owner on ${type === "youtube" ? "YouTube" : place || "a forum"}`,
+      type, place, titled: !!(x.title_ok && x.title), models: x.models || [],
     };
   }).sort((a, b) => (Number(b.year) || 0) - (Number(a.year) || 0));
 }

@@ -654,3 +654,27 @@ footer .flinks .linkbtn{color:inherit;font-size:inherit}
 .dqstrip{margin:18px 0 0;font-weight:700;font-size:15px}
 #dqr{padding-bottom:200px}
 .dqcard .dqlink a{color:var(--signal);font-weight:800}
+
+/* Garage page v2 (Yuki mock round 3, 29 Dec) */
+.v2top{padding:8px 0 20px;display:flex;flex-direction:column;gap:12px;border-bottom:1px solid var(--line);margin-bottom:20px}
+.v2id{display:flex;gap:12px;align-items:flex-start}
+.v2mono{flex:none;width:44px;height:44px;border-radius:12px;background:#14171c;border:2px solid var(--signal);color:var(--signal);font:800 22px/1 var(--f-display);display:grid;place-items:center;margin-top:2px}
+.v2top h1{font-family:var(--f-body);font-weight:800;letter-spacing:0;text-transform:uppercase;font-size:clamp(26px,5.4vw,44px);line-height:1.05}
+.v2also{margin:3px 0 0;color:var(--muted);font-size:12px}
+.v2where{margin:4px 0 0;color:var(--muted);font-size:13px;display:flex;flex-wrap:wrap;align-items:center;gap:4px}
+.v2where .ico{width:15px;height:15px}.v2kind{margin:2px 0 0;font-size:14px;font-weight:800}.v2body>*{min-width:0}.v2wa{margin:0;color:var(--muted);font-size:12px}@media (width>=900px){.v2wa{grid-column:2;grid-row:2;text-align:end;max-width:30ch;justify-self:end}}.v2body dl.facts{grid-template-columns:repeat(auto-fit,minmax(0,1fr))}.v2body dd{overflow-wrap:anywhere;min-width:0}.v2body dl.facts div{min-width:0}.v2body .threads li{display:block;overflow-wrap:anywhere}.v2body .threads q{display:block;margin-top:4px}
+.v2verdict{margin:0;font-size:16px;line-height:1.45;background:var(--signal-soft);border-inline-start:3px solid var(--signal);border-radius:0 10px 10px 0;padding:10px 12px}
+.v2verdict .ico{width:15px;height:15px;vertical-align:-2px;margin-inline-end:2px}.v2verdict a{font-weight:800;font-size:14px;white-space:nowrap}
+.v2hint{text-transform:none;letter-spacing:0;font-weight:600}.v2row{display:flex;flex-direction:column;gap:6px}
+.v2chips{display:flex;flex-wrap:wrap;gap:6px}
+.v2chip{font:700 13px/1 var(--f-body);color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:8px 11px;display:inline-flex;gap:6px;align-items:center;min-height:34px}
+.v2chip b{font:600 12px var(--f-body);color:var(--muted)}.v2chip:hover{border-color:var(--blue)}
+.v2praise,.v2price{margin:0;font-size:14px;font-weight:600}.v2praise b,.v2price b{font-variant-numeric:tabular-nums}
+.v2price a{font-weight:800;white-space:nowrap}
+.v2body{display:grid;grid-template-columns:1fr 1fr;gap:18px;padding-bottom:90px;align-items:start}
+.v2body .v2short{grid-column:1/-1}.v2short p{margin:0;max-width:70ch}
+.threads li small{display:inline}
+.v2pt th:nth-child(2),.v2pt td:nth-child(2){width:auto}.v2pt th:nth-child(4),.v2pt td:nth-child(4){width:72px}.v2pt th:nth-child(5),.v2pt td:nth-child(5){width:70px}
+@media (width>=900px){.v2top{display:grid;grid-template-columns:1fr auto;column-gap:32px}.v2top>*{grid-column:1}.v2acts{grid-column:2;grid-row:1;align-self:start}.v2verdict{max-width:72ch}}
+@media (width<=900px){.v2body{grid-template-columns:1fr}.v2body #evidence{grid-row:auto}}
+@media (width<=640px){.v2body dl.facts{grid-template-columns:1fr}.v2top{gap:10px;padding-top:4px}.v2pt{font-size:13px}.v2pt th:nth-child(4),.v2pt td:nth-child(4){display:none}.v2pt td.num,.v2pt th.num{width:78px}.v2pt th:nth-child(5),.v2pt td:nth-child(5){width:56px}}
