@@ -70,7 +70,7 @@ function noMatch(v, all) {
   // Things we have no garages for. Say so, and point somewhere useful.
   const pills = (...slugs) => chips((DATA.problems || []).filter((p) => slugs.includes(p.slug)));
   if (all && /\b(tyres?|tires?|puncture[ds]?)\b/.test(n)) return `<p class="nomatch">We don't cover tyres or punctures. A roadside service or the nearest tyre shop will be quicker. If the car pulls or shakes, start here:</p>${pills("steering", "noise-over-bumps")}`;
-  if (all && /\b(smok\w*|burning|burnt)\b|\b(petrol|fuel)\b.*smell|smell.*\b(petrol|fuel)\b/.test(n)) return `<p class="nomatch">Smoke, or a burning or petrol smell, can be serious. Stop somewhere safe and turn the engine off before anything else. Then these may help:</p>${pills("overheating", "warning-light", "oil-leak")}`;
+  if (all && /\b(smok\w*|burning|burnt)\b|\b(petrol|fuel)\b.*smell|smell.*\b(petrol|fuel)\b/.test(n)) return `<p class="nomatch">Smoke, or a burning or petrol smell, can be serious. Stop somewhere safe and turn the engine off before anything else.${/petrol|fuel/.test(n) ? " If you smell petrol, don't restart the engine. Call roadside assistance." : ""} Then these may help:</p>${pills("overheating", "warning-light", "oil-leak")}`;
   // Covered make, unknown model ("BMW i3"): the brand page says the model isn't covered yet.
   const rm = resolveMake(n.split(" "));
   if (rm) {

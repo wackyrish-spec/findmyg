@@ -9,15 +9,15 @@ const { find, searchCars } = makeSearch(DATA, () => IDX);
 const key = (x) => (!x ? "none" : x.type === "problem" ? x.slug : x.type === "car" ? [x.make, x.model].filter(Boolean).join(" ") : x.type);
 const FIRST = {
   "ac-not-cold": ["ac", "a/c", "AC", "a.c. not cold", "ac not cold", "air con not working", "my car ac is not working", "car ac blowing hot air", "aircon"],
-  "noise-over-bumps": ["my car makes a noise", "car making noise", "noise", "knocking sound", "clunk over bumps", "suspension"],
-  "brakes-noise": ["brakes squeaking", "brake noise", "noise when braking", "brakes"],
-  "wont-start": ["my car wont start", "car won't start", "car broke down", "battery dead", "car dead", "car wont go", "battery"],
+  "noise-over-bumps": ["my car is making a weird sound", "engine sound loud", "clicking noise when turning", "my car makes a noise", "car making noise", "noise", "knocking sound", "clunk over bumps", "suspension"],
+  "brakes-noise": ["my brakes feel soft", "there's a squeal when I turn", "brakes squeaking", "brake noise", "noise when braking", "brakes"],
+  "wont-start": ["car won't turn on", "car not starting in the morning", "my car stalls", "my car battery keeps dying", "my car wont start", "car won't start", "car broke down", "battery dead", "car dead", "car wont go", "battery"],
   "warning-light": ["engine light", "check engine light on", "warning light", "no power", "my car is slow"],
-  "overheating": ["car overheating", "temperature high", "car hot"],
+  "overheating": ["radiator leak", "coolant low", "car overheating", "temperature high", "car hot"],
   "oil-leak": ["oil leak", "car leaking oil"],
-  "gearbox-jerks": ["gearbox jerking", "gear slipping"],
+  "gearbox-jerks": ["car jerks when I accelerate", "gear stuck", "gearbox jerking", "gear slipping"],
   "steering": ["car pulls to left", "steering wheel shaking", "car shaking at high speed"],
-  "service-due": ["need a service", "car service", "oil change"],
+  "service-due": ["service light on", "need a service", "car service", "oil change"],
   "dents-scratches": ["scratch on my car", "car paint"],
   // Said honestly instead of guessing.
   none: ["flat tyre", "flat tire", "tyres", "puncture", "burning smell", "white smoke", "something wrong with my car", "car", "my car", "car smells like petrol", "window not working", "scratch on door"],

@@ -18,7 +18,7 @@ function near(a, b) {
 }
 const PSTOP = new Set("my the a an is it its car cars vehicle when in on of and to with problem problems issue issues dubai please help why what i im getting get got has have keeps keep very bit there some something wrong do does make makes making need needs me at going not working works work".split(" "));
 // Everyday words in a car problem. They must never be read as a misspelt or half-typed car ("flat" is not Fiat, "petrol" is not Patrol).
-const PLAIN = new Set("flat petrol fuel high low hot cold warm slow smoke smell burning light lights door window key wheel wheels tyre tyres tire tires puncture speed left right side front rear back broke broken down dead stuck start starting stop stopping loud sound noise noisy air oil leak leaking water power paint service repair change check pump gas belt seat roof lock horn wiper wipers mirror glass bumper engine battery brake brakes gear gears clutch steering".split(" "));
+const PLAIN = new Set("flat squeal squeak squeaking squealing petrol fuel high low hot cold warm slow smoke smell burning light lights door window key wheel wheels tyre tyres tire tires puncture speed left right side front rear back broke broken down dead stuck start starting stop stopping loud sound noise noisy air oil leak leaking water power paint service repair change check pump gas belt seat roof lock horn wiper wipers mirror glass bumper engine battery brake brakes gear gears clutch steering".split(" "));
 // "a/c", "a.c." and "air con" all mean ac.
 const plainAc = (q) => q.replace(/\ba\s?[/.]\s?c\b\.?/gi, "ac").replace(/\bair\s?con(ditioning|ditioner)?\b/gi, "ac");
 const pstem = (w) => w.replace(/(ing|ed|es|s)$/, "");
