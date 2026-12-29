@@ -2,19 +2,23 @@
  "_why": "Karim 27 Nov (seo/ctr-fix-2026-11-27.md): per-garage title/meta overrides for low-CTR pages. Slugs never change. Keys starting with _ are ignored.",
  "dynatrade-nad-al-hamar-web": {
   "title": "Dynatrade Nad Al Hamar reviews: Land Cruiser owners, Dubai",
-  "description": "Dynatrade Auto Service in Nad Al Hamar, Dubai: 3 Reddit discussions recommend it for the Toyota Land Cruiser. Owners praise its fast turnaround and honesty."
+  "description": "Dynatrade Auto Service in Nad Al Hamar, Dubai: 3 Reddit discussions recommend it for the Toyota Land Cruiser. Owners praise its fast turnaround and honesty.",
+  "answer": "Dynatrade in Nad Al Hamar mostly sees Toyota: {m:Toyota} of the {reviews} Google reviews we read mention one, with praise for fast turnaround and clear explanations, and owners recommend it in {reddit} Reddit discussions. Its offer list has a basic lube service at AED 149 (VAT not stated); checked 8 November 2026."
  },
  "mavericks-performance-garage-web": {
   "title": "Mavericks Performance Garage reviews: Ras Al Khor, Dubai",
-  "description": "Mavericks Performance Garage in Ras Al Khor, Dubai: 1 Reddit discussion recommends it, and 4 of 60 reviews we read mention Jeep. Owners praise its fair prices."
+  "description": "Mavericks Performance Garage in Ras Al Khor, Dubai: 1 Reddit discussion recommends it, and 4 of 60 reviews we read mention Jeep. Owners praise its fair prices.",
+  "answer": "Mavericks Performance Garage in Ras Al Khor Industrial 1 works on 4x4s such as the Jeep Wrangler and Nissan Patrol, and the {reviews} Google reviews we read praise knowledgeable staff, fair prices and honesty. It doesn't publish service prices; checked 10 November 2026."
  },
  "euro-experts-auto-services-1724": {
   "title": "Euro Experts Auto Services reviews: Range Rover owners say",
-  "description": "We read 60 reviews: 5 mention Land Rover work, mostly Range Rover. 19 of 24 reviewers who mention price call it fair. Owners praise its honesty."
+  "description": "We read 60 reviews: 5 mention Land Rover work, mostly Range Rover. 19 of 24 reviewers who mention price call it fair. Owners praise its honesty.",
+  "answer": "Euro Experts Auto Services in Al Quoz Industrial 4 works on European cars, Range Rover among them, and the {reviews} Google reviews we read praise knowledgeable staff, honesty and fair prices. Its website lists a Mercedes Service A at AED 799 and Service B at AED 1,699 (VAT not stated); checked 10 November 2026."
  },
  "element-performance-e411": {
   "title": "Element Performance reviews: Supra specialist, Umm Ramool",
-  "description": "Element Performance in Umm Ramool, Dubai: recommended in 2 Reddit threads by Toyota Supra owners. Owners praise its knowledgeable staff and fair prices."
+  "description": "Element Performance in Umm Ramool, Dubai: recommended in 2 Reddit threads by Toyota Supra owners. Owners praise its knowledgeable staff and fair prices.",
+  "answer": "Element Performance in Umm Ramool is a performance garage that owners recommend in {reddit} Reddit discussions (2025–2026), mostly for the Toyota Supra, and the reviews we read praise knowledgeable staff and fair prices. It doesn't publish service prices; checked 15 November 2026."
  },
  "haus-of-benz-aa8b": {
   "title": "Haus of Benz reviews: Mercedes specialist in Al Quoz, Dubai",
@@ -32,8 +36,8 @@
  },
  "titan-performance-uae-9db1": {
   "title": "Titan Performance UAE reviews: Toyota owners, Ras Al Khor",
-  "description": "Titan Performance UAE in Ras Al Khor: 2 Reddit discussions recommend it for the Land Cruiser, and 8 of 60 reviews we read mention Toyota. See the evidence.",
-  "answer": "Titan Performance in Ras Al Khor works on Toyota off-roaders: {reddit} Reddit discussions (2025–2026) suggest it for maintaining and modifying a Land Cruiser or Prado. It doesn't publish service prices; checked 6 November 2026."
+  "description": "Titan Performance UAE in Ras Al Khor: 2 Reddit discussions recommend it, one for a Land Cruiser and one for a Patrol; 8 of 60 reviews mention Toyota.",
+  "answer": "Titan Performance in Ras Al Khor works on off-roaders: {reddit} Reddit discussions (2025–2026) suggest it, one about the Land Cruiser and one about the Patrol. It doesn't publish service prices; checked 6 November 2026."
  },
  "challenger-y63-garage-45b5": {
   "title": "Challenger Y63 Garage reviews: Nissan owners, Ras Al Khor",
@@ -102,5 +106,29 @@
  "xtreme-4x4-e1d0": {
   "answer": "Xtreme 4x4 in Umm Ramool works on Jeeps: {m:Jeep} of the {reviews} Google reviews we read mention one, with praise for knowledgeable staff, fast turnaround and fair prices. It doesn't publish service prices; checked 8 November 2026.",
   "description": "Xtreme 4x4 in Umm Ramool works on Jeeps, with Google reviews praising knowledgeable staff, fast turnaround and fair prices."
+ },
+ "cardio-auto-5775": {
+  "answer": "Cardio Auto in Ras Al Khor works on premium makes including Audi, BMW, Land Rover and Nissan, and the {reviews} Google reviews we read praise its honesty, fast turnaround and clear explanations. Its price list has a minor service at AED 189 and a major at AED 1,775, both including VAT; checked 11 November 2026.",
+  "description": "Cardio Auto in Ras Al Khor: premium-car garage praised for honesty and fast turnaround. Minor service AED 189 incl. VAT on its price list."
+ },
+ "rover-auto-centre-llc-9bc1": {
+  "answer": "Rover Auto Centre in Al Quoz Industrial 4 is a Land Rover garage: {m:Land Rover} of the {reviews} Google reviews we read mention a Land Rover, with praise for fast turnaround, knowledgeable staff and good communication. It doesn't publish service prices; checked 6 November 2026.",
+  "description": "Rover Auto Centre in Al Quoz Industrial 4: Land Rover garage, with reviews praising fast turnaround, knowledgeable staff and communication."
+ },
+ "al-maraghi-mercedes-service-center-c49b": {
+  "answer": "Al Maraghi Mercedes Service Center (also listed as Al Maraghi Auto Repairs) in Al Quoz Industrial 2 works mainly on Mercedes-Benz: {m:Mercedes-Benz} of the {reviews} Google reviews we read mention one, with praise for knowledgeable staff, honesty and fast turnaround. It doesn't publish service prices; checked 6 November 2026.",
+  "description": "Al Maraghi Mercedes Service Center (Al Maraghi Auto Repairs), Al Quoz: Mercedes garage praised for knowledgeable staff, honesty and fast work."
+ },
+ "waseem-range-rover-specialist-af4a": {
+  "answer": "Waseem Range Rover Specialist in Al Quoz Industrial 4 works on Land Rover and Jaguar: {m:Land Rover} of the {reviews} Google reviews we read mention a Land Rover, and owners recommend it for the Range Rover in {reddit} Reddit discussions (2025–2026). It doesn't publish service prices; checked 8 November 2026.",
+  "description": "Waseem Range Rover Specialist in Al Quoz: Land Rover and Jaguar garage that owners recommend for the Range Rover, praised for honesty."
+ },
+ "ramy-automotive-dubai-eae1": {
+  "answer": "RAMY Automotive Dubai in Al Quoz Industrial Area 3 is a Jeep garage: {m:Jeep} of the {reviews} Google reviews we read mention a Jeep, mostly the Wrangler, with praise for knowledgeable staff, honesty and fast turnaround. It doesn't publish service prices; checked 6 November 2026.",
+  "description": "RAMY Automotive Dubai, Al Quoz Industrial Area 3: Jeep garage, mostly Wrangler in its reviews, praised for knowledgeable staff and honesty."
+ },
+ "bi-salam-autotech-d2af": {
+  "answer": "Bi Salam Autotech in Al Quoz Industrial 1 is a general garage whose {reviews} Google reviews we read praise honesty, fast turnaround and fair prices. Its website lists an oil service at AED 249, a minor service at AED 599 and a major at AED 1,199 (VAT not stated); checked 16 November 2026.",
+  "description": "Bi Salam Autotech in Al Quoz: reviews praise honesty and fair prices. Website lists a minor service at AED 599 (VAT not stated)."
  }
 }
