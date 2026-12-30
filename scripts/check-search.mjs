@@ -8,7 +8,7 @@ const IDX = JSON.parse(fs.readFileSync("dist/search-index.json", "utf8"));
 const { find, searchCars } = makeSearch(DATA, () => IDX);
 const key = (x) => (!x ? "none" : x.type === "problem" ? x.slug : x.type === "car" ? [x.make, x.model].filter(Boolean).join(" ") : x.type);
 const FIRST = {
-  "ac-not-cold": ["ac", "a/c", "AC", "a.c. not cold", "ac not cold", "air con not working", "my car ac is not working", "car ac blowing hot air", "aircon"],
+  "ac-not-cold": ["ac weak in the morning", "my ac is weak", "ac", "a/c", "AC", "a.c. not cold", "ac not cold", "air con not working", "my car ac is not working", "car ac blowing hot air", "aircon"],
   "noise-over-bumps": ["my car is making a weird sound", "engine sound loud", "clicking noise when turning", "my car makes a noise", "car making noise", "noise", "knocking sound", "clunk over bumps", "suspension"],
   "brakes-noise": ["my brakes feel soft", "there's a squeal when I turn", "brakes squeaking", "brake noise", "noise when braking", "brakes"],
   "wont-start": ["car won't turn on", "car not starting in the morning", "my car stalls", "my car battery keeps dying", "my car wont start", "car won't start", "car broke down", "battery dead", "car dead", "car wont go", "battery"],
