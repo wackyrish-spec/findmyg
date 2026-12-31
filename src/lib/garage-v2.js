@@ -1,6 +1,6 @@
 // Garage page v2 (Daniel's spec 28 Dec, Yuki's mock round 3, leadership 29 Dec): the first phone screen answers
 // "is it any good, and for which cars?" Every line here is computed from evidence the page shows; empty blocks are hidden.
-import { slugify, normPrices, recommendCount, GARAGES, splitBrand, cardWhy, sourceKind, structLine, specFor } from "./data.js";
+import { slugify, normPrices, recommendCount, GARAGES, OUR_MARQUES, splitBrand, cardWhy, sourceKind, structLine, specFor } from "./data.js";
 import { isIndexableUrl } from "./indexable.js";
 
 export const PRAISE_V2 = { honest: "Honest", knows_its_stuff: "Knows its stuff", fast: "Fast", fair_price: "Fair price", explains: "Explains the work", communicates: "Keeps you updated" };
@@ -77,7 +77,7 @@ export function garageV2(g) {
   const raw = pe.length ? pe.reduce((a, b) => (b.aed_low < a.aed_low ? b : a)) : null;
   // Shown including VAT, like every price on the site (normPrices adds 5% to rows that exclude it).
   const n = raw ? normPrices([raw])[0] : null;
-  const price = n ? { job: JOB_V2[raw.job] || raw.job, aed: n.low, from: n.from || /from/i.test(raw.note || ""), vat: n.vatNote ? "incl. VAT" : "VAT not stated", model: raw.model || make || "", when: dayMon(raw.as_of || raw.date || raw.last_checked) } : null;
+  const price = n ? { job: JOB_V2[raw.job] || raw.job, aed: n.low, from: n.from || /from/i.test(raw.note || ""), vat: n.vatNote ? "incl. VAT" : "VAT not stated", model: raw.model || make || "", when: dayMon(raw.last_checked || raw.as_of || raw.date) } : null;
   return { em, sp, pos, ev, ment, mks: make ? mks : [], allm, make, npos, who, whoc, latest: yrs.length ? Math.max(...yrs) : null, chips, praise, read: rt.reviews_read || 0, price };
 }
 
@@ -101,7 +101,7 @@ export function priceRows(list) {
     if (seen.has(k)) continue;
     seen.add(k);
     rows.push({ key: p.job || "", job: JOB_V2[p.job] || n.item || p.job, model: p.model || "", aed: n.low === n.high ? n.low.toLocaleString("en-US") : `${n.low.toLocaleString("en-US")}–${n.high.toLocaleString("en-US")}`,
-      vat: n.vatNote ? "incl." : "not stated", when: dayMon(p.as_of || p.date || p.last_checked), owner: n.owner });
+      vat: n.vatNote ? "incl." : "not stated", when: dayMon(p.last_checked || p.as_of || p.date), owner: n.owner });
   }
   return rows;
 }
@@ -141,7 +141,7 @@ const POOL = new Map();
 function pool(make) {
   if (!POOL.has(make)) {
     const base = make ? splitBrand(GARAGES, make).ranked : GARAGES.filter((g) => !g.isDealer && !g.outsideDubai && g.contactable && g.hasEvidence);
-    POOL.set(make, base.filter((g) => Number(g.google?.rating) >= 4).map((g) => ({ g, w: cardWhy(g, make || undefined) })).filter((x) => x.w.badge >= (make ? 2 : 3)));
+    POOL.set(make, base.filter((g) => Number(g.google?.rating) >= 4).map((g) => ({ g, w: cardWhy(g, make || undefined) })).filter((x) => x.w.badge >= (make ? 2 : 3) && OUR_MARQUES.includes(x.w.mk)));
   }
   return POOL.get(make);
 }
@@ -150,7 +150,7 @@ const near = (x) => (x.w.badge >= 3 && x.d != null && x.d <= 10 ? 1 : 0);
 const shortName = (n) => { const c = String(n).split(/\s*\(|\s+[-|–]\s+/)[0].trim(); return c.length >= 4 ? c : n; };
 export function similar(g, make) {
   const list = pool(make || "").filter((x) => x.g.slug !== g.slug).map((x) => ({ ...x, d: km(g, x.g) }))
-    .filter((x) => (x.d == null ? !!make && !g.lat : x.d <= 15))
+    .filter((x) => (x.d == null ? !!make && !g.lat : x.d <= (make ? 15 : 5)))
     .sort((a, b) => near(b) - near(a) || (a.d ?? 1e9) - (b.d ?? 1e9)).slice(0, 3).sort((a, b) => (a.d ?? 1e9) - (b.d ?? 1e9));
   return list.map(({ g: o, w, d }) => ({ slug: o.slug, name: shortName(o.name), area: o.area || "", rating: Number(o.google?.rating) || 0, count: Number(o.google?.count) || 0,
     why: w.threads >= 2 ? `Recommended for ${w.mk} by owners in ${sourceKind((o.community_mentions?.sources || []).filter((x) => x.url && x.sentiment === "positive" && !/facebook/i.test(x.type || "")))}` : structLine(o, specFor(o, w.mk)) || w.why,
@@ -174,4 +174,4 @@ export function phoneText(p) {
 // the numbers give "quantitative value", so they lead.
 export const PRAISE_NOUN = { honest: "honesty", knows_its_stuff: "knowledge", fast: "quick work", fair_price: "fair prices", explains: "clear explanations", communicates: "good communication" };
 export const andList = (l) => (l.length > 1 ? `${l.slice(0, -1).join(", ")} and ${l.at(-1)}` : l[0] || "");
-export const praiseRows = (praise) => praise.map(([k, c]) => ({ n: c, t: `${c === 1 ? "praises" : "praise"} its ${PRAISE_NOUN[k]}` }));
+export const praiseRows = (praise) => praise.map(([k, c]) => ({ n: c, t: PRAISE_NOUN[k] }));
