@@ -300,9 +300,8 @@ const v2make = g.isDealer ? "" : V.make, v2makeHref = v2make ? carHref(V.em, v2m
           {thinEv && <p class="v2thin">We have little owner evidence on this garage yet.{(g.services || []).length > 0 && ` Its listing says it does ${andList(g.services.map((x) => x.replace(/^[A-Z](?=[a-z])/, (c) => c.toLowerCase())))}.`}</p>}
         </div>}
         {v2chips.length > 0 && <div class="v2q"><h2>Which cars do they bring?</h2>
-          <div class="v2chips">{[...v2chips].sort((x, y) => y.n - x.n).slice(0, 3).map((c) => c.href ? <a class="v2chip" href={c.href}>{c.label} <b>{c.n} {c.n === 1 ? "mention" : "mentions"}</b></a> : <span class="v2chip">{c.label} <b>{c.n} {c.n === 1 ? "mention" : "mentions"}</b></span>)}</div>
-          <small class="muted">{v2carsNote ? `${v2carsNote.replace("reviews we read mention", "Google reviews we read mention")}. Mentions include owner discussions.` : "Mentions in the reviews we read and in owner discussions."}</small>
-          {evidenced && <p class="v2mine setlink">Drive something else? <button type="button" data-setcar>Check your car</button></p>}
+          <div class="v2chips">{[...v2chips].sort((x, y) => y.n - x.n).slice(0, 3).map((c) => c.href ? <a class="v2chip" href={c.href} title="Mentions in the reviews we read and in owner discussions">{c.label} <b>{c.n} {c.n === 1 ? "mention" : "mentions"}</b></a> : <span class="v2chip" title="Mentions in the reviews we read and in owner discussions">{c.label} <b>{c.n} {c.n === 1 ? "mention" : "mentions"}</b></span>)}</div>
+          <small class="muted">{v2carsNote ? `${v2carsNote}.` : "Mentions in the reviews we read and in owner discussions."}</small>
         </div>}
         {V.praise.length > 0 && <div class="v2q"><h2>What do they like about it?</h2>
           <ul class="v2praise3">{v2pr.map((x) => <li><b>{x.n} <small>{x.n === 1 ? "review" : "reviews"}</small></b><span>{x.t}</span></li>)}</ul>
@@ -318,6 +317,7 @@ const v2make = g.isDealer ? "" : V.make, v2makeHref = v2make ? carHref(V.em, v2m
         {!v2hasPrice && !v2range && !g.isDealer && evidenced && <div class="v2q"><h2>What does a service cost?</h2>
           <p>{v2prices.length > 0 ? <>See <a href="#prices">its prices</a>.</> : "We haven't found service prices for this garage."} Got a quote? <a href="/check-a-quote/">Compare it</a></p>
         </div>}
+        {evidenced && v2chips.length > 0 && <p class="v2mine setlink">Drive something else? <button type="button" data-setcar>Check your car</button></p>}
       </div>}
       <div class="gacts v2acts">
         {g.phone && <a class="btn primary" href={`tel:${g.phone.replace(/\s/g, "")}`} data-track="call"><Icon name="phone" />Call</a>}
