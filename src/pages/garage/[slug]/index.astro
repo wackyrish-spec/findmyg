@@ -8,7 +8,7 @@ import GSEO from "../../../content/garage-seo.json";
 import { SITE } from "../../../lib/site.js";
 import { isIndexableUrl } from "../../../lib/indexable.js";
 import { garageV2, alsoListed, carHref, countLabel, priceRows, PRAISE_V2, cleanUrl, domainOf, priceGroups, similar, quoteSays, phoneText, praiseRows, andList } from "../../../lib/garage-v2.js";
-import { foundingModel, communityThreads, sourceKind, groupReports, ALL_GARAGES, garageIndexable, slugify, DATA_UPDATED, benchmarks, BENCH_SRC, aedRange, structLine, stripAside, fillAnswer, recommendCount } from "../../../lib/data.js";
+import { foundingModel, communityThreads, sourceKind, groupReports, ALL_GARAGES, garageIndexable, slugify, DATA_UPDATED, benchmarks, BENCH_SRC, priceRange, PROBLEMS, aedRange, structLine, stripAside, fillAnswer, recommendCount } from "../../../lib/data.js";
 export function getStaticPaths() {
   return ALL_GARAGES.map((g) => ({ params: { slug: g.slug }, props: { g } }));
 }
@@ -222,23 +222,27 @@ const v2mono = (g.name.match(/[A-Za-z0-9]/) || ["G"])[0].toUpperCase();
 const v2also = alsoListed(g);
 const v2place = `${(g.area || "Dubai").replace(/,\s*Sharjah$/i, "")}${g.sharjah ? " · Sharjah" : ""}`;
 const v2allmLine = !g.isDealer && V.allm && !!V.make;
+// Many-makes garages also say which make their reviews name most, when 10+ and a fifth of the reviews read do (Arjun 31 Dec).
+const v2often = !g.isDealer && !V.make ? [...realSpecs].filter((x) => /reviews/.test(x.basis || "") && (x.mentions || 0) >= 10 && x.mentions * 5 >= (g.reviews_analysed || Infinity)).sort((a, b) => b.mentions - a.mentions)[0] : null;
+const thinEv = !g.isDealer && V.npos === 0 && V.read < 20 && !V.make && V.praise.length === 0;
 const v2ident = g.isDealer ? `${[].concat(g.dealer_for || []).join(", ") || "Main"} main dealer`
   : V.allm && V.make ? `${V.make}${V.who && V.who !== V.make && V.ev[V.who] === undefined && V.pos.some((s) => (s.makes || []).includes(V.make) && (s.models || []).includes(V.who)) ? ` ${V.who}` : ""} specialist`
-  : V.make ? `Independent ${V.mks.join(" and ")} specialist` : "Works on many makes";
+  : V.make ? `Independent ${V.mks.join(" and ")} specialist` : `Works on many makes${v2often ? `, ${v2often.make} most often` : ""}`;
 const v2verdict = !g.isDealer && (V.npos > 0 || !!g.google?.rating) || (g.isDealer && !!g.google?.rating);
 // Make chips only for a named make the chips or verdict don't already cover (round 3).
 const v2mk = g.isDealer ? [] : V.mks.filter((m) => m !== V.who && !V.chips.some((c) => c.make === m) && (V.ment[m] || 0) + (V.ev[m] || 0) >= 2)
   .map((m) => ({ label: m, n: (V.ment[m] || 0) + (V.ev[m] || 0), href: carHref(V.em, m) }));
 const v2chips = g.isDealer ? [] : [...V.chips.map((c) => ({ label: c.model.startsWith(c.make) || /^range rover/i.test(c.model) ? c.model : `${SHORT[c.make] || c.make} ${c.model}`, n: c.r + c.t, href: carHref(V.em, c.make, c.model) })), ...v2mk];
 const v2threads = g.isDealer ? [] : communityThreads(g).map((t) => ({ ...t,
-  tag: [t.titled ? t.place : "", t.titled ? t.year : "", t.models.join(", ")].filter(Boolean).join(" · "),
+  tag: [t.titled ? t.place : "", t.titled ? t.year : "", t.pos ? t.models.join(", ") : ""].filter(Boolean).join(" · "),
   // Quotes: Reddit or forum only, never a certification or warranty claim (legal/quoting-google-and-reddit.md).
   q: t.quote && /reddit|forum/.test(t.type || "reddit") && !/certif|authori[sz]ed|official|warranty|recall/i.test(t.quote) && quoteSays(t.quote, g.name) ? t.quote : "" }));
 // Second look 31 Dec: the discussions that recommend it stand apart from the ones that only name it, so the list adds up to the verdict.
 const v2rec = v2threads.filter((t) => t.pos), v2men = v2threads.filter((t) => !t.pos);
 const v2split = (l) => ({ now: l.filter((t) => !t.year || t.year >= 2021), old: l.filter((t) => t.year && t.year < 2021) });
 const v2recNow = v2split(v2rec).now.length;
-const v2lists = [{ h: v2rec.length ? (v2recNow ? `${v2recNow} ${v2recNow === 1 ? "discussion recommends" : "discussions recommend"} this garage` : "Older discussions that recommend it") : "", ...v2split(v2rec) }, { h: v2men.length ? `${v2men.length} ${v2rec.length ? "more" : v2men.length === 1 ? "discussion" : "discussions"} ${v2men.length === 1 ? "mentions it" : "mention it"}` : "", ...v2split(v2men) }].filter((x) => x.h);
+const v2menNow = v2split(v2men).now.length;
+const v2lists = [{ h: v2rec.length ? (v2recNow ? `${v2recNow} ${v2recNow === 1 ? "discussion recommends" : "discussions recommend"} this garage` : "Older discussions that recommend it") : "", ...v2split(v2rec) }, { h: v2men.length ? (v2menNow ? `${v2menNow} ${v2rec.length ? "more" : v2menNow === 1 ? "discussion" : "discussions"} ${v2menNow === 1 ? "mentions it" : "mention it"}` : "Older discussions that mention it") : "", ...v2split(v2men) }].filter((x) => x.h);
 const oldLabel = (l) => { const y = l.map((t) => t.year), a = Math.min(...y), b = Math.max(...y); return `${l.length} older (${a === b ? a : `${a} to ${b}`})`; };
 const v2prices = (g.hasEvidence || g.ownerCount > 0 || g.isDealer) ? priceRows(g.price_examples) : [];
 // The first screen as questions with full-sentence answers (Rishal 31 Dec: the numbers gave no context).
@@ -246,12 +250,21 @@ const v2pr = praiseRows(V.praise);
 const v2src = sourceKind(communityThreads(g).filter((t) => t.pos)).replace(/discussions$/, V.npos === 1 ? "discussion" : "discussions");
 const v2whoM = V.who && (V.pos.some((s) => (s.models || []).includes(V.who)) || (V.ment[V.who] === undefined && V.ev[V.who] === undefined)) ? `the ${V.who}` : V.who;
 // Yuki 31 Dec: the make caption only when every chip is that make; mixed makes get the generic line.
-const v2carsNote = !V.allm && realSpecs[0] && V.make === realSpecs[0].make && V.chips.every((c) => c.make === V.make) && /reviews/.test(realSpecs[0].basis || "") ? structLine(g, realSpecs[0]) : "";
+const v2carsNote = !V.allm && realSpecs[0] && V.make === realSpecs[0].make && V.chips.every((c) => c.make === V.make) && /reviews/.test(realSpecs[0].basis || "") ? structLine(g, realSpecs[0]) : v2often ? structLine(g, v2often) : "";
 const v2pg = priceGroups(v2prices);
 const one = (k) => { const v = [...new Set(v2prices.map((p) => p[k]))]; return v.length === 1 ? v[0] : ""; };
 const v2when = one("when"), v2vat = one("vat");
 const v2noModels = v2prices.length > 0 && v2prices.every((p) => !p.model);
-const simMake = g.isDealer ? [].concat(g.dealer_for || [])[0] || "" : V.make || "";
+const simMake = g.isDealer ? [].concat(g.dealer_for || [])[0] || "" : V.make || v2often?.make || "";
+// Cost on every garage we can answer it for (Daniel 31 Dec): its own price, else what other independents publish for the make.
+const v2costMake = g.isDealer ? "" : V.make || v2often?.make || "";
+const v2hasPrice = !!(V.price && V.price.model && v2prices.length > 0);
+const v2range = !v2hasPrice && v2costMake ? priceRange(v2costMake) : null;
+const v2costUrl = `/dubai/${slugify(v2costMake)}/service-cost/`;
+// Jobs named in 2+ of the reviews read, for visitors who arrive with a problem (Daniel 31 Dec).
+const JOB_WORD = { ac: "AC", warning_light: "Warning lights", gearbox: "Gearbox", suspension: "Suspension", battery: "Battery", overheating: "Overheating", brakes: "Brakes", oil_leak: "Oil leaks", steering: "Steering", service: "Servicing", bodywork: "Bodywork and paint", pre_purchase: "Pre-purchase checks" };
+const v2jobs = g.isDealer ? [] : PROBLEMS.map((p) => ({ name: JOB_WORD[p.key], n: Number(g.problem_counts?.counts?.[p.key]) || 0, href: isIndexableUrl(`/dubai/problem/${p.slug}/`) ? `/dubai/problem/${p.slug}/` : "" }))
+  .filter((j) => j.name && j.n >= 2).sort((a, b) => b.n - a.n).slice(0, 3);
 const v2sim = similar(g, simMake);
 const simShort = SHORT[simMake] || simMake;
 const v2make = g.isDealer ? "" : V.make, v2makeHref = v2make ? carHref(V.em, v2make) : "";
@@ -264,7 +277,7 @@ const v2make = g.isDealer ? "" : V.make, v2makeHref = v2make ? carHref(V.em, v2m
   ogImage={`/og/garage/${g.slug}.png`}
   crumbs={[{ name: "Dubai", url: "/dubai/" }, ...(v2make && v2makeHref ? [{ name: v2make, url: v2makeHref }] : []), { name: g.name }]}
 >
-  <div class="wrap" data-garage-page={g.slug} data-specs={evidenced ? JSON.stringify(g.specs.map((s) => [s.make, s.models, s.conf, s.cardEvidence])) : "[]"}>
+  <div class="wrap" data-garage-page={g.slug} data-specs={evidenced ? JSON.stringify(g.specs.map((s) => [s.make, s.models, s.conf, structLine(g, s)])) : "[]"}>
     <section class="v2top">
       <div class="v2id"><span class="v2mono" aria-hidden="true">{v2mono}</span><div>
         <h1>{g.name}</h1>
@@ -277,31 +290,42 @@ const v2make = g.isDealer ? "" : V.make, v2makeHref = v2make ? carHref(V.em, v2m
         {v2verdict && <div class="v2q lead"><h2>{V.npos ? "Do owners recommend it?" : "How is it rated?"}</h2>
           <ul class="v2nums">
             {V.npos > 0 && <li><b>{V.npos}</b><span>{v2src} {V.npos === 1 ? "recommends" : "recommend"} it{V.latest && ` (${V.npos === 1 ? "" : "latest "}${V.latest})`}{V.who && V.whoc < V.npos ? <>, {V.whoc} of them for {v2whoM}</> : V.who ? <>, {V.npos === 1 ? "" : V.npos === 2 ? "both " : "all "}for {v2whoM}</> : ""}. <a href="#evidence">Read {V.npos === 1 ? "it" : "them"}</a></span></li>}
-            {g.google?.rating && <li><b>{Number(g.google.rating).toFixed(1)}</b><span><Icon name="star" />out of 5, from {(g.google.count || 0).toLocaleString("en-US")} Google {g.google.count === 1 ? "review" : "reviews"}.{V.npos === 0 && <> <a href="#evidence">How we know</a></>}</span></li>}
+            {g.google?.rating && <li><b><Icon name="star" />{Number(g.google.rating).toFixed(1)}</b><span>out of 5, from {(g.google.count || 0).toLocaleString("en-US")} Google {g.google.count === 1 ? "review" : "reviews"}.{V.npos === 0 && <> <a href="#evidence">How we know</a></>}</span></li>}
           </ul>
+          {evidenced && <div class="v2match" id="matchPanel" aria-live="polite" hidden></div>}
+          {thinEv && <p class="v2thin">We have little owner evidence on this garage yet.{(g.services || []).length > 0 && ` Its listing says it does ${andList(g.services.map((x) => x.replace(/^[A-Z](?=[a-z])/, (c) => c.toLowerCase())))}.`}</p>}
         </div>}
         {V.praise.length > 0 && <div class="v2q"><h2>What do they like about it?</h2>
-          {V.read > 0 && <small class="muted">Of the {V.read} Google reviews we read:</small>}
-          <ul class="v2nums">{v2pr.map((x) => <li><b>{x.n}</b><span>{x.t}</span></li>)}</ul>
+          <ul class="v2praise3">{v2pr.map((x) => <li><b>{x.n} <small>{x.n === 1 ? "review" : "reviews"}</small></b><span>{x.t}</span></li>)}</ul>
+          {V.read > 0 && <small class="muted">Out of the {V.read} Google reviews we read.</small>}
         </div>}
-        {v2chips.length > 0 && <div class="v2q"><h2>Which cars do they bring?</h2>
-          <small class="muted">{v2carsNote ? `${v2carsNote.replace("reviews we read mention", "Google reviews we read mention")}${V.chips.length ? ". By car, with owner discussions added:" : "."}` : "Times each car is named in the reviews we read and owner discussions:"}</small>
-          <ul class="v2nums v2cars">{v2chips.map((c) => <li><b>{c.n}</b>{c.href ? <a href={c.href}>{c.label}</a> : <span>{c.label}</span>}</li>)}</ul>
-        </div>}
-        {V.price && V.price.model && v2prices.length > 0 && <div class="v2q"><h2>What does a service cost?</h2>
+        {v2hasPrice ? <div class="v2q"><h2>What does a service cost?</h2>
           <p>{V.price.job} {V.price.from ? "starts at" : "is"} <b>AED {V.price.aed.toLocaleString("en-US")}</b> for {andList(V.price.model.split(" / "))}. <a href="#prices">All prices</a></p>
           <small class="muted">{V.price.vat === "incl. VAT" ? "Including VAT" : "The source doesn't say if VAT is included"}{V.price.when && `, checked ${V.price.when}`}.</small>
+        </div> : v2range && <div class="v2q"><h2>What does a service cost?</h2>
+          <p>{v2prices.length > 0 ? <>See <a href="#prices">its prices</a>. </> : "We haven't found service prices for this garage. "}Other independents charge <b>{aedRange(v2range.lo, v2range.hi)}</b> for a {SHORT[v2costMake] || v2costMake} {v2range.job}.</p>
+          <small class="muted">From {v2range.n} published prices. {isIndexableUrl(v2costUrl) && <a href={v2costUrl}>{SHORT[v2costMake] || v2costMake} costs</a>} <a href="/check-a-quote/">Check a quote</a></small>
+        </div>}
+        {!v2hasPrice && !v2range && !g.isDealer && evidenced && <div class="v2q"><h2>What does a service cost?</h2>
+          <p>{v2prices.length > 0 ? <>See <a href="#prices">its prices</a>.</> : "We haven't found service prices for this garage."} Got a quote? <a href="/check-a-quote/">Compare it</a></p>
+        </div>}
+        {v2chips.length > 0 && <div class="v2q"><h2>Which cars do they bring?</h2>
+          <ul class="v2rows">{[...v2chips].sort((x, y) => y.n - x.n).map((c) => <li>{c.href ? <a href={c.href}>{c.label}</a> : <span>{c.label}</span>}<small>{c.n} {c.n === 1 ? "mention" : "mentions"}</small></li>)}</ul>
+          <small class="muted">{v2carsNote ? `${v2carsNote.replace("reviews we read mention", "Google reviews we read mention")}. Mentions include owner discussions.` : "Mentions in the reviews we read and in owner discussions."}</small>
+          {evidenced && <p class="v2mine setlink">Drive something else? <button type="button" data-setcar>Check your car</button></p>}
+        </div>}
+        {v2jobs.length > 0 && <div class="v2q"><h2>What work do owners mention?</h2>
+          <ul class="v2rows">{v2jobs.map((j) => <li>{j.href ? <a href={j.href}>{j.name}</a> : <span>{j.name}</span>}<small>{j.n} reviews</small></li>)}</ul>
         </div>}
       </div>}
       <div class="gacts v2acts">
         {g.phone && <a class="btn primary" href={`tel:${g.phone.replace(/\s/g, "")}`} data-track="call"><Icon name="phone" />Call</a>}
         <a class="btn" href={maps} target="_blank" rel="noopener" data-track="directions"><Icon name="nav" />Directions</a>
-        {g.waNumber && <button class="btn wa" type="button" data-wa={g.slug} data-wa-num={g.waNumber} data-name={g.name} title={g.waConfirmed ? undefined : "WhatsApp (number from the garage's listing)"}><Icon name="wa" />WhatsApp</button>}
+        {g.waNumber && <a class="btn wa" href={`https://wa.me/${g.waNumber}`} target="_blank" rel="noopener" data-wa={g.slug} data-wa-num={g.waNumber} data-name={g.name} title={g.waConfirmed ? undefined : "WhatsApp (number from the garage's listing)"}><Icon name="wa" />WhatsApp</a>}
       </div>
       {g.closed && <p class="note">{/TEMPORAR/i.test(g.business_status || "") ? "Temporarily closed, according to its Google listing. Call before you go." : "This garage is marked as closed."}</p>}
     </section>
 
-    {evidenced && <section class="card panel matchpanel" id="matchPanel" hidden></section>}
 
     <div class="v2body">
       <div class="v2main">
@@ -428,6 +452,6 @@ const v2make = g.isDealer ? "" : V.make, v2makeHref = v2make ? carHref(V.em, v2m
   <div class="stickybar" id="sticky">
     {g.phone && <a class="btn primary" href={`tel:${g.phone.replace(/\s/g, "")}`} data-track="call"><Icon name="phone" />Call</a>}
     <a class="btn" href={maps} target="_blank" rel="noopener" data-track="directions"><Icon name="nav" />Directions</a>
-    {g.waNumber && <button class="btn wa" type="button" data-wa={g.slug} data-wa-num={g.waNumber} data-name={g.name} title={g.waConfirmed ? undefined : "WhatsApp (number from the garage's listing)"}><Icon name="wa" />WhatsApp</button>}
+    {g.waNumber && <a class="btn wa" href={`https://wa.me/${g.waNumber}`} target="_blank" rel="noopener" data-wa={g.slug} data-wa-num={g.waNumber} data-name={g.name} title={g.waConfirmed ? undefined : "WhatsApp (number from the garage's listing)"}><Icon name="wa" />WhatsApp</a>}
   </div>
 </Base>

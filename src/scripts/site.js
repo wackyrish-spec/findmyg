@@ -224,11 +224,9 @@ function matchPanel() {
   $$(".setlink").forEach((e) => (e.hidden = !!car));
   if (!car) { panel.hidden = true; panel.innerHTML = ""; return; }
   const m = matchFor(specs, car);
-  panel.classList.add("matchpanel");
   panel.hidden = false;
-  panel.innerHTML = `<h2>Match for your ${esc(carShort(car))}</h2>
-    <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center">${matchHTML(m)}<span class="evid">${esc(m.ev || `No reviews we've read mention ${car.make} here.`)}</span></div>
-    <p class="muted" style="font-size:13px;margin:10px 0 0">Not your car? <button class="btn sm" type="button" data-setcar>Change car</button></p>`;
+  panel.innerHTML = `<span><b>For your ${esc(carShort(car))}:</b> ${m.l ? matchHTML(m) : "no owner evidence yet"}</span>
+    ${m.ev ? `<small class="muted">${esc(m.ev)}.</small>` : ""}<button type="button" data-setcar>Change car</button>`;
 }
 
 function applyCar(announce) { paintCar(); rerank(announce); matchPanel(); }
@@ -245,7 +243,7 @@ function waDialog(btn) {
     <a class="btn wa" id="waGo" target="_blank" rel="noopener">Open WhatsApp</a></div>`);
   const upd = () => {
     const note = $("#waNote").value.trim();
-    const m = `Hi, found you on KnowsMyCar. I have ${car ? "a " + carLabel(car) : "a car"}, looking for: ${$("#waJob").value.toLowerCase()}.${note ? " " + note : ""} Can you quote?`;
+    const m = `Hi, found you on KnowsMyCar. ${car ? `I have a ${carLabel(car)} and need: ` : "I need: "}${$("#waJob").value.toLowerCase()}.${note ? " " + note : ""} Can you quote?`;
     $("#waMsg").textContent = m;
     $("#waGo").href = `https://wa.me/${num}?text=${encodeURIComponent(m)}`;
   };
@@ -292,7 +290,7 @@ document.addEventListener("click", (e) => {
   const t = e.target.closest("[data-setcar],#mycarBtn,[data-wa],[data-track],[data-try]");
   if (!t) return;
   if (t.matches("[data-setcar],#mycarBtn")) carDialog();
-  else if (t.dataset.wa) { cta("whatsapp_open", t, t.dataset.wa); waDialog(t); }
+  else if (t.dataset.wa) { e.preventDefault(); cta("whatsapp_open", t, t.dataset.wa); waDialog(t); }
   else if (t.dataset.track) {
     const slug = t.dataset.slug || t.closest("[data-garage]")?.dataset.garage || $("[data-garage-page]")?.dataset.garagePage;
     cta(t.dataset.track, t, slug);
