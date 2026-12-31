@@ -301,7 +301,7 @@ const v2make = g.isDealer ? "" : V.make, v2makeHref = v2make ? carHref(V.em, v2m
         </div>}
         {v2chips.length > 0 && <div class="v2q"><h2>Which cars do they bring?</h2>
           <div class="v2chips">{[...v2chips].sort((x, y) => y.n - x.n).slice(0, 3).map((c) => c.href ? <a class="v2chip" href={c.href} title="Mentions in the reviews we read and in owner discussions">{c.label} <b>{c.n} {c.n === 1 ? "mention" : "mentions"}</b></a> : <span class="v2chip" title="Mentions in the reviews we read and in owner discussions">{c.label} <b>{c.n} {c.n === 1 ? "mention" : "mentions"}</b></span>)}</div>
-          <small class="muted">{v2carsNote ? `${v2carsNote}.` : "Mentions in the reviews we read and in owner discussions."}</small>
+          <small class="muted">{v2carsNote ? `${v2carsNote}.` : "Mentions in reviews and owner discussions."}</small>
         </div>}
         {V.praise.length > 0 && <div class="v2q"><h2>What do they like about it?</h2>
           <ul class="v2praise3">{v2pr.map((x) => <li><b>{x.n} <small>{x.n === 1 ? "review" : "reviews"}</small></b><span>{x.t}</span></li>)}</ul>
@@ -336,6 +336,7 @@ const v2make = g.isDealer ? "" : V.make, v2makeHref = v2make ? carHref(V.em, v2m
 
       {v2threads.length > 0 ? (
         <section class="card panel" id="evidence"><h2>Owner discussions</h2>
+          {v2chips.length > 0 && <p class="sub">Car mentions count the reviews we read and owner discussions.</p>}
           {v2lists.map((l) => <div class="v2disc"><h3>{l.h}</h3>
             {l.now.length > 0 && <ul class="threads">{l.now.map((t) => <Thread t={t} />)}</ul>}
             {l.old.length > 0 && <details open={l.now.length === 0}><summary class="muted">{oldLabel(l.old)}</summary><ul class="threads">{l.old.map((t) => <Thread t={t} />)}</ul></details>}
@@ -345,6 +346,7 @@ const v2make = g.isDealer ? "" : V.make, v2makeHref = v2make ? carHref(V.em, v2m
         </section>
       ) : (
         <section class="card panel" id="evidence"><h2>How we know</h2>
+          {v2chips.length > 0 && <p class="sub">Car mentions count the reviews we read and owner discussions.</p>}
           <p class="sub">From {[V.read ? `the ${V.read} Google reviews we read (counts only, no review text)` : "", g.google?.rating ? `its Google rating${g.google.asOf ? ` as of ${fmtDay(g.google.asOf)}` : ""}` : ""].filter(Boolean).join(", ")}{(V.read || g.google?.rating) ? " and " : ""}the garage's own listing.</p>
           {g.google?.url && <a href={g.google.url} target="_blank" rel="noopener nofollow" style="font-weight:800;font-size:13px">Read on Google <Icon name="ext" /></a>}
           {!g.isDealer && <p class="grouptip"><a href={`/mention/${g.slug}/`}>Seen this garage recommended in a group? Tell us</a></p>}

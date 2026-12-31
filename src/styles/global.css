@@ -746,3 +746,4 @@ footer .flinks .linkbtn{color:inherit;font-size:inherit}
 
 /* Yuki 31 Dec: 24px+ tap height on small links */
 #prices > a[target], .checked a{display:inline-block;padding-block:3px}
+.v2qa > .v2mine{grid-column:1/-1;margin:0;padding:4px 16px 8px;font-size:13px}@media (width<=640px){.v2qa > .v2mine{padding:2px 14px 6px}}
