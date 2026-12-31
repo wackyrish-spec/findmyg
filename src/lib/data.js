@@ -644,7 +644,7 @@ export function topAreas(garages) {
   return top.length > 1 && top[1][1] >= 2 ? `${top[0][0]} and ${top[1][0]}` : top[0][0];
 }
 // Published independent price range for the commonest job with 3+ sourced prices (price-benchmarks.csv). Null if we lack it.
-export function priceFact(make, model) {
+export function priceRange(make, model) {
   const rows = PRICE_BENCH.filter((r) => r.make === make && r.business_type !== "dealer" && Number(r.aed_low) > 0
     && (!model || lc(r.model).includes(lc(model))) && !/labou?r only/i.test(Object.values(r).join(" ")));
   const by = {};
@@ -652,10 +652,14 @@ export function priceFact(make, model) {
   const best = Object.entries(by).filter(([, xs]) => xs.length >= 3).sort((a, b) => (b[0] === "minor_service") - (a[0] === "minor_service") || b[1].length - a[1].length)[0];
   if (!best) return null;
   const lo = Math.round(Math.min(...best[1].map((r) => Number(r.aed_low)))), hi = Math.round(Math.max(...best[1].map((r) => Number(r.aed_high) || Number(r.aed_low))));
-  const job = (JOB_NAME[best[0]] || best[0].replace(/_/g, " ")).toLowerCase();
+  return { lo, hi, n: best[1].length, key: best[0], job: (JOB_NAME[best[0]] || best[0].replace(/_/g, " ")).toLowerCase() };
+}
+export function priceFact(make, model) {
+  const p = priceRange(make, model);
+  if (!p) return null;
   const aed = (n) => `AED ${n.toLocaleString("en-US")}`;
-  return lo === hi ? `Independent garages publish ${aed(lo)} for a ${job} (${best[1].length} sourced prices).`
-    : `Published independent prices for a ${job} run from ${aed(lo)} to ${aed(hi)} (${best[1].length} sourced prices).`;
+  return p.lo === p.hi ? `Independent garages publish ${aed(p.lo)} for a ${p.job} (${p.n} sourced prices).`
+    : `Published independent prices for a ${p.job} run from ${aed(p.lo)} to ${aed(p.hi)} (${p.n} sourced prices).`;
 }
 export function brandAnswer(b, ranked, fact) {
   const n = ranked.length, areas = topAreas(ranked);
