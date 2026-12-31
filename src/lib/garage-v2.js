@@ -1,6 +1,6 @@
 // Garage page v2 (Daniel's spec 28 Dec, Yuki's mock round 3, leadership 29 Dec): the first phone screen answers
 // "is it any good, and for which cars?" Every line here is computed from evidence the page shows; empty blocks are hidden.
-import { slugify, normPrices, GARAGES, splitBrand, cardWhy, sourceKind, structLine, specFor } from "./data.js";
+import { slugify, normPrices, recommendCount, GARAGES, splitBrand, cardWhy, sourceKind, structLine, specFor } from "./data.js";
 import { isIndexableUrl } from "./indexable.js";
 
 export const PRAISE_V2 = { honest: "Honest", knows_its_stuff: "Knows its stuff", fast: "Fast", fair_price: "Fair price", explains: "Explains the work", communicates: "Keeps you updated" };
@@ -23,7 +23,8 @@ export function garageV2(g) {
   // Live evidence filters (round 2): specialties medium/high on reviews, community or founder; threads linked, positive, not Facebook.
   const sp = (g.specialties || []).filter((x) => ["high", "medium"].includes(x.confidence) && /reviews|community|founder/.test(x.basis || ""));
   const cm = g.community_mentions || {};
-  const pos = (cm.sources || []).filter((s) => s.sentiment === "positive" && s.url && !/facebook/i.test(s.type || ""));
+  // Owner evidence counts from 2021 on (Daniel 31 Dec); older threads stay listed under "older".
+  const pos = (cm.sources || []).filter((s) => s.sentiment === "positive" && s.url && !/facebook/i.test(s.type || "") && !(Number(s.year) > 0 && Number(s.year) < 2021));
   const ev = {}, ment = {};
   for (const s of pos) for (const x of s.makes || []) ev[x] = (ev[x] || 0) + 1;
   for (const s of sp) ment[s.make] = Math.max(ment[s.make] || 0, s.mentions || 0);
@@ -41,7 +42,7 @@ export function garageV2(g) {
       .sort((a, b) => ((ev[b] || 0) - (ev[a] || 0)) || ((ment[b] || 0) - (ment[a] || 0))).slice(0, 1);
   }
   const make = mks[0] || null;
-  const npos = pos.length;
+  const npos = recommendCount(g);
   // PR 56 rule: the lead model when it is in at least half the discussions (no tie), else the lead make at half, else nothing.
   let who = null, whoc = null;
   const pbm = cm.positive_by_model || {};
@@ -51,8 +52,13 @@ export function garageV2(g) {
     if (!who) {
       const k = Object.entries(ev).sort((a, b) => b[1] - a[1])[0];
       if (k && k[1] * 2 >= npos) [who, whoc] = k;
+      // Daniel 31 Dec (Titan): when those threads are all about one model, name the model ("1 for the Land Cruiser").
+      if (who) { const ms = new Set(pos.filter((x) => (x.makes || []).includes(who)).flatMap((x) => (x.models || []).length === 1 ? x.models : ["?"])); if (ms.size === 1 && !ms.has("?")) who = [...ms][0]; }
     }
   }
+  // Leadership 31 Dec: name a car only when 2+ discussions back it, or it is the only discussion.
+  if (whoc) whoc = Math.min(whoc, npos);
+  if (who && npos > 1 && whoc < 2) { who = null; whoc = null; }
   const yrs = pos.map((s) => Number(s.year)).filter(Boolean);
   // Model chips: review mentions plus positive threads, 2 or more, top 3.
   const rv = new Map(), th = new Map(), key = (a, b) => `${a}|${b}`;
@@ -164,11 +170,8 @@ export function phoneText(p) {
   return m ? `+971 ${m[1]} ${m[2]} ${m[3]}` : String(p || "");
 }
 
-// Praise in words (Rishal 31 Dec: "Honest 12, knows its stuff 11" is confusing): a sentence, then what the counts are.
+// Praise in words (Rishal 31 Dec: "Honest 12, knows its stuff 11" is confusing): each number sits in a sentence that says what it counts. Rishal, later that day:
+// the numbers give "quantitative value", so they lead.
 export const PRAISE_NOUN = { honest: "honesty", knows_its_stuff: "knowledge", fast: "quick work", fair_price: "fair prices", explains: "clear explanations", communicates: "good communication" };
 export const andList = (l) => (l.length > 1 ? `${l.slice(0, -1).join(", ")} and ${l.at(-1)}` : l[0] || "");
-export function praiseText(praise, read) {
-  const n = praise.map(([k]) => PRAISE_NOUN[k]);
-  const counts = praise.map(([k, c], i) => (i ? `${PRAISE_NOUN[k]} in ${c}` : `${PRAISE_NOUN[k]} came up in ${c}`));
-  return { nouns: n, note: read ? `We read ${read} of its Google reviews: ${andList(counts)}.` : "" };
-}
+export const praiseRows = (praise) => praise.map(([k, c]) => ({ n: c, t: `${c === 1 ? "praises" : "praise"} its ${PRAISE_NOUN[k]}` }));

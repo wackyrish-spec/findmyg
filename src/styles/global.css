@@ -714,3 +714,12 @@ footer .flinks .linkbtn{color:inherit;font-size:inherit}
 @media (width>640px){.v2q:nth-child(3){border-inline-start:1px solid var(--line)}}
 .v2body .revcta .ico{width:16px;height:16px;vertical-align:-3px;margin-inline-end:4px}
 .v2id>div{min-width:0}.v2top h1{overflow-wrap:anywhere}
+
+/* Numbers lead, each in a line that says what it counts (Rishal 31 Dec) */
+.v2nums{list-style:none;margin:4px 0 0;padding:0;display:flex;flex-direction:column;gap:4px}
+.v2nums li{display:grid;grid-template-columns:36px minmax(0,1fr);gap:8px;align-items:baseline;font-size:15px;line-height:1.4}
+.v2nums li>b{font:800 20px/1.2 var(--f-body);font-variant-numeric:tabular-nums}
+.v2q.lead .v2nums li{grid-template-columns:44px minmax(0,1fr)}.v2q.lead .v2nums li>b{font-size:26px}
+.v2q .v2chip b{font:600 12px var(--f-body);color:var(--muted)}
+.v2q .v2cars a{font-size:15px;padding:3px 0;white-space:normal;justify-self:start}
+.v2nums .ico{vertical-align:-1px}
