@@ -217,6 +217,8 @@ const kfItems = !evidenced || g.isDealer || !garageIndexable(g) ? [] : [
 const kfDate = g.checked_at || g.google?.asOf || DATA_UPDATED;
 // ---- Garage page v2 (Daniel's spec 28 Dec, Yuki's mock round 3, leadership 29 Dec) ----
 const V = garageV2(g);
+// "For your car" reason: our computed review line, else the 2021+ owner discussions for that make (never raw evidence text).
+const specEv = (s) => structLine(g, s) || (V.ev[s.make] ? `${V.ev[s.make]} owner ${V.ev[s.make] === 1 ? "discussion recommends" : "discussions recommend"} it for ${s.make}` : "");
 if (g.isDealer) V.npos = 0;
 const v2mono = (g.name.match(/[A-Za-z0-9]/) || ["G"])[0].toUpperCase();
 const v2also = alsoListed(g);
@@ -277,7 +279,7 @@ const v2make = g.isDealer ? "" : V.make, v2makeHref = v2make ? carHref(V.em, v2m
   ogImage={`/og/garage/${g.slug}.png`}
   crumbs={[{ name: "Dubai", url: "/dubai/" }, ...(v2make && v2makeHref ? [{ name: v2make, url: v2makeHref }] : []), { name: g.name }]}
 >
-  <div class="wrap" data-garage-page={g.slug} data-specs={evidenced ? JSON.stringify(g.specs.map((s) => [s.make, s.models, s.conf, structLine(g, s)])) : "[]"}>
+  <div class="wrap" data-garage-page={g.slug} data-specs={evidenced ? JSON.stringify(g.specs.map((s) => [s.make, s.models, s.conf, specEv(s)])) : "[]"}>
     <section class="v2top">
       <div class="v2id"><span class="v2mono" aria-hidden="true">{v2mono}</span><div>
         <h1>{g.name}</h1>
