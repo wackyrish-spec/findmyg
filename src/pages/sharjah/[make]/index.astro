@@ -2,6 +2,7 @@
 // Sharjah brand pages (Omar 10 Dec): only brands with 3+ evidenced Sharjah garages get a page; copy from Karim
 // (seo/sharjah/sharjah-brand-copy-2026-12-10.md). Each card carries its evidence and the year it was last seen.
 import ListPage from "../../../components/ListPage.astro";
+import PAGE_ANSWERS from "../../../content/page-answers.json";
 import { intro } from "../../../lib/data.js";
 import { SHARJAH_BRANDS, sharjahNote } from "../../../lib/sharjah.js";
 export function getStaticPaths() {
@@ -28,4 +29,5 @@ const notes = Object.fromEntries(x.garages.map((y) => [y.g.slug, sharjahNote(y.s
   noindex={!it}
   crumbs={[{ name: "Sharjah" }, { name: b.make }]}
   related={[{ name: `${b.make} garages in Dubai`, url: `/dubai/${b.slug}/` }]}
+  answerBox={PAGE_ANSWERS[`/sharjah/${b.slug}/`]}
 />

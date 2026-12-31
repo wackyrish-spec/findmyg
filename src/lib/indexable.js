@@ -10,8 +10,8 @@ const LASTMOD = new Map();
 export const lastmodFor = (p) => { indexableUrls(); return LASTMOD.get(p) || ""; };
 export function indexableUrls() {
   if (cache) return cache;
-  const urls = ["/", "/dubai/", "/how-it-works/", "/about/", "/review-guidelines/", "/right-of-reply/", "/privacy/", "/terms/"];
-  const STATIC = { "/how-it-works/": "src/pages/how-it-works.astro", "/about/": "src/pages/about.astro", "/review-guidelines/": "src/pages/review-guidelines.astro", "/right-of-reply/": "src/pages/right-of-reply.astro", "/privacy/": "src/pages/privacy.astro", "/terms/": "src/pages/terms.astro" };
+  const urls = ["/", "/dubai/", "/which-dubai-driver/", "/how-it-works/", "/about/", "/review-guidelines/", "/right-of-reply/", "/privacy/", "/terms/"];
+  const STATIC = { "/which-dubai-driver/": "src/lib/driver-quiz.js", "/how-it-works/": "src/pages/how-it-works.astro", "/about/": "src/pages/about.astro", "/review-guidelines/": "src/pages/review-guidelines.astro", "/right-of-reply/": "src/pages/right-of-reply.astro", "/privacy/": "src/pages/privacy.astro", "/terms/": "src/pages/terms.astro" };
   for (const p of urls) LASTMOD.set(p, STATIC[p] ? contentDate(STATIC[p]) : dataPageDate("src/content/intros.json"));
   BRANDS.forEach((b) => {
     if (isIndexable(`dubai/${b.slug}`, b.evidenceCount)) urls.push(`/dubai/${b.slug}/`);

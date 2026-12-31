@@ -627,3 +627,90 @@ footer .flinks .linkbtn{color:inherit;font-size:inherit}
 @media (max-width:599px){.sabox .sad{display:none}.sabox .sam{display:block}.sabox .samc{border:1px solid var(--line,#e5e5e5);border-radius:10px;padding:6px 10px;margin:0 0 6px;line-height:1.35}.sabox .samc b{display:block;font-size:14px}.sabox .samc span{display:inline-block;font-size:14px;margin-right:10px}}
 .costline{margin:12px 0 0;font-size:15px;line-height:1.5}
 .dlbtns{display:flex;flex-wrap:wrap;gap:8px}
+
+/* driver quiz (28 Dec 2026) */
+.dq{max-width:640px;padding-block:20px 56px}
+.dq [hidden]{display:none!important}
+.dq h1{font-size:clamp(42px,12vw,64px);line-height:1.08;text-transform:uppercase;font-weight:800}
+.dq h1 em{font-style:normal;background:var(--signal);color:var(--signal-ink);border-radius:10px;padding:0 .14em;white-space:nowrap}
+.dqq{border:0;margin:18px 0 8px;padding:0;display:grid;gap:10px}
+.dqq legend{font:800 30px/1.05 var(--f-display);margin-bottom:14px;padding:0}
+.dqq legend:focus{outline:none}
+.dqa{text-align:start;font:700 17px/1.3 var(--f-body);padding:16px;min-height:58px;border-radius:14px;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer;box-shadow:var(--shadow)}
+.dqa:hover,.dqa:active{border-color:var(--signal);background:var(--signal-soft)}
+.dqtypes{margin-top:44px}.dqtypes h2,.dqnext h2{font-size:26px;text-transform:uppercase}
+.dqtypes ul{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:12px}
+.dqtypes li a{display:block;font-weight:800}
+.dqcard{background:#14171C;color:#fff;border-radius:20px;padding:26px 22px;margin:6px 0 16px}
+.dqcard h1{color:var(--signal);line-height:.98}
+.dqcard .label{color:#C9CFD9;margin:0 0 10px}
+.dqcard p{margin:14px 0 0}
+.dqline{font:700 26px/1.1 var(--f-display)}
+.dqcar{border-top:1px solid #2C323C;padding-top:14px}
+.dqshare{display:grid;gap:10px}
+.btn.dqwide{width:100%;min-height:50px;font-size:16px}
+.dqagain{text-align:center;padding:10px;font-weight:700}
+.dqnext{margin-top:36px}
+.dqstrip{margin:18px 0 0;font-weight:700;font-size:15px}
+#dqr{padding-bottom:200px}
+.dqcard .dqlink a{color:var(--signal);font-weight:800}
+
+/* Garage page v2 (Yuki mock round 3, 29 Dec) */
+.v2top{padding:8px 0 20px;display:flex;flex-direction:column;gap:12px;border-bottom:1px solid var(--line);margin-bottom:20px}
+.v2id{display:flex;gap:12px;align-items:flex-start}
+.v2mono{flex:none;width:44px;height:44px;border-radius:12px;background:#14171c;border:2px solid var(--signal);color:var(--signal);font:800 22px/1 var(--f-display);display:grid;place-items:center;margin-top:2px}
+.v2top h1{font-family:var(--f-body);font-weight:800;letter-spacing:0;text-transform:uppercase;font-size:clamp(26px,5.4vw,44px);line-height:1.05}
+.v2also{margin:3px 0 0;color:var(--muted);font-size:12px}
+.v2where{margin:4px 0 0;color:var(--muted);font-size:13px;display:flex;flex-wrap:wrap;align-items:center;gap:4px}
+.v2where .ico{width:15px;height:15px}.v2kind{margin:2px 0 0;font-size:14px;font-weight:800}.v2body>*{min-width:0}.v2wa{margin:0;color:var(--muted);font-size:12px}@media (width>=900px){.v2wa{grid-column:2;grid-row:2;text-align:end;max-width:30ch;justify-self:end}}.v2body dl.facts{grid-template-columns:repeat(auto-fit,minmax(0,1fr))}.v2body dd{overflow-wrap:anywhere;min-width:0}.v2body dl.facts div{min-width:0}.v2body .threads li{display:block;overflow-wrap:anywhere}.v2body .threads q{display:block;margin-top:4px}
+.v2verdict{margin:0;font-size:16px;line-height:1.45;background:var(--signal-soft);border-inline-start:3px solid var(--signal);border-radius:0 10px 10px 0;padding:10px 12px}
+.v2verdict .ico{width:15px;height:15px;vertical-align:-2px;margin-inline-end:2px}.v2verdict a{font-weight:800;font-size:14px;white-space:nowrap}
+.v2hint{text-transform:none;letter-spacing:0;font-weight:600}.v2row{display:flex;flex-direction:column;gap:6px}
+.v2chips{display:flex;flex-wrap:wrap;gap:6px}
+.v2chip{font:700 13px/1 var(--f-body);color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:8px 11px;display:inline-flex;gap:6px;align-items:center;min-height:34px}
+.v2chip b{font:600 12px var(--f-body);color:var(--muted)}.v2chip:hover{border-color:var(--blue)}
+.v2praise,.v2price{margin:0;font-size:14px;font-weight:600}.v2praise b,.v2price b{font-variant-numeric:tabular-nums}
+.v2price a{font-weight:800;white-space:nowrap}
+.v2body{display:grid;grid-template-columns:1fr 1fr;gap:18px;padding-bottom:90px;align-items:start}
+.v2body .v2short{grid-column:1/-1}.v2short p{margin:0;max-width:70ch}
+.threads li small{display:inline}
+.v2pt th:nth-child(2),.v2pt td:nth-child(2){width:auto}.v2pt th:nth-child(4),.v2pt td:nth-child(4){width:72px}.v2pt th:nth-child(5),.v2pt td:nth-child(5){width:70px}
+@media (width>=900px){.v2top{display:grid;grid-template-columns:1fr auto;column-gap:32px}.v2top>*{grid-column:1}.v2acts{grid-column:2;grid-row:1;align-self:start}.v2verdict{max-width:72ch}}
+@media (width<=900px){.v2body{grid-template-columns:1fr}.v2body #evidence{grid-row:auto}}
+@media (width<=640px){.v2body dl.facts{grid-template-columns:1fr}.v2top{gap:10px;padding-top:4px}.v2pt{font-size:13px}.v2pt th:nth-child(4),.v2pt td:nth-child(4){display:none}.v2pt td.num,.v2pt th.num{width:78px}.v2pt th:nth-child(5),.v2pt td:nth-child(5){width:56px}}
+.v2verdict .ico{fill:var(--signal);stroke:var(--signal)}
+/* Leadership 29 Dec: on 360 phones with three buttons, Directions gets room for its icon */
+@media (width<=900px){.stickybar .btn[data-track="directions"]{flex:1.45 1 0}.stickybar .btn.wa{flex:1.25 1 0}.stickybar .btn{padding-left:6px;padding-right:6px}}
+
+/* Garage page, second look (31 Dec): one reading column and a side column, grouped prices, garages to compare */
+.v2top h1{padding-top:2px}.v2top{padding-top:12px}
+.v2body{grid-template-columns:minmax(0,1fr) 360px}
+.v2main,.v2side{display:flex;flex-direction:column;gap:18px;min-width:0}
+.v2body h3{font:800 14px/1.3 var(--f-body);margin:0;text-transform:none;letter-spacing:0}
+.v2disc+.v2disc{border-top:1px solid var(--line);margin-top:14px;padding-top:14px}
+.v2disc .threads{margin:8px 0 0;gap:12px}.v2disc .threads li>a{font-weight:700}
+.v2disc .threads li small,.v2sim small{display:block;margin-top:2px;font-size:12px}
+.v2disc .threads q{color:var(--ink)}.v2disc details{margin-top:10px}.v2disc summary{cursor:pointer;font-size:14px;padding:6px 0}
+.v2pg{border-top:1px solid var(--line);padding:4px 0}.v2pg summary{cursor:pointer;padding:9px 0}.v2pg summary h3{display:inline}
+.v2pg ul,.v2sim ul{list-style:none;margin:0;padding:0}
+.v2pg li{display:flex;justify-content:space-between;gap:16px;padding:7px 0;font-size:14px;align-items:baseline}
+.v2pg li span{min-width:0;overflow-wrap:anywhere}.v2pg li small{display:block;font-size:12px}.v2pg li b{white-space:nowrap;font-variant-numeric:tabular-nums}
+.v2sim li{padding:11px 0;border-top:1px solid var(--line)}.v2sim li:first-child{border-top:0;padding-top:4px}
+.v2sim li>a{font-weight:800;font-size:15px}.v2sim li>span{display:block;font-size:13px;margin-top:2px}
+.v2sim .sub{margin:8px 0 0;font-size:12px}
+.v2side dl.facts{grid-template-columns:1fr}
+@media (width>=901px){.v2top{grid-template-columns:minmax(0,1fr) 360px;column-gap:18px}.v2acts{display:flex;gap:8px}.v2acts .btn{flex:1 1 0;padding-left:8px;padding-right:8px}}
+@media (width<=900px){.v2body{grid-template-columns:minmax(0,1fr)}}
+
+/* First screen as questions and answers (Rishal 31 Dec) */
+.v2qa{display:grid;grid-template-columns:1fr 1fr;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.v2q{padding:14px 16px;border-top:1px solid var(--line);min-width:0}.v2q.lead{grid-column:1/-1;border-top:0;background:var(--signal-soft);border-inline-start:3px solid var(--signal)}
+.v2q h2{font:800 13px/1.3 var(--f-body);letter-spacing:0;text-transform:none;color:var(--muted);margin:0 0 4px}
+.v2q p{margin:0;font-size:16px;line-height:1.45}.v2q p+p{margin-top:2px}.v2q a:not(.v2chip){font-weight:800;font-size:14px;white-space:nowrap}
+.v2q small{display:block;margin-top:4px;font-size:12px;line-height:1.4}
+.v2q .ico{width:16px;height:16px;vertical-align:-2px;margin-inline-end:4px;fill:var(--signal);stroke:var(--signal)}.v2q .v2chips{margin:4px 0 6px}
+@media (width<=640px){.v2qa{grid-template-columns:1fr}.v2q{padding:10px 14px}.v2q p{font-size:15px}}
+.v2q:last-child:nth-child(even):not(.lead){grid-column:1/-1}
+@media (width>640px){.v2q:nth-child(3){border-inline-start:1px solid var(--line)}}
+.v2body .revcta .ico{width:16px;height:16px;vertical-align:-3px;margin-inline-end:4px}
+.v2id>div{min-width:0}.v2top h1{overflow-wrap:anywhere}

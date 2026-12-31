@@ -35,7 +35,7 @@ const meter = (n) => h("div", { gap: 6 }, [1, 2, 3].map((i) => h("div", { width:
 /**
  * card({ eyebrow, title, chips, stat: { big, label } | meter: { level, label }, foot })
  */
-export function card({ eyebrow = "", title, chips = [], stat = null, meterInfo = null, foot = "Independent. No paid listings. Every specialist backed by owner reviews." }) {
+export function card({ eyebrow = "", title, chips = [], stat = null, meterInfo = null, foot = "Independent. No paid listings. Every specialist backed by owner reviews.", footSize = 20 }) {
   // Centred layout: WhatsApp and iMessage crop to a near-square on some phones, so the title, the number and the chips
   // sit inside the middle ~760px. The logo and domain live in the corners, where a crop loses nothing important.
   const tsize = title.length > 30 ? 84 : title.length > 20 ? 100 : 116;
@@ -60,7 +60,7 @@ export function card({ eyebrow = "", title, chips = [], stat = null, meterInfo =
       h("div", { fontFamily: "BC", fontWeight: 800, fontSize: tsize, lineHeight: 0.95, color: WHITE, textTransform: "uppercase", marginTop: 14, justifyContent: "center", textAlign: "center" }, title),
       proof,
       chips.length > 0 && h("div", { gap: 12, marginTop: 24, flexWrap: "wrap", justifyContent: "center" }, chips.slice(0, 4).map(chip))),
-    h("div", { justifyContent: "center", fontFamily: "MR", fontWeight: 700, fontSize: 20, color: MUTED }, foot));
+    h("div", { justifyContent: "center", fontFamily: "MR", fontWeight: 700, fontSize: footSize, color: footSize > 20 ? WHITE : MUTED }, foot));
 }
 
 export async function png(node) {

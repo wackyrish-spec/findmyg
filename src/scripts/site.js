@@ -1,4 +1,5 @@
 // Client-side behaviour: saved car, car picker, re-ranking, match panel, WhatsApp.
+import { makeSearch, norm } from "./search.js";
 const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
@@ -51,110 +52,9 @@ function pageFor(c) {
 
 /* ---------- one search box: cars, garages, areas, problems ---------- */
 let IDX = null, IDXP = null;
+const { searchCars, resolveMake, problemScores, problemWords, find: findAll } = makeSearch(DATA, () => IDX);
 const loadIdx = () => IDXP || (IDXP = fetch("/search-index.json").then((r) => r.json()).catch(() => ({ garages: [], areas: [] })));
-const norm = (s) => s.toLowerCase().normalize("NFKD").replace(/[^a-z0-9 ]+/g, " ").replace(/\s+/g, " ").trim();
-// Typo-tolerant word match: prefix, or one edit away for words of 4+ letters.
-function near(a, b) {
-  if (b.startsWith(a)) return true;
-  if (a.length < 4) return false;
-  // A typo while still typing: compare with the same-length start of the word.
-  if (a.length >= 5 && b.length > a.length + 1) b = b.slice(0, a.length);
-  if (Math.abs(a.length - b.length) > 1) return false;
-  let i = 0, j = 0, e = 0;
-  while (i < a.length && j < b.length) {
-    if (a[i] === b[j]) { i++; j++; continue; }
-    if (++e > 1) return false;
-    if (a.length > b.length) i++; else if (b.length > a.length) j++; else { i++; j++; }
-  }
-  return e + (a.length - i) + (b.length - j) <= 1;
-}
-const PSTOP = new Set("my the a an is it its car cars vehicle when in on of and to with problem problems issue issues dubai please help why what i im getting get got has have keeps keep very bit".split(" "));
-const pstem = (w) => w.replace(/(ing|ed|es|s)$/, "");
-const problemWords = (q) => norm(q).split(" ").filter((t) => t && !PSTOP.has(t) && t.length > 1);
-// Problems: forgiving match (users type sentences like "my car won't start" or "brakes squeaking").
-// Filler words are ignored, word endings are trimmed, typos allowed; best match first.
-function problemScores(q) {
-  const ptoks = problemWords(q);
-  if (!ptoks.length) return [];
-  return (DATA.problems || []).map((p) => {
-    const hay = norm(`${p.label} ${p.syn}`), words = hay.split(" ");
-    const hit = ptoks.filter((t) => words.some((w) => near(t, w) || near(pstem(t), w) || (pstem(t).length >= 4 && pstem(w).startsWith(pstem(t))))).length;
-    return { p, score: hay.includes(ptoks.join(" ")) ? 99 : hit / ptoks.length };
-  }).filter((x) => x.score > 0).sort((a, b) => b.score - a.score);
-}
-// Edit distance of 2 or less.
-function lev2(a, b) {
-  if (Math.abs(a.length - b.length) > 2) return false;
-  let prev = [...Array(b.length + 1).keys()];
-  for (let i = 1; i <= a.length; i++) {
-    const cur = [i];
-    for (let j = 1; j <= b.length; j++) cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
-    prev = cur;
-  }
-  return prev[b.length] <= 2;
-}
-function searchOthers(q) {
-  const nq = norm(q), toks = nq.split(" ").filter(Boolean);
-  if (!toks.length) return [];
-  const out = [];
-  // Problems: forgiving match (users type sentences like "my car won't start" or "brakes squeaking").
-  // Filler words are ignored, word endings are trimmed, typos allowed; best match first.
-  problemScores(q).filter((x) => x.score >= 0.6)
-    .forEach(({ p }) => out.push({ type: "problem", label: p.label, slug: p.slug }));
-  if (IDX && IDX.garages) {
-    const gm = (fn) => IDX.garages.forEach((g) => {
-      const words = norm(g.n).split(" ");
-      if (toks.every((t) => words.some((w) => fn(t, w)))) out.push({ type: "garage", label: g.n, slug: g.s, sub: g.d ? "Main dealer" : g.a });
-    });
-    gm(near);
-    // Nothing found: allow two wrong letters in longer words ("octain" finds Octane).
-    if (!out.some((x) => x.type === "garage")) gm((t, w) => near(t, w) || (t.length >= 6 && lev2(t, w.slice(0, t.length + 1))));
-    IDX.areas.forEach((a) => { if (toks.every((t) => norm(a.n).split(" ").some((w) => near(t, w)))) out.push({ type: "area", label: a.n, slug: a.s }); });
-  }
-  return [...out.filter((x) => x.type === "problem").slice(0, 3), ...out.filter((x) => x.type === "garage").slice(0, 5), ...out.filter((x) => x.type === "area").slice(0, 2)];
-}
-
 /* ---------- search ---------- */
-// Short names people type for a make.
-const MAKE_ALIAS = { "Mercedes-Benz": "merc mercedes benz mb", Volkswagen: "vw volkswagon", BMW: "beemer bimmer", "Land Rover": "rangie landrover lr", "Alfa Romeo": "alfa", Toyota: "", Chevrolet: "chevy" };
-const makeWords = (m) => `${m} ${MAKE_ALIAS[m] || ""}`.toLowerCase().split(/[\s-]+/).filter(Boolean);
-// Find a make named anywhere in the typed words ("e30 bmw", "merc e class"). Returns the make and the other words.
-function resolveMake(toks) {
-  const all = [...new Set(DATA.rows.map((r) => r.make))];
-  for (const m of all) {
-    const name = norm(m).split(" "), al = (MAKE_ALIAS[m] || "").split(" ").filter(Boolean);
-    if (name.every((w) => toks.includes(w))) return { make: m, rest: toks.filter((t) => !name.includes(t)) };
-    const hit = toks.find((t) => al.includes(t) || (t.length >= 4 && name.length === 1 && near(t, name[0]) && Math.abs(t.length - name[0].length) <= 1));
-    if (hit) return { make: m, rest: toks.filter((t) => t !== hit && !name.includes(t)) };
-  }
-  return null;
-}
-function searchCars(q) {
-  q = q.toLowerCase().replace(/\b(19[5-9]\d|20[0-3]\d)\b/, "").replace(/[^a-z0-9\s,.-]+/g, " ").trim();
-  if (!q) return [];
-  const toks = q.split(/[\s,-]+/).filter(Boolean);
-  const out = [];
-  BRANDS.forEach((b) => {
-    const bl = makeWords(b).join(" ");
-    if (b.toLowerCase().startsWith(q) || toks.every((t) => bl.split(" ").some((w) => w.startsWith(t)))) out.push({ make: b, model: "", code: "", years: "", score: 3, brandOnly: true });
-    else if (toks.every((t) => bl.split(" ").some((w) => near(t, w)))) out.push({ make: b, model: "", code: "", years: "", score: 2, brandOnly: true });
-  });
-  DATA.rows.forEach((c) => {
-    const hay = [c.make, MAKE_ALIAS[c.make] || "", c.model, c.code, c.aliases].join(" ").toLowerCase();
-    const words = hay.split(/[\s-]+/);
-    let s = 0;
-    for (const t of toks) {
-      if (c.code && c.code.toLowerCase() === t) s += 5;
-      else if (words.includes(t)) s += 3;
-      else if (words.some((w) => w.startsWith(t))) s += 1;
-      else if (t.length >= 4 && /^[a-z]+$/.test(t) && words.some((w) => near(t, w))) s += 1; // one typo: "porshe cayene" (never on codes like w212)
-      else { s = -1; break; }
-    }
-    // Classic generations sit below current ones unless their code was typed.
-    if (s > 0) out.push({ ...c, score: c.classic && !toks.includes((c.code || "").toLowerCase()) ? s - 0.5 : s });
-  });
-  return out.sort((a, b) => b.score - a.score).slice(0, 8);
-}
 // Nothing matched: send unknown cars to the honest "not covered" page (logs demand), and unknown problems
 // to the closest problems we do cover, plus a one-line "tell us what's wrong" that logs the words (feedback table).
 const OTHER_MAKES = "kia hyundai honda mazda chevrolet chevy ford gmc dodge ram chrysler mitsubishi suzuki mg geely chery haval great wall tesla volvo peugeot renault citroen skoda seat infiniti cadillac lincoln genesis subaru isuzu changan jetour byd fiat opel buick mini jaguar maserati bentley rolls royce ferrari lamborghini mclaren aston martin acura polestar lucid rivian tank exeed gac hongqi jac".split(" ");
@@ -167,6 +67,10 @@ function noMatch(v, all) {
   const notify = (make, model) => `/car-not-covered/?make=${encodeURIComponent(make)}${model ? `&model=${encodeURIComponent(model)}` : ""}`;
   // Not Latin script (e.g. Arabic): we only index English names.
   if (!n) return `<p class="nomatch">Try searching in English, like "BMW", "Patrol" or "brakes".</p>${common}`;
+  // Things we have no garages for. Say so, and point somewhere useful.
+  const pills = (...slugs) => chips((DATA.problems || []).filter((p) => slugs.includes(p.slug)));
+  if (all && /\b(tyres?|tires?|puncture[ds]?)\b/.test(n)) return `<p class="nomatch">We don't cover tyres or punctures. A roadside service or the nearest tyre shop will be quicker. If the car pulls or shakes, start here:</p>${pills("steering", "noise-over-bumps")}`;
+  if (all && /\b(smok\w*|burning|burnt)\b|\b(petrol|fuel)\b.*smell|smell.*\b(petrol|fuel)\b/.test(n)) return `<p class="nomatch">${/petrol|fuel/.test(n) ? "A petrol smell can be serious. Stop somewhere safe, turn the engine off, don't restart it, and call roadside assistance." : "Smoke, or a burning smell, can be serious. Stop somewhere safe and turn the engine off before anything else."} Then these may help:</p>${pills("overheating", "warning-light", "oil-leak")}`;
   // Covered make, unknown model ("BMW i3"): the brand page says the model isn't covered yet.
   const rm = resolveMake(n.split(" "));
   if (rm) {
@@ -189,6 +93,8 @@ function noMatch(v, all) {
       <form class="nmtell" data-tell><label class="sr" for="tellIn">Tell us what's wrong</label><input id="tellIn" maxlength="200" placeholder="Tell us what's wrong" value="${esc(raw)}"><button class="btn sm" type="submit">Send</button></form>
       <p class="nomatch" style="padding-top:0">Got a quote already? <a href="/check-a-quote/">Check a dealer quote</a>.</p>`;
   }
+  // A sentence about a car with no clue what is wrong ("something is wrong with my car").
+  if (all && /\b(car|vehicle)\b/.test(n)) return `<p class="nomatch">Not sure what's wrong? Pick the closest, or type what you hear, see or feel.</p>${chips(DATA.problems || [])}`;
   // Anything else: a car we couldn't match.
   return `<p class="nomatch">We couldn't match that car. Try the make or model, like "Cayenne" or "Giulietta". Not listed? <a href="${notify(words[0] || raw, words.slice(1).join(" "))}">Pick your car</a>.</p>${common}`;
 }
@@ -203,26 +109,7 @@ document.addEventListener("submit", (e) => {
 function wirePicker(root, onPick, all = false) {
   const inp = $("input", root), list = $(".sugg", root);
   let items = [], act = -1;
-  // Car plus problem ("Cayenne coolant leak"): match the car word on its own, and the rest as a problem.
-  const mixed = (v) => {
-    const w = v.trim().split(/\s+/);
-    if (w.length < 2) return null;
-    for (let i = 0; i < w.length; i++) {
-      if (w[i].length < 3) continue;
-      const cars = searchCars(w[i]).filter((c) => !c.brandOnly || w.length === 2);
-      if (cars.length) {
-        const probs = problemScores(w.filter((_, j) => j !== i).join(" ")).filter((x) => x.score >= 0.5).slice(0, 3)
-          .map(({ p }) => ({ type: "problem", label: p.label, slug: p.slug }));
-        if (probs.length) return [...cars.slice(0, 2).map((c) => ({ ...c, type: "car" })), ...probs];
-      }
-    }
-    return null;
-  };
-  const find = (v) => {
-    if (!all) return searchCars(v);
-    const r = [...searchCars(v).slice(0, 5).map((c) => ({ ...c, type: "car" })), ...searchOthers(v)];
-    return r.length ? r : (mixed(v) || []);
-  };
+  const find = (v) => (all ? findAll(v) : searchCars(v));
   const head = { car: "Cars", problem: "Problems", garage: "Garages", area: "Areas" };
   const draw = () => {
     if (!items.length) {
@@ -243,7 +130,7 @@ function wirePicker(root, onPick, all = false) {
   const choose = (c) => {
     if (c.type === "garage") { location.href = `/garage/${c.slug}/`; return; }
     if (c.type === "area") { location.href = `/dubai/area/${c.slug}/`; return; }
-    if (c.type === "problem") { location.href = `/dubai/problem/${c.slug}/`; return; }
+    if (c.type === "problem") { if (c.car && !(car && car.make === c.car.make && car.model === c.car.model)) setCar({ ...c.car, code: "", year: "" }); location.href = `/dubai/problem/${c.slug}/`; return; }
     const yr = (inp.value.match(/\b(19[89]\d|20[0-3]\d)\b/) || [])[1] || "";
     setCar({ make: c.make, model: c.model || "", code: c.code || "", year: yr, ...(c.classic ? { classic: 1 } : {}) });
     items = []; draw(); inp.value = carLabel(car); onPick(car);

@@ -19,7 +19,7 @@ No generation is one to avoid outright, but some years carry a known risk you sh
 - **Mk8 from 2020 to 2021:** infotainment and touch-control software. Check that the latest software is installed, and test every screen and slider.
 - **Any EA888 car (Mk6 to Mk8) at high mileage:** the plastic water pump and thermostat housing. Look for a coolant smell or a pink crust around the pump.
 
-**How we show cost.** We don't have Dubai prices for these jobs yet, so we show the size of the job. **Small:** a part or a software update, done in a morning. **Moderate:** a day's work or a costly part. **Major:** a big assembly or the engine comes apart, or the parts alone are very expensive. **Free:** recall or campaign work at the dealer. Owners' prices will replace these as reviews come in.
+**How we show cost.** We don't have Dubai prices for these jobs yet, so we show the size of the job. **Small:** a part or a software update, done in a morning. **Moderate:** a day's work or a costly part. **Major:** a big assembly or the engine comes apart, or the parts alone are very expensive. **Free:** recall or campaign work at the dealer.
 
 ## Problems shared across generations
 

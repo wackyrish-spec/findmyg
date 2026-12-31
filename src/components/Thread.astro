@@ -1,0 +1,6 @@
+---
+// One owner discussion on a garage page: title, quote, then who said it and where, once.
+const { t } = Astro.props;
+const meta = (t.q ? [t.credit.charAt(0).toUpperCase() + t.credit.slice(1), t.titled ? t.year : "", t.models.join(", ")] : [t.tag]).filter(Boolean).join(" · ");
+---
+<li><a href={t.url} target="_blank" rel="noopener nofollow">{t.label}</a>{t.q && <q>{t.q}</q>}{meta && <small class="muted">{meta}</small>}</li>

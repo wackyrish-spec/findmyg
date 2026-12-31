@@ -11,7 +11,7 @@ sourced_issues: 15
 
 The Cayenne is one of the most common out-of-warranty Porsches in Dubai. Below are the problems that owners' forums, buyers' guides and official recalls report most for the 958 (2011 to 2018) and the 9Y0 (2019 on). We list only what a source backs up, and we link every source.
 
-**How we show cost.** We don't have Dubai prices for these jobs yet, so we show the size of the job. **Small:** a part or a software update, done in a morning. **Moderate:** a day's work or a costly part. **Major:** a big assembly or the engine comes apart, or the parts alone are very expensive. **Free:** recall work at the dealer. Owners' prices will replace these as reviews come in.
+**How we show cost.** We don't have Dubai prices for these jobs yet, so we show the size of the job. **Small:** a part or a software update, done in a morning. **Moderate:** a day's work or a costly part. **Major:** a big assembly or the engine comes apart, or the parts alone are very expensive. **Free:** recall work at the dealer.
 
 ## Cayenne 958 (2011 to 2018)
 
