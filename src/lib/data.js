@@ -744,7 +744,8 @@ export function basisCounts(garages) {
 
 /* ---------- answer boxes (Karim Bet 1, Daniel 22 Dec): counts come from the same data as the evidence line ---------- */
 // Positive owner discussions, the "Owners recommend it in N" number on the garage page.
-export const recommendCount = (g) => (g.isDealer ? 0 : Math.min(Number(g.community_mentions?.threads_positive) || 0, communityThreads(g).filter((t) => t.pos).length));
+// Leadership 31 Dec: one count everywhere (verdict, answers, metas), owner threads from 2021 on.
+export const recommendCount = (g) => (g.isDealer ? 0 : Math.min(Number(g.community_mentions?.threads_positive) || 0, communityThreads(g).filter((t) => t.pos && !(t.year && t.year < 2021)).length));
 // Tokens: {reddit}, {reviews}, {m:Make}; each may end in :slug to read another garage. A literal count left in the text fails the build.
 export function fillAnswer(text, slug) {
   const out = String(text || "").replace(/\{(reddit|reviews|m:[^}:]+)(?::([a-z0-9-]+))?\}/g, (_, k, s2) => {

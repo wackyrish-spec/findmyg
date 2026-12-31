@@ -8,7 +8,7 @@ import GSEO from "../../../content/garage-seo.json";
 import { SITE } from "../../../lib/site.js";
 import { isIndexableUrl } from "../../../lib/indexable.js";
 import { garageV2, alsoListed, carHref, countLabel, priceRows, PRAISE_V2, cleanUrl, domainOf, priceGroups, similar, quoteSays, phoneText, praiseText, andList } from "../../../lib/garage-v2.js";
-import { foundingModel, communityThreads, sourceKind, groupReports, ALL_GARAGES, garageIndexable, slugify, DATA_UPDATED, benchmarks, BENCH_SRC, aedRange, structLine, stripAside, fillAnswer } from "../../../lib/data.js";
+import { foundingModel, communityThreads, sourceKind, groupReports, ALL_GARAGES, garageIndexable, slugify, DATA_UPDATED, benchmarks, BENCH_SRC, aedRange, structLine, stripAside, fillAnswer, recommendCount } from "../../../lib/data.js";
 export function getStaticPaths() {
   return ALL_GARAGES.map((g) => ({ params: { slug: g.slug }, props: { g } }));
 }
@@ -77,7 +77,9 @@ const leadLine = rrName ? leadLine0.replace(/mention Land Rover\b/, "mention Ran
 // Same count as the page's own discussions section (positive and neutral, never negative or mixed).
 // Daniel 27 Nov: "recommend" counts positive discussions only (threads_positive); neutral ones show only in the section list.
 const nDisc = g.isDealer ? 0 : Math.min(Number(g.community_mentions?.threads_positive) || 0, communityThreads(g).filter((t) => t.pos).length);
-const discTxt = nDisc ? `${nDisc} owner ${nDisc === 1 ? "discussion recommends" : "discussions recommend"} it` : "";
+// Descriptions use the one count shown everywhere (2021+); titles keep nDisc while they are held.
+const nRec = recommendCount(g);
+const discTxt = nRec ? `${nRec} owner ${nRec === 1 ? "discussion recommends" : "discussions recommend"} it` : "";
 // Daniel 21 Nov: a meta leads with discussions only at 2+ (the cards' bar), and the car it names comes from the discussions' own models.
 const discSrc = (g.community_mentions?.sources || []).filter((x) => x.url && !/facebook/i.test(x.type || "") && x.sentiment === "positive");
 // Daniel 22 Dec / Karim 25 Dec: name a model only when it is in most of the positive discussions, else the make when one make
@@ -124,7 +126,7 @@ const pageTitle0 = g.isDealer ? dealerT : tTop[0] || tOpts[0] || `${tN} reviews`
 const pageTitle = ovSeo.title || pageTitle0;
 const discFor = discModel ? ` for ${discPick.model ? "the " : ""}${discModel}${g.worthDrive ? ", so we mark it worth the drive from Dubai" : ""}` : "";
 const countLead = leadLine && !/^Recommended for/.test(leadLine);
-const discHead = nDisc >= 2 ? discTxt.charAt(0).toUpperCase() + discTxt.slice(1) : "";
+const discHead = nRec >= 2 ? discTxt.charAt(0).toUpperCase() + discTxt.slice(1) : "";
 // Addendum 21 Nov (Yuki, Karim): the stronger count first when the make count is under 10.
 const head1 = countLead
   ? (discHead && (lead.mentions || 0) < 10 ? `${discHead}; ${leadLine.charAt(0).toLowerCase() + leadLine.slice(1)}` : leadLine + (discTxt ? `; ${discTxt}` : ""))
@@ -208,7 +210,7 @@ const evidenced = g.hasEvidence || g.ownerCount > 0;
 const cap = (t) => t ? t.charAt(0).toUpperCase() + t.slice(1) : "";
 const kfItems = !evidenced || g.isDealer || !garageIndexable(g) ? [] : [
   countLead && leadLine ? `${leadLine}.` : "",
-  nDisc >= 2 ? `${discHead}${discFor}.` : nDisc === 1 ? `${cap(discTxt)}.` : "",
+  nRec >= 2 ? `${discHead}${discFor}.` : nRec === 1 ? `${cap(discTxt)}.` : "",
   praise ? `Owners praise its ${praise}.` : "",
   `Location: ${placeT}.`,
 ];

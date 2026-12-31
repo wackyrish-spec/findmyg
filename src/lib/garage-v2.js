@@ -1,6 +1,6 @@
 // Garage page v2 (Daniel's spec 28 Dec, Yuki's mock round 3, leadership 29 Dec): the first phone screen answers
 // "is it any good, and for which cars?" Every line here is computed from evidence the page shows; empty blocks are hidden.
-import { slugify, normPrices, GARAGES, splitBrand, cardWhy, sourceKind, structLine, specFor } from "./data.js";
+import { slugify, normPrices, recommendCount, GARAGES, splitBrand, cardWhy, sourceKind, structLine, specFor } from "./data.js";
 import { isIndexableUrl } from "./indexable.js";
 
 export const PRAISE_V2 = { honest: "Honest", knows_its_stuff: "Knows its stuff", fast: "Fast", fair_price: "Fair price", explains: "Explains the work", communicates: "Keeps you updated" };
@@ -42,7 +42,7 @@ export function garageV2(g) {
       .sort((a, b) => ((ev[b] || 0) - (ev[a] || 0)) || ((ment[b] || 0) - (ment[a] || 0))).slice(0, 1);
   }
   const make = mks[0] || null;
-  const npos = pos.length;
+  const npos = recommendCount(g);
   // PR 56 rule: the lead model when it is in at least half the discussions (no tie), else the lead make at half, else nothing.
   let who = null, whoc = null;
   const pbm = cm.positive_by_model || {};
@@ -56,6 +56,9 @@ export function garageV2(g) {
       if (who) { const ms = new Set(pos.filter((x) => (x.makes || []).includes(who)).flatMap((x) => (x.models || []).length === 1 ? x.models : ["?"])); if (ms.size === 1 && !ms.has("?")) who = [...ms][0]; }
     }
   }
+  // Leadership 31 Dec: name a car only when 2+ discussions back it, or it is the only discussion.
+  if (whoc) whoc = Math.min(whoc, npos);
+  if (who && npos > 1 && whoc < 2) { who = null; whoc = null; }
   const yrs = pos.map((s) => Number(s.year)).filter(Boolean);
   // Model chips: review mentions plus positive threads, 2 or more, top 3.
   const rv = new Map(), th = new Map(), key = (a, b) => `${a}|${b}`;
