@@ -23,7 +23,8 @@ export function garageV2(g) {
   // Live evidence filters (round 2): specialties medium/high on reviews, community or founder; threads linked, positive, not Facebook.
   const sp = (g.specialties || []).filter((x) => ["high", "medium"].includes(x.confidence) && /reviews|community|founder/.test(x.basis || ""));
   const cm = g.community_mentions || {};
-  const pos = (cm.sources || []).filter((s) => s.sentiment === "positive" && s.url && !/facebook/i.test(s.type || ""));
+  // Owner evidence counts from 2021 on (Daniel 31 Dec); older threads stay listed under "older".
+  const pos = (cm.sources || []).filter((s) => s.sentiment === "positive" && s.url && !/facebook/i.test(s.type || "") && !(Number(s.year) > 0 && Number(s.year) < 2021));
   const ev = {}, ment = {};
   for (const s of pos) for (const x of s.makes || []) ev[x] = (ev[x] || 0) + 1;
   for (const s of sp) ment[s.make] = Math.max(ment[s.make] || 0, s.mentions || 0);
@@ -51,6 +52,8 @@ export function garageV2(g) {
     if (!who) {
       const k = Object.entries(ev).sort((a, b) => b[1] - a[1])[0];
       if (k && k[1] * 2 >= npos) [who, whoc] = k;
+      // Daniel 31 Dec (Titan): when those threads are all about one model, name the model ("1 for the Land Cruiser").
+      if (who) { const ms = new Set(pos.filter((x) => (x.makes || []).includes(who)).flatMap((x) => (x.models || []).length === 1 ? x.models : ["?"])); if (ms.size === 1 && !ms.has("?")) who = [...ms][0]; }
     }
   }
   const yrs = pos.map((s) => Number(s.year)).filter(Boolean);
