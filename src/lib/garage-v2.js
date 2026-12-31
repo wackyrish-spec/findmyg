@@ -1,6 +1,6 @@
 // Garage page v2 (Daniel's spec 28 Dec, Yuki's mock round 3, leadership 29 Dec): the first phone screen answers
 // "is it any good, and for which cars?" Every line here is computed from evidence the page shows; empty blocks are hidden.
-import { slugify, normPrices } from "./data.js";
+import { slugify, normPrices, GARAGES, splitBrand, cardWhy, sourceKind, structLine, specFor } from "./data.js";
 import { isIndexableUrl } from "./indexable.js";
 
 export const PRAISE_V2 = { honest: "Honest", knows_its_stuff: "Knows its stuff", fast: "Fast", fair_price: "Fair price", explains: "Explains the work", communicates: "Keeps you updated" };
@@ -94,7 +94,7 @@ export function priceRows(list) {
     const k = [p.job || p.item, p.model, n.low, n.high].join("|");
     if (seen.has(k)) continue;
     seen.add(k);
-    rows.push({ job: JOB_V2[p.job] || n.item || p.job, model: p.model || "", aed: n.low === n.high ? n.low.toLocaleString("en-US") : `${n.low.toLocaleString("en-US")}–${n.high.toLocaleString("en-US")}`,
+    rows.push({ key: p.job || "", job: JOB_V2[p.job] || n.item || p.job, model: p.model || "", aed: n.low === n.high ? n.low.toLocaleString("en-US") : `${n.low.toLocaleString("en-US")}–${n.high.toLocaleString("en-US")}`,
       vat: n.vatNote ? "incl." : "not stated", when: dayMon(p.as_of || p.date || p.last_checked), owner: n.owner });
   }
   return rows;
@@ -105,3 +105,70 @@ export function cleanUrl(u) {
   try { const x = new URL(u); for (const k of [...x.searchParams.keys()]) if (/^(utm_|_ga$|_gl$|gclid$|fbclid$|msclkid$)/i.test(k)) x.searchParams.delete(k); return x.toString().replace(/\?$/, ""); } catch { return u; }
 }
 export const domainOf = (u) => String(u).replace(/^https?:\/\/(www\.)?/i, "").replace(/[/?#].*$/, "");
+
+// Prices grouped by job, everyday jobs first; models that cost the same share a line (leadership 31 Dec, second look).
+const JOB_ORDER = ["minor_service", "oil_service", "interval_service", "major_service"];
+export function priceGroups(rows) {
+  const by = new Map();
+  for (const r of rows) { if (!by.has(r.job)) by.set(r.job, []); by.get(r.job).push(r); }
+  const rank = (rs) => { const i = JOB_ORDER.indexOf(rs[0].key); return i < 0 ? 9 : i; };
+  return [...by.entries()].sort((a, b) => rank(a[1]) - rank(b[1])).map(([job, rs]) => {
+    const lines = new Map();
+    for (const r of rs) {
+      const k = [r.aed, r.vat, r.when, r.owner].join("|");
+      if (!lines.has(k)) lines.set(k, { ...r, models: [] });
+      if (r.model && !lines.get(k).models.includes(r.model)) lines.get(k).models.push(r.model);
+    }
+    const ls = [...lines.values()], w = [...new Set(ls.map((l) => l.when))];
+    return { job, lines: ls, when: w.length === 1 ? w[0] : "" };
+  });
+}
+
+// "Compare with": the closest three garages with good evidence for the same make (or, without a make, any well-evidenced
+// garage nearby). Same evidence bar as the badges on the brand pages; distance decides, so nobody can buy or argue a spot.
+const km = (a, b) => {
+  if (!(a.lat && a.lng && b.lat && b.lng)) return null;
+  const r = Math.PI / 180, h = Math.sin((b.lat - a.lat) * r / 2) ** 2 + Math.cos(a.lat * r) * Math.cos(b.lat * r) * Math.sin((b.lng - a.lng) * r / 2) ** 2;
+  return 12742 * Math.asin(Math.sqrt(h));
+};
+const POOL = new Map();
+function pool(make) {
+  if (!POOL.has(make)) {
+    const base = make ? splitBrand(GARAGES, make).ranked : GARAGES.filter((g) => !g.isDealer && !g.outsideDubai && g.contactable && g.hasEvidence);
+    POOL.set(make, base.filter((g) => Number(g.google?.rating) >= 4).map((g) => ({ g, w: cardWhy(g, make || undefined) })).filter((x) => x.w.badge >= (make ? 2 : 3)));
+  }
+  return POOL.get(make);
+}
+// Strong evidence within 10 km comes first, then distance.
+const near = (x) => (x.w.badge >= 3 && x.d != null && x.d <= 10 ? 1 : 0);
+const shortName = (n) => { const c = String(n).split(/\s*\(|\s+[-|–]\s+/)[0].trim(); return c.length >= 4 ? c : n; };
+export function similar(g, make) {
+  const list = pool(make || "").filter((x) => x.g.slug !== g.slug).map((x) => ({ ...x, d: km(g, x.g) }))
+    .filter((x) => (x.d == null ? !!make && !g.lat : x.d <= 15))
+    .sort((a, b) => near(b) - near(a) || (a.d ?? 1e9) - (b.d ?? 1e9)).slice(0, 3).sort((a, b) => (a.d ?? 1e9) - (b.d ?? 1e9));
+  return list.map(({ g: o, w, d }) => ({ slug: o.slug, name: shortName(o.name), area: o.area || "", rating: Number(o.google?.rating) || 0, count: Number(o.google?.count) || 0,
+    why: w.threads >= 2 ? `Recommended for ${w.mk} by owners in ${sourceKind((o.community_mentions?.sources || []).filter((x) => x.url && x.sentiment === "positive" && !/facebook/i.test(x.type || "")))}` : structLine(o, specFor(o, w.mk)) || w.why,
+    km: d == null ? "" : d < 1 ? "under 1 km away" : `${d < 10 ? d.toFixed(1) : Math.round(d)} km away` }));
+}
+
+// A quote that is only the garage's own name says nothing (31 Dec).
+export function quoteSays(q, name) {
+  const n = (x) => String(x).toLowerCase().replace(/[^a-z0-9]/g, "");
+  const words = String(q).trim().split(/\s+/).length;
+  return !!q && !n(name).includes(n(q)) && !(words <= 3 && n(q).includes(n(name).slice(0, 8)));
+}
+// UAE numbers in readable groups: +971 4 380 5515, +971 55 773 0773.
+export function phoneText(p) {
+  const d = String(p || "").replace(/\D/g, "").replace(/^00/, "").replace(/^0(?=\d{8,9}$)/, "971");
+  const m = d.match(/^971(5\d)(\d{3})(\d{4})$/) || d.match(/^971([2-9])(\d{3})(\d{4})$/);
+  return m ? `+971 ${m[1]} ${m[2]} ${m[3]}` : String(p || "");
+}
+
+// Praise in words (Rishal 31 Dec: "Honest 12, knows its stuff 11" is confusing): a sentence, then what the counts are.
+export const PRAISE_NOUN = { honest: "honesty", knows_its_stuff: "knowledge", fast: "quick work", fair_price: "fair prices", explains: "clear explanations", communicates: "good communication" };
+export const andList = (l) => (l.length > 1 ? `${l.slice(0, -1).join(", ")} and ${l.at(-1)}` : l[0] || "");
+export function praiseText(praise, read) {
+  const n = praise.map(([k]) => PRAISE_NOUN[k]);
+  const counts = praise.map(([k, c], i) => (i ? `${PRAISE_NOUN[k]} in ${c}` : `${PRAISE_NOUN[k]} came up in ${c}`));
+  return { nouns: n, note: read ? `We read ${read} of its Google reviews: ${andList(counts)}.` : "" };
+}
