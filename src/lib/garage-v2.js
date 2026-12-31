@@ -170,11 +170,8 @@ export function phoneText(p) {
   return m ? `+971 ${m[1]} ${m[2]} ${m[3]}` : String(p || "");
 }
 
-// Praise in words (Rishal 31 Dec: "Honest 12, knows its stuff 11" is confusing): a sentence, then what the counts are.
+// Praise in words (Rishal 31 Dec: "Honest 12, knows its stuff 11" is confusing): each number sits in a sentence that says what it counts. Rishal, later that day:
+// the numbers give "quantitative value", so they lead.
 export const PRAISE_NOUN = { honest: "honesty", knows_its_stuff: "knowledge", fast: "quick work", fair_price: "fair prices", explains: "clear explanations", communicates: "good communication" };
 export const andList = (l) => (l.length > 1 ? `${l.slice(0, -1).join(", ")} and ${l.at(-1)}` : l[0] || "");
-export function praiseText(praise, read) {
-  const n = praise.map(([k]) => PRAISE_NOUN[k]);
-  const counts = praise.map(([k, c], i) => (i ? `${PRAISE_NOUN[k]} in ${c}` : `${PRAISE_NOUN[k]} came up in ${c}`));
-  return { nouns: n, note: read ? `We read ${read} of its Google reviews: ${andList(counts)}.` : "" };
-}
+export const praiseRows = (praise) => praise.map(([k, c]) => ({ n: c, t: `${c === 1 ? "praises" : "praise"} its ${PRAISE_NOUN[k]}` }));
