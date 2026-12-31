@@ -178,7 +178,8 @@ function matchFor(specs, c) {
     const mh = ent.filter((s) => s[1].includes(c.model));
     if (mh.length) { best = mh[0]; l = Math.max(...mh.map((s) => s[2])); hit = true; } else l = Math.min(l, 2);
   }
-  return { l, ev: best[3], hit };
+  const n = c.model && best[4] ? best[4][c.model] : 0;
+  return { l, ev: n ? `${n} owner ${n === 1 ? "discussion recommends" : "discussions recommend"} it for the ${c.model}` : best[3], hit };
 }
 // Keep the brand price table (#prices) after the 3rd garage card when cards are re-ordered (Daniel 3 Dec).
 const placePrices = (box) => { const pt = $("#prices", box); if (!pt) return; const cs = $$(".gcard", box); (cs[2] || cs[cs.length - 1])?.after(pt); };

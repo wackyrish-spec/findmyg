@@ -743,3 +743,6 @@ footer .flinks .linkbtn{color:inherit;font-size:inherit}
 .v2q small a:not(.v2chip){font-size:12px;margin-inline-end:8px}
 @media (width>640px){.v2q:nth-child(odd):not(.lead){border-inline-start:1px solid var(--line)}}
 @media (width<=900px){body:has(.stickybar) footer{padding-bottom:74px}}
+
+/* Yuki 31 Dec: 24px+ tap height on small links */
+#prices > a[target], .checked a{display:inline-block;padding-block:3px}
