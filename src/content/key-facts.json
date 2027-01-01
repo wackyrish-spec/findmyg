@@ -7,13 +7,10 @@
         "text": "{answer}"
       },
       {
-        "text": "Macan minor service: AED 855 at an independent specialist against AED 1,535 on the dealer's Q4 2026 promo, which ended 31 Dec, both including VAT.",
-        "src": "Deutsche Technik price list, 17 Dec; Porsche Centre Q4 2026 promo (ended 31 Dec)",
-        "url": "https://dealer.porsche.com/ae/dubai/en-GB/Service-Promo-Q4_2026",
-        "link": {
-          "label": "Compare prices ›",
-          "url": "/dubai/service-price-index/"
-        }
+        "text": "Porsche minor service: independents from AED 800 (Macan/Cayenne) to AED 2,200 (911 Turbo). Dealer offer was AED 1,535 (Macan), now ended.",
+        "linkWord": "independents",
+        "linkUrl": "/dubai/porsche/service-cost/",
+        "src": "Published price lists, Nov–Dec 2026; VAT not always included"
       },
       {
         "text": "Cayenne minor service: from AED 1,030 at an independent against AED 1,590 (958) or AED 1,960 (9Y0) on the dealer's ended Q4 2026 promo, all including VAT.",
