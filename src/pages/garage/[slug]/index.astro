@@ -247,7 +247,7 @@ const v2rec = v2threads.filter((t) => t.pos), v2men = v2threads.filter((t) => !t
 const v2split = (l) => ({ now: l.filter((t) => !t.year || t.year >= 2021), old: l.filter((t) => t.year && t.year < 2021) });
 const v2recNow = v2split(v2rec).now.length;
 const v2menNow = v2split(v2men).now.length;
-const v2lists = [{ h: v2rec.length ? (v2recNow ? `${v2recNow} ${v2recNow === 1 ? "discussion recommends" : "discussions recommend"} this garage` : "Older discussions that recommend it") : "", ...v2split(v2rec) }, { h: v2men.length ? (v2menNow ? `${v2menNow} ${v2rec.length ? "more " : ""}${v2menNow === 1 ? "discussion mentions it without recommending it" : "discussions mention it without recommending it"}` : "Older discussions that mention it") : "", ...v2split(v2men) }].filter((x) => x.h);
+const v2lists = [{ h: v2rec.length ? (v2recNow ? `${v2recNow} ${v2recNow === 1 ? "discussion recommends" : "discussions recommend"} this garage` : "Older discussions that recommend it") : "", ...v2split(v2rec) }, { h: v2men.length ? (v2menNow ? `${v2menNow} ${v2rec.length ? "more " : ""}${v2menNow === 1 ? "discussion mentions it, with no recommendation either way" : "discussions mention it, with no recommendation either way"}` : "Older discussions that mention it") : "", ...v2split(v2men) }].filter((x) => x.h);
 const oldLabel = (l) => { const y = l.map((t) => t.year), a = Math.min(...y), b = Math.max(...y); return `${l.length} older (${a === b ? a : `${a} to ${b}`})`; };
 const v2prices = (g.hasEvidence || g.ownerCount > 0 || g.isDealer) ? priceRows(g.price_examples) : [];
 // The first screen as questions with full-sentence answers (Rishal 31 Dec: the numbers gave no context).
