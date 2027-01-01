@@ -757,3 +757,10 @@ footer .flinks .linkbtn{color:inherit;font-size:inherit}
 /* First cold read, 1 Jan (Hannah): what a number is out of comes before the number. */
 .v2q .v2base{display:block;margin:2px 0 0}
 .v2wan{font-size:12px;margin:8px 0 0}
+/* Lists on a phone (cold read + Yuki, 1 Jan): nothing cut off without a cue, and garage names at a calmer size. */
+@media (max-width:600px){
+.ctrls{flex-wrap:wrap;overflow:visible}
+.mchips{position:relative;padding-top:24px;margin-inline-end:-16px;padding-inline-end:16px}
+.mchips .label{position:sticky;inset-inline-start:0;width:0;margin:-44px -6px 0 0;overflow:visible}
+.gcard h3{font-size:21px;line-height:1.2}
+}

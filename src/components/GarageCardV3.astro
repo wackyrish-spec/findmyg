@@ -15,6 +15,8 @@ const SL = !g.isDealer ? sourceLine(g, spec || (g.specs.find((x) => x.conf >= 2)
 const checked = fmt(g.google?.asOf || DATA_UPDATED);
 const brandLines = g.specs.slice(0, 3);
 // Compact spec payload for the browser to re-rank by the visitor's saved car.
+// On problem pages the badge is about a make, not the job, so it names the make (Leila's cold read, 1 Jan).
+const badgeMk = carMatch ? make : note && !make ? W?.mk : null;
 const payload = JSON.stringify(g.specs.map((s) => [s.make, s.models, s.conf, s.cardEvidence]));
 const maps = g.maps_url || `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(g.name + " " + (g.area || "") + " Dubai")}`;
 ---
@@ -45,7 +47,7 @@ const maps = g.maps_url || `https://www.google.com/maps/search/?api=1&query=${en
     {note && <p class="pnote">{note}</p>}
     {noteHtml && <p class="pnote pmuted" set:html={noteHtml} />}
     {/* Card v3.1 (18 Nov): live card look; badge, reason line and count line all come from the same counts. */}
-    <div class="matchslot">{W?.badge >= 2 && <span class={`match l${W.badge}`}>{carMatch ? LEVELS[W.badge].replace(/ match$/, ` ${make === "Mercedes-Benz" ? "Mercedes" : make} match`) : LEVELS[W.badge]}</span>}</div>
+    <div class="matchslot">{W?.badge >= 2 && <span class={`match l${W.badge}`}>{badgeMk ? LEVELS[W.badge].replace(/ match$/, ` ${badgeMk === "Mercedes-Benz" ? "Mercedes" : badgeMk} match`) : LEVELS[W.badge]}</span>}</div>
     {W?.why && <p class="why">{W.why}</p>}
     {/* One plain line on the card; the full evidence lives on the garage page. */}
     <div class="evid">
@@ -56,7 +58,7 @@ const maps = g.maps_url || `https://www.google.com/maps/search/?api=1&query=${en
         : carMatch ? null /* problem pages: the job note is the count line; no raw-summary fallback naming other makes (Yuki 24 Nov) */
         : make && (g.hasEvidence || g.ownerCount > 0) && cardLine(g, make, model) ? <span class="esum">{cardLine(g, make, model)}</span>
         : spec ? (structLine(g, spec) ? <span class="esum">{structLine(g, spec)}.</span> : <span class="muted">No owner evidence for {make} yet</span>)
-        : <span class="muted">No specialty found yet</span>}
+        : note ? null : <span class="muted">No specialty found yet</span>}
       {" "}<a class="seeev" href={`/garage/${g.slug}/#evidence`} data-track="view">How we know</a>
     </div>
   </div>
