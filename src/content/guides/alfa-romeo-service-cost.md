@@ -6,6 +6,7 @@ description: "Alfa Romeo Giulia and Stelvio service, oil change and brakes in Du
 h1: "Alfa Romeo service cost in Dubai: what independent garages charge"
 status: approved by PM Daniel (prices checked against CSV, 3 Dec 2026)
 updated: 2026-12-03
+published: "2026-12-03"
 data_source: data/price-benchmarks.csv (Alfa Romeo rows, as of 6 to 28 Nov 2026)
 links_to: /dubai/alfa-romeo/, /dubai/alfa-romeo/giulia/, /check-a-quote/
 schema: Article + FAQPage (3 FAQs below); no Review/AggregateRating markup

@@ -9,6 +9,7 @@ data_source: data/price-benchmarks.csv (BMW rows as of 10 Nov to 11 Dec 2026)
 links_to: /dubai/bmw/, /dubai/problem/ac-not-cold/, /check-a-quote/
 schema: Article + FAQPage (3 FAQs below); no Review/AggregateRating markup
 updated: "2026-12-15"
+published: "2026-11-11"
 review_by: 28 Feb 2027, or sooner if Data finds a dealer price (then switch the title to "dealer vs independent")
 ---
 

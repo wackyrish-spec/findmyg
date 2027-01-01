@@ -6,6 +6,7 @@ description: "What Dubai garages publish for a minor service, major service, bra
 h1: "Car service cost in Dubai: dealer vs independent (December 2026)"
 status: approved for build by Rania (Co-CEO), 4 Dec 2026; data refreshed 8 Dec; Deutsche Technik prices 17 Dec
 updated: "2027-01-01"
+published: "2026-12-08"
 crumb: "Service price index"
 data_source: data/price-benchmarks.csv (464 rows; see method below). Built by seo/price-index-2026-12/build.py
 schema: Dataset + Article + FAQPage (3 FAQs below); no Review/AggregateRating markup

@@ -6,6 +6,7 @@ description: "Toyota Land Cruiser and Prado service, AC re-gas and brake pads in
 h1: "Land Cruiser and Prado service cost in Dubai: dealer vs independent"
 status: approved by PM Daniel (prices checked against CSV, 3 Dec 2026)
 updated: 2026-12-17
+published: "2026-12-03"
 data_source: data/price-benchmarks.csv (Toyota rows, as of 10 Nov to 16 Dec 2026)
 links_to: /dubai/toyota/, /dubai/toyota/land-cruiser/, /dubai/toyota/prado/, /dubai/problem/ac-not-cold/, /check-a-quote/
 schema: Article + FAQPage (3 FAQs below); no Review/AggregateRating markup

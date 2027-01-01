@@ -6,6 +6,7 @@ description: "G-Class Service A and Service B in Dubai: what 3 independent garag
 h1: "Mercedes G-Class service cost in Dubai: what independent garages charge"
 status: approved by PM Daniel (prices checked against CSV, 3 Dec 2026)
 updated: 2026-12-17
+published: "2026-12-03"
 data_source: data/price-benchmarks.csv (G-Class rows, as of 7 Nov to 17 Dec 2026)
 links_to: /dubai/mercedes-benz/g-class/, /dubai/mercedes-benz/service-cost/, /check-a-quote/
 schema: Article + FAQPage (3 FAQs below); no Review/AggregateRating markup

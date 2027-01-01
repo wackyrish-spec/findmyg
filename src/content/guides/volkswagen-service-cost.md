@@ -6,6 +6,7 @@ description: "Volkswagen minor and major service in Dubai: what 5 independent ga
 h1: "Volkswagen service cost in Dubai: what independent garages charge"
 status: approved by PM Daniel (prices checked against CSV, 3 Dec 2026)
 updated: 2026-12-17
+published: "2026-12-03"
 data_source: data/price-benchmarks.csv (Volkswagen rows, as of 8 Nov to 17 Dec 2026)
 links_to: /dubai/volkswagen/, /dubai/volkswagen/golf-gti/, /dubai/volkswagen/golf-r/, /dubai/problem/ac-not-cold/, /check-a-quote/
 schema: Article + FAQPage (3 FAQs below); no Review/AggregateRating markup

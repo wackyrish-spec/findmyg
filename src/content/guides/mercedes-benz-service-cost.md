@@ -7,6 +7,7 @@ h1: "Mercedes maintenance cost in Dubai: what independent garages charge"
 status: approved by PM 2026-11-26
 data_source: data/price-benchmarks.csv (Mercedes-Benz rows as of 7 Nov to 17 Dec 2026)
 updated: "2026-12-17"
+published: "2026-11-11"
 links_to: /dubai/mercedes-benz/, /dubai/problem/ac-not-cold/, /check-a-quote/
 schema: Article + FAQPage (3 FAQs below); no Review/AggregateRating markup
 review_by: 28 Feb 2027, or sooner if Data finds a dealer price (then switch the title to "dealer vs independent")

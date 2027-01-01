@@ -6,6 +6,7 @@ description: "Nissan Patrol minor and major service, brakes and AC re-gas in Dub
 h1: "Nissan Patrol service cost in Dubai: what independent garages charge"
 status: approved by PM Daniel (prices checked against CSV, 3 Dec 2026)
 updated: 2026-12-03
+published: "2026-12-03"
 data_source: data/price-benchmarks.csv (Nissan rows, as of 10 to 28 Nov 2026)
 links_to: /dubai/nissan/patrol/, /dubai/nissan/, /dubai/problem/ac-not-cold/, /check-a-quote/
 schema: Article + FAQPage (3 FAQs below); no Review/AggregateRating markup

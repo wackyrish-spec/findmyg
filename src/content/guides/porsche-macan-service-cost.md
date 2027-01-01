@@ -6,6 +6,7 @@ description: "Porsche Macan minor and major service in Dubai: dealer's ended Q4 
 h1: "Porsche Macan service cost in Dubai: dealer vs independent"
 status: approved by PM Daniel (prices checked against CSV, 3 Dec 2026)
 updated: "2027-01-01"
+published: "2026-12-03"
 data_source: data/price-benchmarks.csv (Porsche Macan rows, as of 6 Nov to 17 Dec 2026)
 links_to: /dubai/porsche/service-cost/, /dubai/porsche/, /check-a-quote/
 schema: Article + FAQPage (3 FAQs below); no Review/AggregateRating markup

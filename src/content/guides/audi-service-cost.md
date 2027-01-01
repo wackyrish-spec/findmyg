@@ -6,6 +6,7 @@ description: "Audi minor service, major service and AC re-gas in Dubai: what 7 i
 h1: "Audi service cost in Dubai: what independent garages charge"
 status: approved by PM Daniel (prices checked against CSV, 3 Dec 2026)
 updated: 2026-12-17
+published: "2026-12-03"
 data_source: data/price-benchmarks.csv (Audi rows, as of 11 Nov to 17 Dec 2026)
 links_to: /dubai/audi/, /dubai/problem/ac-not-cold/, /check-a-quote/
 schema: Article + FAQPage (3 FAQs below); no Review/AggregateRating markup

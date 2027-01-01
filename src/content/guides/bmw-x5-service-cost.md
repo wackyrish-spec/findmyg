@@ -6,6 +6,7 @@ description: "BMW X5 minor service, oil change and front brake pads in Dubai: wh
 h1: "BMW X5 service cost in Dubai: what independent garages charge"
 status: approved by PM Daniel (prices checked against CSV, 3 Dec 2026)
 updated: 2026-12-03
+published: "2026-12-03"
 data_source: data/price-benchmarks.csv (BMW X5 rows, as of 10 Nov to 3 Dec 2026)
 links_to: /dubai/bmw/x5/, /dubai/bmw/service-cost/, /check-a-quote/
 schema: Article + FAQPage (3 FAQs below); no Review/AggregateRating markup

@@ -6,6 +6,7 @@ description: "Lexus oil service, minor and major service, brakes and AC in Dubai
 h1: "Lexus service cost in Dubai: dealer vs independent"
 status: approved by PM Daniel (prices checked against CSV, 3 Dec 2026)
 updated: 2026-12-17
+published: "2026-12-03"
 data_source: data/price-benchmarks.csv (Lexus rows, as of 12 Nov to 11 Dec 2026)
 links_to: /dubai/lexus/, /dubai/lexus/lx/, /dubai/problem/ac-not-cold/, /check-a-quote/
 schema: Article + FAQPage (3 FAQs below); no Review/AggregateRating markup

@@ -8,6 +8,6 @@ export const GUIDES = files.map((f) => {
   const faqBlock = raw.split(/^## FAQ\s*$/m)[1] || "";
   const faq = [...faqBlock.matchAll(/^\*\*(.+?)\*\*\s*\n([\s\S]+?)(?=\n\s*\n|\n\*\*|$)/gm)].map((m) => ({ q: m[1].trim(), a: m[2].trim().replace(/\[([^\]]+)\]\([^)]+\)/g, "$1") }));
   return { f, fm, make: parts[1], model: parts.length === 4 ? parts[2] : null, url: fm.url, faq,
-    live: /^(approved|published)/i.test(String(fm.status || "")), updated: fm.updated || "2026-11-10", published: fm.published };
+    live: /^(approved|published)/i.test(String(fm.status || "")), updated: fm.updated || "2026-11-10", published: fm.published || (() => { throw new Error(`${fm.slug || fm.url}: add "published" front matter (first-publish date); datePublished must not follow "updated" (Daniel 1 Jan)`); })() };
 }).filter((g) => g.url && g.make);
 export const guideFor = (makeSlug, modelSlug = null) => GUIDES.find((g) => g.make === makeSlug && g.model === modelSlug);
