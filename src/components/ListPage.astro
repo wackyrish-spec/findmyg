@@ -13,7 +13,10 @@ const {
   priceTable = null, notes = null, evidNotes = null, outside = [], others = [], othersLabel = "Also in Dubai, no reviews for your car yet", dealers = [], dealerPrices = [], dealerNote = null, updated = null, costLinks = null,
 } = Astro.props;
 // A page can pass its own data date (Sharjah: the newest check of its garages); else the site-wide one.
-const UPD = updated && updated > DATA_UPDATED ? updated : DATA_UPDATED;
+// Key facts wording changed after the data date (Porsche promo ended, 1 Jan 2027): key-facts.json can carry the page's own "updated" (Daniel).
+const kfUpd = KF[Astro.url.pathname]?.updated;
+const pageUpd = [updated, kfUpd].filter(Boolean).sort().pop();
+const UPD = pageUpd && pageUpd > DATA_UPDATED ? pageUpd : DATA_UPDATED;
 const pageUrl = new URL(Astro.url.pathname, Astro.site).toString();
 const shareText = `${h1}, on ${SITE.name}: ${pageUrl}?ref=wa-share`;
 const thin = garages.length < 3;

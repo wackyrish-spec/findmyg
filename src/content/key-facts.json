@@ -1,6 +1,7 @@
 {
   "_why": "Karim 29 Nov (seo/key-facts-2026-11-29.md): Key facts block, 3-5 sourced lines under the H1 on the 20 highest-impression pages. Every line restates a fact already on the page or in data/price-benchmarks.csv. Dates: the box shows the page's own date (DATA_UPDATED on list pages, frontmatter updated on guides, issues and problem pages). {answer}, {reviews} and {threads} are filled from the page's own build variables so the box can't drift from the sentence above it.",
   "/dubai/porsche/": {
+    "updated": "2027-01-01",
     "facts": [
       {
         "text": "{answer}"
@@ -64,6 +65,7 @@
     ]
   },
   "/dubai/porsche/cayenne/": {
+    "updated": "2027-01-01",
     "facts": [
       {
         "text": "{answer}"
@@ -81,6 +83,7 @@
     ]
   },
   "/dubai/porsche/911/": {
+    "updated": "2027-01-01",
     "facts": [
       {
         "text": "{answer}"
