@@ -302,7 +302,7 @@ const v2make = g.isDealer ? "" : V.make, v2makeHref = v2make ? carHref(V.em, v2m
         </div>}
         {v2chips.length > 0 && <div class="v2q"><h2>Which cars do they bring?</h2>
           <small class="muted v2base">{v2carsNote ? `${v2carsNote}.` : V.read > 0 ? `From the ${V.read} Google reviews we read and owner discussions:` : "From owner discussions:"}</small>
-          <div class="v2chips">{[...v2chips].sort((x, y) => (y.make === V.make ? 1 : 0) - (x.make === V.make ? 1 : 0) || y.n - x.n).slice(0, 3).map((c) => c.href ? <a class="v2chip" href={c.href}>{c.label} <b>{chipN(c)}</b></a> : <span class="v2chip">{c.label} <b>{chipN(c)}</b></span>)}</div>
+          <div class="v2chips">{[...v2chips].sort((x, y) => V.mks.includes(y.make) - V.mks.includes(x.make) || y.n - x.n).slice(0, 3).map((c) => c.href ? <a class="v2chip" href={c.href}>{c.label} <b>{chipN(c)}</b></a> : <span class="v2chip">{c.label} <b>{chipN(c)}</b></span>)}</div>
         </div>}
         {V.praise.length > 0 && <div class="v2q"><h2>What do they like about it?</h2>
           {V.read > 0 && <small class="muted v2base">Out of the {V.read} Google reviews we read:</small>}
