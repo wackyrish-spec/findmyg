@@ -325,7 +325,6 @@ const v2make = g.isDealer ? "" : V.make, v2makeHref = v2make ? carHref(V.em, v2m
         <a class="btn" href={maps} target="_blank" rel="noopener" data-track="directions"><Icon name="nav" />Directions</a>
         {g.waNumber && <a class="btn wa" href={`https://wa.me/${g.waNumber}`} target="_blank" rel="noopener" data-wa={g.slug} data-wa-num={g.waNumber} data-name={g.name} title={g.waConfirmed ? undefined : "WhatsApp (number from the garage's listing)"}><Icon name="wa" />WhatsApp</a>}
       </div>
-      {g.waNumber && !g.waConfirmed && <p class="v2wan muted">The WhatsApp number is from the garage's listing. We haven't confirmed it.</p>}
       {g.closed && <p class="note">{/TEMPORAR/i.test(g.business_status || "") ? "Temporarily closed, according to its Google listing. Call before you go." : "This garage is marked as closed."}</p>}
     </section>
 
