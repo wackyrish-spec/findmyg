@@ -35,7 +35,7 @@ const meter = (n) => h("div", { gap: 6 }, [1, 2, 3].map((i) => h("div", { width:
 /**
  * card({ eyebrow, title, chips, stat: { big, label } | meter: { level, label }, foot })
  */
-export function card({ eyebrow = "", title, chips = [], stat = null, meterInfo = null, foot = "Independent. No paid listings. Every specialist backed by owner reviews.", footSize = 20 }) {
+export function card({ eyebrow = "", title, chips = [], stat = null, meterInfo = null, foot = "Independent. No paid listings. Specialists matched from real owner evidence.", footSize = 20 }) {
   // Centred layout: WhatsApp and iMessage crop to a near-square on some phones, so the title, the number and the chips
   // sit inside the middle ~760px. The logo and domain live in the corners, where a crop loses nothing important.
   const tsize = title.length > 30 ? 84 : title.length > 20 ? 100 : 116;

@@ -2,7 +2,7 @@
 export const SITE = {
   name: "KnowsMyCar",
   tagline: "Find the garage that knows your car",
-  proof: "Independent. No paid listings. Every specialist backed by owner reviews.",
+  proof: "Independent. No paid listings. Specialists matched from real owner evidence.",
   // Legal operator: "KnowsMyCar" (founder decision) (2026-11-10).
   operator: import.meta.env.PUBLIC_OPERATOR_NAME || "KnowsMyCar",
   legalUpdated: "6 November 2026",

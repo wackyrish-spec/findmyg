@@ -754,3 +754,6 @@ footer .flinks .linkbtn{color:inherit;font-size:inherit}
 .v2rows li{justify-content:flex-start;gap:8px}
 .v2pg li{max-width:480px}
 .v2q:nth-child(even):has(+ .v2mine){grid-column:1/-1}
+/* First cold read, 1 Jan (Hannah): what a number is out of comes before the number. */
+.v2q .v2base{display:block;margin:2px 0 0}
+.v2wan{font-size:12px;margin:8px 0 0}
