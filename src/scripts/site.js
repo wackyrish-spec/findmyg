@@ -70,7 +70,7 @@ function noMatch(v, all) {
   // Things we have no garages for. Say so, and point somewhere useful.
   const pills = (...slugs) => chips((DATA.problems || []).filter((p) => slugs.includes(p.slug)));
   if (all && /\b(tyres?|tires?|puncture[ds]?)\b/.test(n)) return `<p class="nomatch">We don't cover tyres or punctures. A roadside service or the nearest tyre shop will be quicker. If the car pulls or shakes, start here:</p>${pills("steering", "noise-over-bumps")}`;
-  if (all && /\b(smok\w*|burning|burnt)\b|\b(petrol|fuel)\b.*smell|smell.*\b(petrol|fuel)\b/.test(n)) return `<p class="nomatch">Smoke, or a burning or petrol smell, can be serious. Stop somewhere safe and turn the engine off before anything else.${/petrol|fuel/.test(n) ? " If you smell petrol, don't restart the engine. Call roadside assistance." : ""} Then these may help:</p>${pills("overheating", "warning-light", "oil-leak")}`;
+  if (all && /\b(smok\w*|burning|burnt)\b|\b(petrol|fuel)\b.*smell|smell.*\b(petrol|fuel)\b/.test(n)) return `<p class="nomatch">${/petrol|fuel/.test(n) ? "A petrol smell can be serious. Stop somewhere safe, turn the engine off, don't restart it, and call roadside assistance." : "Smoke, or a burning smell, can be serious. Stop somewhere safe and turn the engine off before anything else."} Then these may help:</p>${pills("overheating", "warning-light", "oil-leak")}`;
   // Covered make, unknown model ("BMW i3"): the brand page says the model isn't covered yet.
   const rm = resolveMake(n.split(" "));
   if (rm) {
@@ -178,7 +178,8 @@ function matchFor(specs, c) {
     const mh = ent.filter((s) => s[1].includes(c.model));
     if (mh.length) { best = mh[0]; l = Math.max(...mh.map((s) => s[2])); hit = true; } else l = Math.min(l, 2);
   }
-  return { l, ev: best[3], hit };
+  const n = c.model && best[4] ? best[4][c.model] : 0;
+  return { l, ev: n ? `${n} owner ${n === 1 ? "discussion recommends" : "discussions recommend"} it for the ${c.model}` : best[3], hit };
 }
 // Keep the brand price table (#prices) after the 3rd garage card when cards are re-ordered (Daniel 3 Dec).
 const placePrices = (box) => { const pt = $("#prices", box); if (!pt) return; const cs = $$(".gcard", box); (cs[2] || cs[cs.length - 1])?.after(pt); };
@@ -224,11 +225,9 @@ function matchPanel() {
   $$(".setlink").forEach((e) => (e.hidden = !!car));
   if (!car) { panel.hidden = true; panel.innerHTML = ""; return; }
   const m = matchFor(specs, car);
-  panel.classList.add("matchpanel");
   panel.hidden = false;
-  panel.innerHTML = `<h2>Match for your ${esc(carShort(car))}</h2>
-    <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center">${matchHTML(m)}<span class="evid">${esc(m.ev || `No reviews we've read mention ${car.make} here.`)}</span></div>
-    <p class="muted" style="font-size:13px;margin:10px 0 0">Not your car? <button class="btn sm" type="button" data-setcar>Change car</button></p>`;
+  panel.innerHTML = `<span><b>For your ${esc(carShort(car))}:</b> ${m.l ? matchHTML(m) : "no owner evidence yet"}</span>
+    ${m.ev ? `<small class="muted">${esc(m.ev)}.</small>` : ""}<button type="button" data-setcar>Change car</button>`;
 }
 
 function applyCar(announce) { paintCar(); rerank(announce); matchPanel(); }
@@ -245,7 +244,7 @@ function waDialog(btn) {
     <a class="btn wa" id="waGo" target="_blank" rel="noopener">Open WhatsApp</a></div>`);
   const upd = () => {
     const note = $("#waNote").value.trim();
-    const m = `Hi, found you on KnowsMyCar. I have ${car ? "a " + carLabel(car) : "a car"}, looking for: ${$("#waJob").value.toLowerCase()}.${note ? " " + note : ""} Can you quote?`;
+    const m = `Hi, found you on KnowsMyCar. ${car ? `I have a ${carLabel(car)} and need: ` : "I need: "}${$("#waJob").value.toLowerCase()}.${note ? " " + note : ""} Can you quote?`;
     $("#waMsg").textContent = m;
     $("#waGo").href = `https://wa.me/${num}?text=${encodeURIComponent(m)}`;
   };
@@ -292,7 +291,7 @@ document.addEventListener("click", (e) => {
   const t = e.target.closest("[data-setcar],#mycarBtn,[data-wa],[data-track],[data-try]");
   if (!t) return;
   if (t.matches("[data-setcar],#mycarBtn")) carDialog();
-  else if (t.dataset.wa) { cta("whatsapp_open", t, t.dataset.wa); waDialog(t); }
+  else if (t.dataset.wa) { e.preventDefault(); cta("whatsapp_open", t, t.dataset.wa); waDialog(t); }
   else if (t.dataset.track) {
     const slug = t.dataset.slug || t.closest("[data-garage]")?.dataset.garage || $("[data-garage-page]")?.dataset.garagePage;
     cta(t.dataset.track, t, slug);

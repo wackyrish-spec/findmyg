@@ -462,7 +462,7 @@ export const aedRange = (lo, hi) => lo === hi ? `AED ${Number(lo).toLocaleString
 // ---------- Search by problem (PM spec 12.3) ----------
 // Everyday symptoms, each with a one-line list of common causes (never a verdict) and Data's problem_counts key.
 export const PROBLEMS = [
-  { slug: "ac-not-cold", symptom: "Car AC not cold", trade: "AC repair or AC regas", label: "AC not cold", key: "ac", job: "ac-repair", syn: "ac aircon blowing air con a/c not cold warm air ac smell ac smells ac gas", causes: "Low gas, a leak, a failing compressor or a blocked condenser." },
+  { slug: "ac-not-cold", symptom: "Car AC not cold", trade: "AC repair or AC regas", label: "AC not cold", key: "ac", job: "ac-repair", syn: "ac aircon blowing air con a/c not cold warm air ac smell ac smells ac gas ac weak weak ac weak cooling not cooling", causes: "Low gas, a leak, a failing compressor or a blocked condenser." },
   { slug: "warning-light", symptom: "Car warning light on", trade: "diagnostics (a code read)", label: "Warning light on", key: "warning_light", job: "electrical", syn: "check engine engine light warning light dashboard light dash light slow losing power no power", causes: "Anything from a loose fuel cap or a sensor to a serious engine fault. A scan reads the fault code." },
   { slug: "gearbox-jerks", symptom: "Car gearbox jerking or slipping", trade: "gearbox or transmission repair", label: "Gearbox jerks or slips", key: "gearbox", job: "gearbox", syn: "gearbox transmission jerk jerks jerking slipping slips dsg harsh shift gear gears gear stuck accelerate accelerating acceleration", causes: "Old fluid, a software issue, worn clutches or a valve body fault." },
   { slug: "noise-over-bumps", symptom: "Car knocking over bumps", trade: "suspension repair", label: "Noise over bumps", key: "suspension", job: "suspension", syn: "knock knocking clunk bumps sagging suspension air suspension rattle rattling sound sounds weird clicking click noise loud", causes: "Worn bushes, links or shock absorbers, or an air suspension leak." },
@@ -533,6 +533,7 @@ export function communityThreads(g) {
       label: x.title_ok && x.title ? x.title : [kind, type === "youtube" ? "" : place, x.year].filter(Boolean).join(", "),
       quote: x.quote && x.title_ok && x.quote.split(/\s+/).length <= 25 ? x.quote : "",
       credit: `an owner on ${type === "youtube" ? "YouTube" : place || "a forum"}`,
+      type, place, titled: !!(x.title_ok && x.title), models: x.models || [],
     };
   }).sort((a, b) => (Number(b.year) || 0) - (Number(a.year) || 0));
 }
@@ -643,7 +644,7 @@ export function topAreas(garages) {
   return top.length > 1 && top[1][1] >= 2 ? `${top[0][0]} and ${top[1][0]}` : top[0][0];
 }
 // Published independent price range for the commonest job with 3+ sourced prices (price-benchmarks.csv). Null if we lack it.
-export function priceFact(make, model) {
+export function priceRange(make, model) {
   const rows = PRICE_BENCH.filter((r) => r.make === make && r.business_type !== "dealer" && Number(r.aed_low) > 0
     && (!model || lc(r.model).includes(lc(model))) && !/labou?r only/i.test(Object.values(r).join(" ")));
   const by = {};
@@ -651,10 +652,14 @@ export function priceFact(make, model) {
   const best = Object.entries(by).filter(([, xs]) => xs.length >= 3).sort((a, b) => (b[0] === "minor_service") - (a[0] === "minor_service") || b[1].length - a[1].length)[0];
   if (!best) return null;
   const lo = Math.round(Math.min(...best[1].map((r) => Number(r.aed_low)))), hi = Math.round(Math.max(...best[1].map((r) => Number(r.aed_high) || Number(r.aed_low))));
-  const job = (JOB_NAME[best[0]] || best[0].replace(/_/g, " ")).toLowerCase();
+  return { lo, hi, n: best[1].length, key: best[0], job: (JOB_NAME[best[0]] || best[0].replace(/_/g, " ")).toLowerCase() };
+}
+export function priceFact(make, model) {
+  const p = priceRange(make, model);
+  if (!p) return null;
   const aed = (n) => `AED ${n.toLocaleString("en-US")}`;
-  return lo === hi ? `Independent garages publish ${aed(lo)} for a ${job} (${best[1].length} sourced prices).`
-    : `Published independent prices for a ${job} run from ${aed(lo)} to ${aed(hi)} (${best[1].length} sourced prices).`;
+  return p.lo === p.hi ? `Independent garages publish ${aed(p.lo)} for a ${p.job} (${p.n} sourced prices).`
+    : `Published independent prices for a ${p.job} run from ${aed(p.lo)} to ${aed(p.hi)} (${p.n} sourced prices).`;
 }
 export function brandAnswer(b, ranked, fact) {
   const n = ranked.length, areas = topAreas(ranked);
@@ -743,7 +748,8 @@ export function basisCounts(garages) {
 
 /* ---------- answer boxes (Karim Bet 1, Daniel 22 Dec): counts come from the same data as the evidence line ---------- */
 // Positive owner discussions, the "Owners recommend it in N" number on the garage page.
-export const recommendCount = (g) => (g.isDealer ? 0 : Math.min(Number(g.community_mentions?.threads_positive) || 0, communityThreads(g).filter((t) => t.pos).length));
+// Leadership 31 Dec: one count everywhere (verdict, answers, metas), owner threads from 2021 on.
+export const recommendCount = (g) => (g.isDealer ? 0 : Math.min(Number(g.community_mentions?.threads_positive) || 0, communityThreads(g).filter((t) => t.pos && !(t.year && t.year < 2021)).length));
 // Tokens: {reddit}, {reviews}, {m:Make}; each may end in :slug to read another garage. A literal count left in the text fails the build.
 export function fillAnswer(text, slug) {
   const out = String(text || "").replace(/\{(reddit|reviews|m:[^}:]+)(?::([a-z0-9-]+))?\}/g, (_, k, s2) => {
