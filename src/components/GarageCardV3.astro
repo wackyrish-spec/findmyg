@@ -15,8 +15,8 @@ const SL = !g.isDealer ? sourceLine(g, spec || (g.specs.find((x) => x.conf >= 2)
 const checked = fmt(g.google?.asOf || DATA_UPDATED);
 const brandLines = g.specs.slice(0, 3);
 // Compact spec payload for the browser to re-rank by the visitor's saved car.
-// On problem pages the badge is about a make, not the job, so it names the make (Leila's cold read, 1 Jan).
-const badgeMk = carMatch ? make : note && !make ? W?.mk : null;
+// On problem and job pages no car is chosen, so a make badge reads as a match for the job: no badge there (two cold readers, 1 Jan).
+const jobCard = !!note && !make;
 const payload = JSON.stringify(g.specs.map((s) => [s.make, s.models, s.conf, s.cardEvidence]));
 const maps = g.maps_url || `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(g.name + " " + (g.area || "") + " Dubai")}`;
 ---
@@ -33,7 +33,7 @@ const maps = g.maps_url || `https://www.google.com/maps/search/?api=1&query=${en
   </div>
 </article>
 ) : (
-<article class="card gcard v31" data-garage={g.slug} data-low={lowRated(g) ? "1" : undefined} data-cw={W ? `${W.cnt}|${W.n}|${W.threads}|${W.founder ? 1 : 0}|${W.badge}` : ""} data-specs={payload} data-ll={g.lat && g.lng ? `${Number(g.lat).toFixed(4)},${Number(g.lng).toFixed(4)}` : ""}>
+<article class="card gcard v31" data-garage={g.slug} data-low={lowRated(g) ? "1" : undefined} data-cw={W && !jobCard ? `${W.cnt}|${W.n}|${W.threads}|${W.founder ? 1 : 0}|${W.badge}` : ""} data-specs={payload} data-ll={g.lat && g.lng ? `${Number(g.lat).toFixed(4)},${Number(g.lng).toFixed(4)}` : ""}>
   <div class="main">
     <div class="gtop"><h3><a href={`/garage/${g.slug}/`} data-track="view">{g.name}</a></h3></div>
     <div class="meta">
@@ -47,7 +47,7 @@ const maps = g.maps_url || `https://www.google.com/maps/search/?api=1&query=${en
     {note && <p class="pnote">{note}</p>}
     {noteHtml && <p class="pnote pmuted" set:html={noteHtml} />}
     {/* Card v3.1 (18 Nov): live card look; badge, reason line and count line all come from the same counts. */}
-    <div class="matchslot">{W?.badge >= 2 && <span class={`match l${W.badge}`}>{badgeMk ? LEVELS[W.badge].replace(/ match$/, ` ${badgeMk === "Mercedes-Benz" ? "Mercedes" : badgeMk} match`) : LEVELS[W.badge]}</span>}</div>
+    <div class="matchslot">{!jobCard && W?.badge >= 2 && <span class={`match l${W.badge}`}>{carMatch ? LEVELS[W.badge].replace(/ match$/, ` ${make === "Mercedes-Benz" ? "Mercedes" : make} match`) : LEVELS[W.badge]}</span>}</div>
     {W?.why && <p class="why">{W.why}</p>}
     {/* One plain line on the card; the full evidence lives on the garage page. */}
     <div class="evid">
