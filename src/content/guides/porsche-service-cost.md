@@ -13,7 +13,7 @@ schema: Article + FAQPage (3 FAQs below); no Review/AggregateRating markup
 review_by: 31 Mar 2027 (the Porsche dealer Q4 2026 promo ended 31 Dec 2026; check for a 2027 dealer price)
 ---
 
-**Short answer:** in Q4 2026 the Porsche dealer in Al Quoz advertised a minor service at starting prices of AED 1,535 to 2,265 including VAT, depending on the model, in a promo that ended on 31 Dec 2026. No 2027 dealer price is published yet. Independent Porsche specialists in Dubai publish the same job at about AED 855 to 2,065 including VAT, depending on the model and engine. For the base models, the independent price works out at about 55% to 75% of the dealer's starting price.
+**Short answer:** in Q4 2026 the Porsche dealer in Al Quoz advertised a minor service at starting prices of AED 1,535 to 2,265 including VAT, depending on the model, in a promo that ended on 31 Dec 2026. No 2027 dealer price is published yet. Independent Porsche specialists in Dubai publish the same job at about AED 855 to 2,065 including VAT, depending on the model and engine. For the base models, the independent price works out at about 55% to 75% of the dealer's ended Q4 promo starting price.
 
 **Got a dealer quote?** [Check it here](/check-a-quote/) against what independents publish.
 
@@ -21,7 +21,7 @@ Out of warranty, a Porsche owner has a choice. Here are the published numbers, b
 
 ## Minor service by model (AED)
 
-| Model | Dealer, Porsche Service Centre Al Quoz (starting price, incl. VAT) | Independent: Deutsche Technik (incl. VAT) |
+| Model | Dealer, Porsche Service Centre Al Quoz (Q4 2026 promo, ended 31 Dec; starting price, incl. VAT) | Independent: Deutsche Technik (incl. VAT) |
 |---|---|---|
 | Macan (95B) | 1,535 | 855 (Macan / Macan T) to 1,335 (Macan S / Turbo) |
 | Cayenne 958 (2011–17) | 1,590 | 1,030 (Cayenne) to 1,670 (Turbo) |
@@ -60,7 +60,7 @@ See the [Porsche garages owners trust](/dubai/porsche/), the [Cayenne cost guide
 At the dealer, a minor service has starting prices of AED 1,535 (Macan) to 2,265 (911) including VAT, per its Q4 2026 promo, which ended on 31 Dec 2026. Independent Porsche specialists publish minor services at about AED 840 to 2,065, depending on the model.
 
 **Is it cheaper to service a Porsche at an independent in Dubai?**
-For routine servicing, published prices say yes: independents' published prices for the base models are about 55% to 75% of the dealer's starting price. Choose a Porsche specialist with Porsche diagnostics and ask for an itemised quote.
+For routine servicing, published prices say yes: independents' published prices for the base models are about 55% to 75% of the dealer's ended Q4 promo starting price. Choose a Porsche specialist with Porsche diagnostics and ask for an itemised quote.
 
 **Does servicing at an independent void my Porsche warranty in the UAE?**
 It depends on your warranty terms, so check them, or ask the dealer in writing, before using an independent while the car is under warranty. Out of warranty, it's your choice.

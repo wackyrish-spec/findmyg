@@ -16,12 +16,12 @@ review_by: 31 Mar 2027 (the Porsche dealer Q4 2026 promo ended 31 Dec 2026; chec
 **Short answer:** Cayenne maintenance cost in Dubai, per routine visit (published prices, checked 6 Nov to 28 Dec 2026):
 
 <div class="tbl gtbl sabox"><table class="sad"><thead><tr><th></th><th>958, 2011 to 2017</th><th>9Y0, 2018 on</th></tr></thead><tbody>
-<tr><td>Dealer minor service</td><td>from AED 1,590</td><td>from AED 1,960</td></tr>
-<tr><td>Dealer oil service</td><td>from AED 1,098</td><td>from AED 1,220</td></tr>
+<tr><td>Dealer minor service (Q4 promo, ended 31 Dec)</td><td>from AED 1,590</td><td>from AED 1,960</td></tr>
+<tr><td>Dealer oil service (Q4 promo, ended 31 Dec)</td><td>from AED 1,098</td><td>from AED 1,220</td></tr>
 <tr><td>Independent specialist, minor service</td><td colspan="2">AED 800 to 1,670, the same published price for 958 and 9Y0, depending on engine (Cayenne, S/GTS, Turbo)</td></tr>
 </tbody></table><div class="sam">
-<div class="samc"><b>Dealer minor service</b><span>958 · from AED 1,590</span><span>9Y0 · from AED 1,960</span></div>
-<div class="samc"><b>Dealer oil service</b><span>958 · from AED 1,098</span><span>9Y0 · from AED 1,220</span></div>
+<div class="samc"><b>Dealer minor service (Q4 promo, ended 31 Dec)</b><span>958 · from AED 1,590</span><span>9Y0 · from AED 1,960</span></div>
+<div class="samc"><b>Dealer oil service (Q4 promo, ended 31 Dec)</b><span>958 · from AED 1,098</span><span>9Y0 · from AED 1,220</span></div>
 <div class="samc"><b>Independent specialist, minor service</b><span>AED 800 to 1,670, the same published price for 958 and 9Y0, depending on engine (Cayenne, S/GTS, Turbo)</span></div>
 </div></div>
 
