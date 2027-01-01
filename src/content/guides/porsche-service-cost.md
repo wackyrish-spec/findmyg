@@ -6,7 +6,7 @@ description: "Macan, 911, Panamera and Cayenne minor service and brakes in Dubai
 h1: "Porsche service cost in Dubai: dealer vs independent"
 status: approved by Marketer, 10 Nov 2026
 data_source: data/price-benchmarks.csv (rows as of 6 Nov to 17 Dec 2026)
-updated: "2026-12-17"
+updated: "2027-01-01"
 links_to: /dubai/porsche/, /dubai/porsche/cayenne/service-cost/, /check-a-quote/
 schema: Article + FAQPage (3 FAQs below); no Review/AggregateRating markup
 review_by: 31 Mar 2027 (the Porsche dealer Q4 2026 promo ended 31 Dec 2026; check for a 2027 dealer price)

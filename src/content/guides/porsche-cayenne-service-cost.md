@@ -8,7 +8,7 @@ status: approved by PM 2026-11-25
 data_source: data/price-benchmarks.csv (rows as of 6 Nov to 28 Dec 2026)
 links_to: /dubai/porsche/cayenne/, /dubai/porsche/cayenne/issues/, /check-a-quote/
 schema: Article + FAQPage (4 FAQs below); no Review/AggregateRating markup on this page
-updated: "2026-12-28"
+updated: "2027-01-01"
 published: "2026-12-17"
 review_by: 31 Mar 2027 (the Porsche dealer Q4 2026 promo ended 31 Dec 2026; check for a 2027 dealer price)
 ---

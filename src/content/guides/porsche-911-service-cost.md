@@ -5,7 +5,7 @@ title: "Porsche 911 service cost in Dubai: dealer vs independent"
 description: "Porsche 911 minor and major service in Dubai: dealer's ended Q4 2026 promo AED 2,265 vs independents from AED 1,000. Carrera, Turbo and GT3. Sources and dates shown."
 h1: "Porsche 911 service cost in Dubai: dealer vs independent"
 status: approved by PM Daniel (prices checked against CSV, 3 Dec 2026)
-updated: 2026-12-17
+updated: "2027-01-01"
 data_source: data/price-benchmarks.csv (Porsche 911 rows, as of 6 Nov to 17 Dec 2026)
 links_to: /dubai/porsche/911/, /dubai/porsche/service-cost/, /dubai/porsche/, /check-a-quote/
 schema: Article + FAQPage (3 FAQs below); no Review/AggregateRating markup

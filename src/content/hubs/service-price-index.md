@@ -5,7 +5,7 @@ title: "Car service cost in Dubai: dealer vs independent, Dec 2026"
 description: "What Dubai garages publish for a minor service, major service, brakes and AC, by make, checked Nov to Dec 2026. Porsche dealer's ended Q4 promo AED 1,535 vs independents from AED 855. Every price sourced and dated."
 h1: "Car service cost in Dubai: dealer vs independent (December 2026)"
 status: approved for build by Rania (Co-CEO), 4 Dec 2026; data refreshed 8 Dec; Deutsche Technik prices 17 Dec
-updated: 2026-12-17
+updated: "2027-01-01"
 crumb: "Service price index"
 data_source: data/price-benchmarks.csv (464 rows; see method below). Built by seo/price-index-2026-12/build.py
 schema: Dataset + Article + FAQPage (3 FAQs below); no Review/AggregateRating markup
@@ -13,7 +13,7 @@ links_to: the 10 cost guides, /dubai/porsche/#prices, /check-a-quote/
 review_by: monthly as "January 2027" (the Porsche dealer Q4 2026 promo ended 31 Dec 2026)
 ---
 
-**In short (December 2026):** where a Dubai dealer's service price is public, independent garages publish the same job for much less. The Porsche dealer's Q4 2026 promo, which ended on 31 Dec 2026, listed a minor service from AED 1,535 (Macan) to AED 2,265 (911), while one independent Porsche specialist publishes it at AED 855 and AED 1,645, including VAT. For a 2024 Land Rover Defender, an owner was quoted about AED 4,000 by the dealer for a minor service, against an independent menu of AED 814 to 1,145. Toyota and Lexus dealers publish fixed-price offers for older cars: there, the minor service is close to independent prices, and the bigger gap is in the major service (Lexus SUV AED 3,149 at the dealer vs AED 349 to 2,299 at independents). Most other dealers in the UAE don't publish service prices, so for other makes we show what independent garages publish (a minor service from about AED 250 to AED 2,360, depending on the make, the engine and what's included) and leave the dealer side blank rather than estimate it. Every figure links to its source and shows the date we checked it.
+**In short (December 2026):** where a Dubai dealer's service price is public, independent garages publish the same job for much less. The Porsche dealer's Q4 2026 promo, which ended on 31 Dec 2026, listed a minor service from AED 1,535 (Macan) to AED 2,265 (911), while one independent Porsche specialist publishes it at AED 855 and AED 1,645, including VAT. No 2027 dealer price is published yet. For a 2024 Land Rover Defender, an owner was quoted about AED 4,000 by the dealer for a minor service, against an independent menu of AED 814 to 1,145. Toyota and Lexus dealers publish fixed-price offers for older cars: there, the minor service is close to independent prices, and the bigger gap is in the major service (Lexus SUV AED 3,149 at the dealer vs AED 349 to 2,299 at independents). Most other dealers in the UAE don't publish service prices, so for other makes we show what independent garages publish (a minor service from about AED 250 to AED 2,360, depending on the make, the engine and what's included) and leave the dealer side blank rather than estimate it. Every figure links to its source and shows the date we checked it.
 
 **Got a dealer quote?** [Check it here](/check-a-quote/) against these prices.
 
