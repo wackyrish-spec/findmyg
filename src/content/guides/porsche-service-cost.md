@@ -2,17 +2,17 @@
 slug: porsche-service-cost
 url: /dubai/porsche/service-cost/
 title: "Porsche service cost in Dubai: dealer vs independent"
-description: "Macan, 911, Panamera and Cayenne minor service and brakes in Dubai: dealer from AED 1,535 (Q4 2026 price list) vs independents from AED 855. Sources and dates shown."
+description: "Macan, 911, Panamera and Cayenne minor service and brakes in Dubai: dealer's ended Q4 2026 promo from AED 1,535 vs independents from AED 855. Sources and dates shown."
 h1: "Porsche service cost in Dubai: dealer vs independent"
 status: approved by Marketer, 10 Nov 2026
 data_source: data/price-benchmarks.csv (rows as of 6 Nov to 17 Dec 2026)
 updated: "2026-12-17"
 links_to: /dubai/porsche/, /dubai/porsche/cayenne/service-cost/, /check-a-quote/
 schema: Article + FAQPage (3 FAQs below); no Review/AggregateRating markup
-review_by: 31 Dec 2026 (dealer prices are a Q4 2026 promo that ends then)
+review_by: 31 Mar 2027 (the Porsche dealer Q4 2026 promo ended 31 Dec 2026; check for a 2027 dealer price)
 ---
 
-**Short answer:** in December 2026 the Porsche dealer in Al Quoz advertises a minor service at starting prices of AED 1,535 to 2,265 including VAT, depending on the model. Independent Porsche specialists in Dubai publish the same job at about AED 855 to 2,065 including VAT, depending on the model and engine. For the base models, the independent price works out at about 55% to 75% of the dealer's starting price.
+**Short answer:** in Q4 2026 the Porsche dealer in Al Quoz advertised a minor service at starting prices of AED 1,535 to 2,265 including VAT, depending on the model, in a promo that ended on 31 Dec 2026. No 2027 dealer price is published yet. Independent Porsche specialists in Dubai publish the same job at about AED 855 to 2,065 including VAT, depending on the model and engine. For the base models, the independent price works out at about 55% to 75% of the dealer's starting price.
 
 **Got a dealer quote?** [Check it here](/check-a-quote/) against what independents publish.
 
@@ -29,7 +29,7 @@ Out of warranty, a Porsche owner has a choice. Here are the published numbers, b
 | 911 (992) | 2,265 | 1,645 (911 to GTS) to 2,065 (Turbo / GT3) |
 | Boxster / Cayman | not in the promo | 1,200 to 1,385 |
 
-Sources: [dealer Q4 2026 service promo](https://dealer.porsche.com/ae/dubai/en-GB/Service-Promo-Q4_2026) and [Deutsche Technik's price list](https://dtservicecentre.com/porsche-service-cost-dubai/), both checked 17 Dec 2026. Deutsche Technik's prices include VAT, and its model groups don't split by generation.
+Sources: [dealer Q4 2026 service promo, ended 31 Dec](https://dealer.porsche.com/ae/dubai/en-GB/Service-Promo-Q4_2026) and [Deutsche Technik's price list](https://dtservicecentre.com/porsche-service-cost-dubai/), both checked 17 Dec 2026. Deutsche Technik's prices include VAT, and its model groups don't split by generation.
 
 **Other independents:** AMF Auto Services (PorscheGarage.ae) publishes Porsche minor services at AED 840 to 1,575 including VAT ([price list](https://porschegarage.ae/)), and PRO.CTO lists a package (oil, filter and checks) from AED 699 ([price list](https://procto.ae/porsche-price.html)), both as of 6 Nov 2026.
 
@@ -37,7 +37,7 @@ Sources: [dealer Q4 2026 service promo](https://dealer.porsche.com/ae/dubai/en-G
 
 ## Oil service and brakes at the dealer
 
-The same dealer promo lists an oil service at starting prices of AED 1,055 (Macan) to 1,485 (911), and brake work at starting prices of AED 1,738 to 2,228 depending on the model, all including VAT. The brake price doesn't say what's included, so ask before comparing.
+The same dealer promo listed an oil service at starting prices of AED 1,055 (Macan) to 1,485 (911), and brake work at starting prices of AED 1,738 to 2,228 depending on the model, all including VAT. The brake price doesn't say what's included, so ask before comparing.
 
 For comparison, AMF publishes brake pads fitted on one axle at AED 1,890 to 4,725 including VAT, with discs and sensors extra ([price list](https://porschegarage.ae/), 6 Nov 2026). The range is wide because ceramic and Turbo brakes cost far more.
 
@@ -56,7 +56,7 @@ See the [Porsche garages owners trust](/dubai/porsche/), the [Cayenne cost guide
 ## FAQ
 
 **How much is a Porsche service in Dubai?**
-At the dealer, a minor service has starting prices of AED 1,535 (Macan) to 2,265 (911) including VAT, per its Q4 2026 promo. Independent Porsche specialists publish minor services at about AED 840 to 2,065, depending on the model.
+At the dealer, a minor service has starting prices of AED 1,535 (Macan) to 2,265 (911) including VAT, per its Q4 2026 promo, which ended on 31 Dec 2026. Independent Porsche specialists publish minor services at about AED 840 to 2,065, depending on the model.
 
 **Is it cheaper to service a Porsche at an independent in Dubai?**
 For routine servicing, published prices say yes: independents' published prices for the base models are about 55% to 75% of the dealer's starting price. Choose a Porsche specialist with Porsche diagnostics and ask for an itemised quote.
